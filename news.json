@@ -1,6 +1,102 @@
 {
-  "updated": "2026-11-14T22:06:45.249031+00:00",
+  "updated": "2026-11-15T05:30:53.415122+00:00",
   "articles": [
+    {
+      "title": "Eli Lilly Whistleblower Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
+      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro as a weight-loss drug before FDA approval for that indication. The case exposes the routine pharma playbook: build market demand before regulatory approval, then punish internal dissenters who won't play along. Lilly denies wrongdoing, but the pattern fits decades of documented off-label marketing fraud at major drug companies.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "Pharma Fraud / Whistleblower",
+      "topic": "Metabolic / Obesity",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Gender Transition Patients Sue: Gruesome Surgical Complications Hidden From Federal Employees",
+      "summary": "Federal employees enrolled in government insurance for gender-affirming care are filing a class action lawsuit detailing severe, undisclosed surgical complications \u2014 including injuries requiring corrective procedures. The case raises urgent questions about whether catastrophic adverse outcomes were systematically downplayed to maintain insurance coverage for these procedures. This is the informed consent and long-term outcomes data the medical establishment has refused to collect rigorously.",
+      "source": "Just The News",
+      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "Suppressed Safety Data / Whistleblower",
+      "topic": "Surgical Outcomes / Gender Medicine",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Cancer's Antioxidant Addiction: The Metabolic Angle Big Oncology Has Spent Decades Ignoring",
+      "summary": "A Nature Perspective by Navdeep Chandel documents how cancer cells hijack antioxidant pathways to fuel tumor growth, drive metastasis, and resist therapy \u2014 including by evading ferroptosis. This metabolic framework challenges the dominant DNA-mutation narrative that has justified billions in failed chemotherapy regimens. Stage-specific antioxidant dependencies could unlock therapies that the patent-driven oncology industry has had little incentive to pursue.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41568-026-00997-x",
+      "date": "2026-11-11",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Oncology",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Delirium Dismissed for Decades: Neuroscience Finally Confronts Medicine's Most Neglected Brain Crisis",
+      "summary": "A landmark review in Nature details the neurophysiological and neuroinflammatory mechanisms behind delirium \u2014 a syndrome affecting millions of hospitalized patients that mainstream medicine has chronically underdiagnosed and undertreated. The metabolic and neuroinflammatory basis outlined here directly implicates hospital-administered drugs, sedatives, and iatrogenic factors that the medical system has no financial incentive to scrutinize. The link to long-term dementia risk alone should have triggered urgent research decades ago.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41583-026-01092-8",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Metabolic Research / Psychiatry",
+      "topic": "Neurology / Mental Health",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Google Whistleblower Breaks NDA: AI Weaponized for War Contracts While Dissent Was Silenced",
+      "summary": "Sofia Liguori, a former Google employee, has gone public about Project Nimbus \u2014 a cloud and AI contract with the Israeli military \u2014 and the company's aggressive legal campaign to silence former staff through NDAs. Her account is a direct window into how tech corporations suppress internal scientific and ethical dissent using the same tools pharma uses: legal threats, termination, and narrative control. The story connects directly to how AI systems embedded in research and health infrastructure can be corrupted by defense and corporate interests.",
+      "source": "Juan Cole / openDemocracy",
+      "url": "https://www.juancole.com/2026/11/google-whistleblower-breaking.html",
+      "date": "2026-11-11",
+      "pillar": "uncaged",
+      "category": "Whistleblower",
+      "topic": "Research Integrity / AI / Censorship",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Parasite-Derived Vesicles Suppress Liver Fibrosis: The Liver Fluke Research That Challenges Pharma's NASH Pipeline",
+      "summary": "Researchers have identified that extracellular vesicles from the liver fluke Clonorchis sinensis carry miRNAs that actively suppress liver fibrosis by targeting TGF-\u03b2/Smad and PI3K/AKT signaling pathways. This parasite-derived mechanism offers a natural template for anti-fibrotic therapy at a time when pharmaceutical companies are racing to patent synthetic molecules hitting the same pathways for NASH and cirrhosis at enormous cost. Don't expect Eli Lilly or AstraZeneca to fund the follow-up.",
+      "source": "PLOS Pathogens",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014787",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Metabolic Research",
+      "topic": "Hepatology / Fibrosis",
+      "suppression_score": 2,
+      "age": ""
+    },
+    {
+      "title": "Mercola on Zeta Potential and Vaccine Injury: The Blood-Sludging Mechanism Medicine Won't Measure",
+      "summary": "A Mercola deep-dive examines zeta potential \u2014 the electrochemical charge that keeps blood cells from clumping \u2014 as a mechanistic explanation for a wide range of post-vaccine injury presentations, including clotting, fatigue, and cardiovascular events. The hypothesis that injectable adjuvants and nanoparticles disturb zeta potential and cause blood sludging remains entirely outside the FDA's post-market safety monitoring framework and VAERS analysis. If this mechanism is real, it would explain adverse events the system is structurally designed not to find.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/11/zeta-potential-vaccine-injuries-blood-sludging.aspx",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events / Suppressed Safety Data",
+      "topic": "COVID / Cardiovascular",
+      "suppression_score": 5,
+      "age": ""
+    },
+    {
+      "title": "Planned Parenthood Hit With $1.8 Billion Medicaid Fraud Allegations \u2014 The Health Establishment's Sacred Cow Finally Gets Audited",
+      "summary": "Medicaid fraud allegations targeting Planned Parenthood now seek approximately $1.8 billion in taxpayer reimbursement, representing one of the largest healthcare billing fraud cases in the reproductive health sector. The case raises fundamental questions about how federally protected health organizations escape the billing scrutiny that destroys smaller independent practices. If any other provider network faced these numbers, the FDA and HHS would have acted years ago.",
+      "source": "WND.com",
+      "url": "https://www.wnd.com/2026/11/medicaid-fraud-allegations-now-rope-abortion-industry-behemoth/",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "NIH Capture / Pharma Fraud",
+      "topic": "Healthcare Billing / Institutional Fraud",
+      "suppression_score": 3,
+      "age": ""
+    },
     {
       "title": "Eli Lilly Whistleblower Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use \u2014 Pharma's Off-Label Playbook Exposed Again",
       "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to Mounjaro being promoted for weight loss prior to FDA approval \u2014 a textbook off-label marketing violation. The case exposes the routine pressure pharma companies place on reps to push blockbuster drugs beyond their sanctioned indications. Lilly denies wrongdoing, but the pattern mirrors prior off-label scandals that cost the industry billions in DOJ settlements.",
@@ -95,18 +191,6 @@
       "category": "Metabolic Research / Suppressed Research",
       "topic": "Hepatology / Fibrosis",
       "suppression_score": 2,
-      "age": ""
-    },
-    {
-      "title": "Eli Lilly Whistleblower Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro for weight loss prior to FDA approval \u2014 a textbook case of pharma prioritizing market expansion over regulatory compliance. The allegation points to a sales culture that weaponizes reps against patients and punishes internal dissent. Lilly denies wrongdoing, but the lawsuit puts a spotlight on how blockbuster drugs get pre-sold to a market before safety data is fully established.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Pharmaceutical Regulation",
-      "suppression_score": 4,
       "age": ""
     },
     {
@@ -275,90 +359,6 @@
       "category": "Metabolic Research / Suppressed Research",
       "topic": "Oncology",
       "suppression_score": 2,
-      "age": ""
-    },
-    {
-      "title": "Eli Lilly Silenced Its Own Sales Rep for Blowing the Whistle on Illegal Mounjaro Weight-Loss Promotion",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after refusing to pitch Mounjaro for weight loss prior to FDA approval \u2014 a textbook off-label promotion scheme. If true, this means one of the world's largest pharmaceutical companies was running an illegal marketing operation while regulators looked the other way. The whistleblower's firing sends a chilling message to anyone inside pharma who dares to speak up.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Whistleblower",
-      "topic": "Metabolic / Obesity",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Rezdiffra Whistleblower: Madrigal Pharmaceuticals Buried Liver Injury Data and Pushed Out the Executive Who Noticed",
-      "summary": "Former clinical chief Michael Charlton alleges Madrigal Pharmaceuticals forced him out after he raised red flags about liver-injury signals tied to their flagship drug Rezdiffra \u2014 which the FDA approved anyway. This is the suppression-and-retaliation playbook in its purest form: silence the internal dissenter, ship the product, let patients bear the risk. The FDA's approval and existing warnings are now under a shadow of compromised data integrity.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/madrigal-executive-lawsuit-rezdiffra-liver-injury-data-480896",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Whistleblower",
-      "topic": "Hepatology / Liver Disease",
-      "suppression_score": 5,
-      "age": ""
-    },
-    {
-      "title": "Federal Employees Sue Over 'Gender-Affirming Care' Catastrophe \u2014 Bodies Destroyed, Complications Covered Up",
-      "summary": "Federal employees enrolled in government insurance plans are filing a class action lawsuit detailing severe, disfiguring complications from gender-affirming surgeries and hormone therapies, including the need for additional corrective surgeries. These are not fringe cases \u2014 these are government-insured patients alleging systemic failure to disclose surgical risks. The medical establishment's refusal to track and publish complication rates has left patients without informed consent.",
-      "source": "Just The News",
-      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Suppressed Safety Data / Medical Censorship",
-      "topic": "Endocrinology / Surgical Complications",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "mRNA Shots Called 'Deadliest Product in History' by McCullough Foundation Epidemiologist \u2014 Flu Vaccine Fraud Exposed in Same Breath",
-      "summary": "Epidemiologist Nicolas Hulscher of the McCullough Foundation laid out a sweeping indictment of mRNA COVID vaccines and routine influenza vaccine fraud in a long-form interview, citing mortality signal data the mainstream press refuses to cover. Hulscher argues the VAERS underreporting problem means the true adverse event toll is orders of magnitude larger than officially acknowledged. This is the kind of analysis that gets researchers deplatformed \u2014 which is exactly why it matters.",
-      "source": "Activist Post",
-      "url": "https://activistpost.com/the-deadliest-product-in-history-what-nicolas-hulscher-taught-me-about-mrna-shots-flu-vaccine-fraud-and-natural-cancer-cures/",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events / Pharma Fraud",
-      "topic": "COVID / Influenza / Vaccine Safety",
-      "suppression_score": 5,
-      "age": ""
-    },
-    {
-      "title": "CityU Researchers Find Fructose Can Suppress Liver Cancer \u2014 Will the Sugar Narrative Ever Be Allowed to Get Complicated?",
-      "summary": "Researchers at City University of Hong Kong have identified a mechanism by which fructose suppresses liver cancer \u2014 a finding that cuts directly against the monolithic 'fructose is poison' narrative that has dominated nutrition science for a decade. This does not exonerate high-fructose corn syrup or industrial sugar processing, but it does expose how reductive dietary dogma gets locked in by institutional funding and industry pressure. Nuance in nutrition science remains a career risk.",
-      "source": "Antara News",
-      "url": "https://en.antaranews.com/news/440683/cityuhk-researchers-reveal-how-fructose-can-suppress-liver-cancer-opening-a-new-therapeutic-avenue",
-      "date": "2026-11-11",
-      "pillar": "vindicated",
-      "category": "Metabolic Research / Nutrition Science",
-      "topic": "Oncology / Hepatology / Dietary Science",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Google Whistleblower Breaks NDA to Expose Project Nimbus \u2014 AI Weaponized for Surveillance While Corporate Media Stays Silent",
-      "summary": "Sofia Liguori, a Google insider, broke her non-disclosure agreement to expose Project Nimbus \u2014 a contract supplying AI infrastructure to a foreign government's military and surveillance apparatus \u2014 triggering a partial corporate U-turn on silencing former employees. While this is a tech story, it is also a suppression story: NDA culture is now being used to bury institutional wrongdoing across medicine, defense, and AI simultaneously. Whistleblowers in every field are watching this case.",
-      "source": "Juan Cole / Informed Comment",
-      "url": "https://www.juancole.com/2026/11/google-whistleblower-breaking.html",
-      "date": "2026-11-11",
-      "pillar": "uncaged",
-      "category": "Whistleblower",
-      "topic": "AI / Institutional Censorship / NDA Suppression",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Mercola on Zeta Potential and Vaccine Injury: The Blood-Sludging Mechanism Big Medicine Won't Discuss",
-      "summary": "A Mercola.com analysis revisits the biophysical theory that vaccine adjuvants and ingredients disrupt zeta potential \u2014 the electrical charge that keeps red blood cells from clumping \u2014 producing blood sludging, microclotting, and systemic injury that mainstream diagnosticians consistently misattribute or miss entirely. The theory has not been refuted so much as ignored, which is how inconvenient mechanisms get buried in an era of regulatory capture. Complex post-vaccine illness continues to be dismissed as psychosomatic.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/11/zeta-potential-vaccine-injuries-blood-sludging.aspx",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events / Suppressed Research",
-      "topic": "Cardiovascular / Hematology / Vaccine Safety",
-      "suppression_score": 4,
       "age": ""
     }
   ]
