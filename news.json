@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-15T13:39:55.717319+00:00",
+  "updated": "2026-11-15T22:37:17.630234+00:00",
   "articles": [
     {
       "title": "Eli Lilly Whistleblower: Rep Fired for Refusing to Push Mounjaro as Unapproved Weight-Loss Drug",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro for weight loss prior to FDA approval \u2014 a textbook case of pharma's willingness to silence internal dissent to protect blockbuster revenue. If the allegations hold, Lilly was using its sales force to circumvent the approval process while patients bore the risk. This is exactly the kind of whistleblower account that gets buried under NDAs and corporate legal teams.",
+      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro for weight loss prior to FDA approval \u2014 a textbook case of pharma pushing products beyond their sanctioned indications for profit. If true, this exposes the routine pressure placed on sales reps to blur regulatory lines while executives maintain plausible deniability. Lilly denies wrongdoing, but the pattern of off-label promotion in Big Pharma is well-documented and rarely punished adequately.",
       "source": "Medical Daily",
       "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
       "date": "2026-11-11",
@@ -11,6 +11,90 @@
       "category": "Pharma Fraud / Whistleblower",
       "topic": "Metabolic / Obesity",
       "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Gender Medicine's Hidden Casualties: Federal Employees Sue Over Surgical Complications Government Won't Acknowledge",
+      "summary": "Federal employees in a class action lawsuit are describing devastating physical complications from gender-affirming surgeries and hormonal interventions \u2014 complications that require additional corrective procedures and that the medical establishment has systematically downplayed. The lawsuit challenges the elimination of federal insurance coverage for these treatments, but the buried story is the harm data that has never been subject to rigorous independent long-term study. These are real patients describing real injuries that fall outside the approved narrative.",
+      "source": "Just The News",
+      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Whistleblower / Replication Crisis",
+      "topic": "Endocrinology / Surgical Outcomes",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Cancer's Antioxidant Addiction: Nature Publishes What Oncology Textbooks Have Ignored for Decades",
+      "summary": "A Perspective in Nature Oncology details how cancer cells exploit antioxidant pathways to fuel tumor growth, drive metastasis, and resist therapy \u2014 a metabolic framework that challenges the oxidative-stress dogma underpinning billions in chemotherapy investment. Researcher Navdeep Chandel argues that stage-specific antioxidant dependencies in cancer are therapeutically exploitable, a finding with profound implications for why standard-of-care treatments repeatedly fail late-stage patients. This metabolic lens on cancer has been sidelined for decades in favor of genetic mutation narratives that conveniently align with patent-driven drug development.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41568-026-00997-x",
+      "date": "2026-11-11",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Oncology",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Mercola on Zeta Potential and Vaccine Injury: The Blood-Sludging Mechanism Mainstream Medicine Refuses to Study",
+      "summary": "A Mercola analysis explores the biophysical mechanism of zeta potential disruption as a unifying explanation for vaccine-associated injuries, including blood viscosity changes and clotting \u2014 a hypothesis that remains entirely outside NIH-funded research priorities. The piece argues that adjuvants and excipients in vaccine formulations may disrupt the electrokinetic charge balance of blood cells, leading to aggregation and downstream cardiovascular events that are misclassified or dismissed. With VAERS data showing thousands of circulatory adverse events post-vaccination, the refusal to investigate mechanism is not scientific caution \u2014 it is institutional obstruction.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/11/zeta-potential-vaccine-injuries-blood-sludging.aspx",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events / NIH Capture",
+      "topic": "COVID / Cardiovascular",
+      "suppression_score": 5,
+      "age": ""
+    },
+    {
+      "title": "Delirium's Dirty Secret: Neuroscience Finally Confronts the Neuroinflammatory Crisis Hospitals Create and Then Ignore",
+      "summary": "A landmark review in Nature Neuroscience details the neurophysiological underpinnings of delirium \u2014 a massively underdiagnosed acute brain syndrome that hits up to 50% of ICU patients and is strongly linked to dementia onset. The review implicates neuroinflammation and metabolic disruption as central drivers, mechanisms that point directly to iatrogenic causes including polypharmacy and hospital-acquired sepsis. That this syndrome remains 'neglected' despite its prevalence is a damning indictment of a medical system that profits from treating the downstream dementia it helps create.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41583-026-01092-8",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Replication Crisis / Metabolic Research",
+      "topic": "Neurology / Mental Health",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Google Whistleblower Breaks NDA: AI Weaponized for Surveillance While Big Tech Silences Its Own Researchers",
+      "summary": "Sofia Liguori, a former Google employee, broke her non-disclosure agreement to expose Project Nimbus \u2014 a contract supplying AI infrastructure to a foreign military \u2014 and describes a corporate culture of enforced silence that directly parallels the suppression mechanisms operating in medical research institutions. Her account reveals how NDA weaponization is a cross-sector tool used by powerful institutions to bury inconvenient truths, the same mechanism used against pharma whistleblowers and vaccine safety researchers. The suppression of scientific and technical dissent is a systemic problem, and Liguori's case names names where others have stayed silent.",
+      "source": "Juan Cole / openDemocracy",
+      "url": "https://www.juancole.com/2026/11/google-whistleblower-breaking.html",
+      "date": "2026-11-11",
+      "pillar": "uncaged",
+      "category": "Whistleblower",
+      "topic": "Medical Censorship / Institutional Suppression",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Liver Fluke miRNA Suppresses Fibrosis Via TGF-\u03b2 Pathway: Nature Is Already Running the Trials Pharma Won't Fund",
+      "summary": "Researchers have identified a microRNA delivered by the liver fluke Clonorchis sinensis that suppresses liver fibrosis by blocking the TGF-\u03b2/Smad and PI3K/AKT signaling cascades \u2014 pathways that are central targets in expensive pharmaceutical pipeline drugs. The irony is sharp: a parasitic organism has evolved a molecular tool that outperforms the patented compounds dominating hepatology conferences, and this research is published in an open-access journal rather than fast-tracked into clinical development. Parasitic-derived biologics represent a radical alternative therapeutic paradigm that the patent system has every incentive to ignore.",
+      "source": "PLOS Pathogens",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014787",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Metabolic Research / Pharma Fraud",
+      "topic": "Hepatology / Oncology",
+      "suppression_score": 2,
+      "age": ""
+    },
+    {
+      "title": "Planned Parenthood Faces $1.8 Billion Medicaid Fraud Allegations: The Taxpayer-Funded Behemoth Finally in the Crosshairs",
+      "summary": "Allegations of Medicaid fraud totaling approximately $1.8 billion in improper reimbursements are now directed at Planned Parenthood, one of the most politically insulated healthcare organizations in America \u2014 an organization whose federal funding has historically been shielded from audit scrutiny by its political allies. If the allegations are substantiated, this represents one of the largest healthcare billing fraud cases involving a nonprofit, exposing how ideological protection enables financial misconduct at scale. The same media infrastructure that aggressively covers pharma billing scandals has been conspicuously quiet on this case.",
+      "source": "WND.com",
+      "url": "https://www.wnd.com/2026/11/medicaid-fraud-allegations-now-rope-abortion-industry-behemoth/",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "Pharma Fraud / NIH Capture",
+      "topic": "Healthcare Billing / Institutional Fraud",
+      "suppression_score": 3,
       "age": ""
     },
     {
@@ -275,90 +359,6 @@
       "category": "Pharma Fraud / NIH Capture",
       "topic": "Healthcare Billing / Federal Oversight",
       "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Liver Fluke miRNA Suppresses Fibrosis Via TGF-\u03b2 Pathway \u2014 Parasite Biology Points to Drug Targets Big Pharma Hasn't Patented Yet",
-      "summary": "Researchers publishing in PLOS Pathogens found that extracellular vesicles from the liver fluke Clonorchis sinensis carry a microRNA \u2014 csi-miR-71a \u2014 that actively suppresses liver fibrosis by targeting the TGF-\u03b2/Smad and PI3K/AKT signaling pathways. The discovery that a parasite has evolved a molecule capable of reversing fibrotic liver disease opens a metabolic and biological intervention pathway that exists entirely outside the pharmaceutical development pipeline. This kind of mechanistic insight from parasitology routinely fails to attract the funding or clinical translation it warrants because no profitable drug owns the pathway.",
-      "source": "PLOS Pathogens",
-      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014787",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Metabolic Research / Suppressed Research",
-      "topic": "Hepatology / Fibrosis",
-      "suppression_score": 2,
-      "age": ""
-    },
-    {
-      "title": "Gender Medicine Patients Sue: Surgeries Left Bodies Destroyed, Complications Covered Up",
-      "summary": "Federal employees enrolled in government-backed gender-affirming care insurance programs are now detailing severe, permanent physical damage in a class action lawsuit \u2014 complications that proponents of these interventions systematically downplayed or omitted from public discourse. Plaintiffs report needing additional corrective surgeries to address disfiguring outcomes, raising urgent questions about informed consent and the medical establishment's suppression of adverse outcome data. This is what happens when ideology overrides evidence-based medicine and dissenting clinicians are silenced.",
-      "source": "Just The News",
-      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Suppressed Safety Data",
-      "topic": "Surgical / Endocrine Intervention",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Antioxidants Are Fueling Cancer \u2014 The Metabolic Paradigm Medicine Doesn't Want You Thinking About",
-      "summary": "A new Perspective in Nature Reviews Cancer challenges the standard pro-antioxidant narrative pushed by the supplement industry and largely unchallenged by mainstream oncology, showing that cancer cells exploit antioxidant pathways to survive, metastasize, and resist therapy. Researcher Navdeep Chandel details how stage-specific antioxidant dependencies in tumors actively shield cancer from ferroptotic cell death \u2014 a mechanism that upends decades of 'antioxidants are good' messaging. The implications for how oncology protocols and dietary supplement recommendations have been designed \u2014 and who benefits financially \u2014 demand serious scrutiny.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41568-026-00997-x",
-      "date": "2026-11-11",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Oncology",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Delirium's Neuroinflammatory Engine: What the Brain Crisis Epidemic Reveals About Ignored Metabolic Medicine",
-      "summary": "A major review in Nature Neuroscience confirms that delirium \u2014 affecting millions of hospitalized patients annually \u2014 is driven by neuroinflammation and metabolic dysfunction, mechanisms that have been systematically deprioritized in favor of pharmaceutical symptom management. The authors link delirium directly to dementia progression, an association the medical mainstream has long underweighted in clinical practice and research funding priorities. The metabolic and neuroimmune framework outlined here vindicates researchers who have argued for years that brain dysfunction is a whole-body metabolic crisis, not a psychiatric quirk to be sedated.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41583-026-01092-8",
-      "date": "2026-11-11",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Neurology",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Planned Parenthood Faces $1.8 Billion Medicaid Fraud Allegations \u2014 The Taxpayer Reckoning Begins",
-      "summary": "A lawsuit seeking approximately $1.8 billion in Medicaid reimbursements alleges systemic fraud by Planned Parenthood, one of the most politically insulated healthcare organizations in America. For years, critics who raised billing irregularities were dismissed as politically motivated \u2014 now the legal machinery is catching up to what whistleblowers alleged long ago. The case raises foundational questions about how federal health dollars are audited when the recipient organization enjoys bipartisan protection and media deference.",
-      "source": "WND.com",
-      "url": "https://www.wnd.com/2026/11/medicaid-fraud-allegations-now-rope-abortion-industry-behemoth/",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Healthcare Billing / Federal Funds",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Google Whistleblower Breaks NDA: AI, War Contracts, and the Silencing of Internal Dissent",
-      "summary": "Sofia Liguori, a former Google employee, has gone public about Project Nimbus \u2014 the company's AI contract with the Israeli military \u2014 and the aggressive NDA enforcement used to prevent ex-staff from speaking out. While not a medical story, the mechanics of corporate suppression she describes \u2014 termination, legal threats, enforced silence \u2014 are identical to those used against pharmaceutical and medical whistleblowers worldwide. Her case is a window into how institutional power neutralizes truth-tellers across every sector touching public interest.",
-      "source": "Juan Cole / openDemocracy",
-      "url": "https://www.juancole.com/2026/11/google-whistleblower-breaking.html",
-      "date": "2026-11-11",
-      "pillar": "uncaged",
-      "category": "Whistleblower",
-      "topic": "Institutional Suppression / Tech",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Mercola: Zeta Potential, Blood Sludging, and the Vaccine Injury Mechanism Medicine Won't Discuss",
-      "summary": "Drawing on the concept of zeta potential \u2014 the electrical charge that keeps red blood cells from clumping \u2014 this analysis argues that vaccine adjuvants and excipients may disrupt blood cell dispersion, contributing to microclotting and the constellation of symptoms labeled as 'long COVID' or dismissed as psychosomatic. The underlying biophysics is documented in peer-reviewed literature but has never been applied to vaccine safety evaluation by FDA or CDC. If the mechanism holds, it represents a plausible unifying explanation for adverse events that VAERS data has flagged and regulators have ignored.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/11/zeta-potential-vaccine-injuries-blood-sludging.aspx",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Suppressed Safety Data",
-      "topic": "COVID / Vaccine Adverse Events",
-      "suppression_score": 5,
       "age": ""
     }
   ]
