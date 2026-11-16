@@ -1,6 +1,66 @@
 {
-  "updated": "2026-11-15T22:37:17.630234+00:00",
+  "updated": "2026-11-16T05:29:49.103883+00:00",
   "articles": [
+    {
+      "title": "Eli Lilly Whistleblower: Rep Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
+      "summary": "A former Eli Lilly sales representative alleges she was terminated after refusing to promote Mounjaro for weight-loss indications before the drug received FDA approval for that use \u2014 a textbook off-label marketing scheme. If proven, this represents illegal promotion that exposes patients to risks never properly disclosed or consented to. Lilly denies wrongdoing, but the pattern fits a pharma industry with billions in motive and a long history of exactly this conduct.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Metabolic / Obesity",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Gender Medicine's Hidden Complication Crisis: Federal Employees Sue Over Surgical Damage and Insurance Trap",
+      "summary": "Federal employees enrolled in gender-affirming care programs are now detailing in court filings the severe surgical complications they suffered \u2014 complications that required additional corrective procedures. The lawsuit exposes how institutional insurance coverage locked patients into ongoing medical dependency while burying the informed-consent question of long-term harm. This is precisely the kind of adverse outcome data that regulators and advocacy groups have systematically discouraged from entering the public record.",
+      "source": "Just The News",
+      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Surgical / Endocrinology",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Cancer's Dirty Secret: Tumors Weaponize Antioxidant Pathways to Survive Chemo and Spread",
+      "summary": "A Nature Perspective authored by Navdeep Chandel reveals that cancers exploit antioxidant pathways \u2014 the same pathways patients are told to supplement \u2014 to fuel metastasis, resist therapy, and evade ferroptosis-based cell death. This metabolic framing of cancer contradicts the dominant gene-mutation narrative that has absorbed trillions in research funding with marginal survival gains. Stage-specific antioxidant dependencies may represent a therapeutic lever that the industry has had little financial incentive to pursue.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41568-026-00997-x",
+      "date": "2026-11-11",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Oncology",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Delirium Declared a 'Neglected' Brain Crisis \u2014 Neuroinflammation and Metabolism at the Core, Not Genetics",
+      "summary": "A major Nature Reviews Neuroscience review confirms delirium \u2014 affecting millions of hospitalized patients annually and strongly linked to dementia progression \u2014 has been systematically neglected by the medical establishment. The authors identify metabolic dysfunction and neuroinflammation as central mechanisms, not heritable disease, pointing directly toward modifiable environmental and physiological triggers that drug-focused psychiatry has ignored for decades. The neglect of this condition, despite its massive prevalence, reflects a research funding structure that rewards patentable targets over mechanistic understanding.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41583-026-01092-8",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Psychiatry",
+      "topic": "Neurology / Mental Health",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Parasite MicroRNA Suppresses Liver Fibrosis \u2014 Findings That Could Reshape Hepatic Disease Treatment Are Buried in a Niche Journal",
+      "summary": "Researchers have found that microRNAs delivered by liver fluke extracellular vesicles actively suppress fibrosis by blocking TGF-\u03b2 and PI3K/AKT signaling \u2014 two of the most consequential pathways in chronic liver disease. The therapeutic implications for non-parasite-related liver fibrosis, including NASH and cirrhosis, are significant and largely unexplored by mainstream hepatology. Research of this nature, pointing toward biological rather than pharmaceutical mechanisms of healing, rarely receives the follow-up funding it warrants.",
+      "source": "PLOS Pathogens",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014787",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Metabolic Research",
+      "topic": "Hepatology / Gastroenterology",
+      "suppression_score": 2,
+      "age": ""
+    },
     {
       "title": "Eli Lilly Whistleblower: Rep Fired for Refusing to Push Mounjaro as Unapproved Weight-Loss Drug",
       "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro for weight loss prior to FDA approval \u2014 a textbook case of pharma pushing products beyond their sanctioned indications for profit. If true, this exposes the routine pressure placed on sales reps to blur regulatory lines while executives maintain plausible deniability. Lilly denies wrongdoing, but the pattern of off-label promotion in Big Pharma is well-documented and rarely punished adequately.",
@@ -95,18 +155,6 @@
       "category": "Pharma Fraud / NIH Capture",
       "topic": "Healthcare Billing / Institutional Fraud",
       "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Gender Medicine's Hidden Complication Crisis: Federal Employees Sue Over Surgical Damage and Insurance Trap",
-      "summary": "Federal employees in a class action lawsuit are describing severe, ongoing physical complications from gender-affirming surgeries \u2014 complications requiring additional corrective procedures \u2014 while simultaneously arguing they cannot safely stop hormone therapy. These are the real-world safety signals that gender medicine's most vocal institutional defenders have dismissed as anti-trans rhetoric, shutting down legitimate clinical scrutiny. The suppression of complication data in this space represents one of the most glaring failures of evidence-based medicine in a generation.",
-      "source": "Just The News",
-      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Suppressed Safety Data / Whistleblower",
-      "topic": "Endocrinology / Surgery",
-      "suppression_score": 4,
       "age": ""
     },
     {
@@ -310,54 +358,6 @@
       "pillar": "vindicated",
       "category": "Metabolic Research",
       "topic": "Oncology",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Vaccine Injury Mechanism Gets a Name: Zeta Potential Collapse and Blood Sludging \u2014 What Your Doctor Was Never Told",
-      "summary": "Mercola.com aggregates emerging research on zeta potential disruption as a proposed biophysical mechanism behind vaccine-associated injuries, specifically the tendency of injected adjuvants and nanoparticles to collapse the electrochemical charge that keeps red blood cells from clumping. The 'blood sludging' hypothesis offers a unifying explanation for a cluster of post-injection symptoms \u2014 clotting, fatigue, neurological fog \u2014 that VAERS captures but mainstream medicine refuses to mechanistically investigate. The diagnostic failure of physicians confronting these complex presentations is highlighted as a systemic, not incidental, problem.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/11/zeta-potential-vaccine-injuries-blood-sludging.aspx",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events / Suppressed Safety Data",
-      "topic": "COVID / Immunology",
-      "suppression_score": 5,
-      "age": ""
-    },
-    {
-      "title": "Delirium's Neuroinflammatory Roots Implicate the Same Systemic Failures Medicine Keeps Ignoring",
-      "summary": "A Nature Reviews Neuroscience paper by Cunningham and Kimchi details the neurophysiological underpinnings of delirium \u2014 a massively underdiagnosed acute brain syndrome \u2014 identifying metabolic disruption and neuroinflammation as core drivers. The findings dovetail with suppressed research linking hospital-administered drugs, sedatives, and systemic inflammation to accelerated cognitive decline and dementia. That delirium is described as 'neglected' by its own authors in a flagship journal is a tacit admission that the medical system has chronically deprioritized understanding a condition it routinely causes.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41583-026-01092-8",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Metabolic Research / Psychiatry",
-      "topic": "Neurology / Mental Health",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Google Whistleblower Breaks NDA to Expose Project Nimbus \u2014 The AI-to-Military Pipeline No One Was Supposed to Know About",
-      "summary": "Sofia Liguori, a former Google employee, broke her non-disclosure agreement to expose Project Nimbus \u2014 Google's cloud and AI contract with the Israeli military \u2014 and the company's internal campaign to silence employees who objected. Her testimony directly implicates tech-sector NDA culture as a mechanism of scientific and ethical suppression, mirroring how pharma companies silence clinical researchers. The fact that Google reversed course on gagging ex-staff only after public exposure confirms that institutional silence requires active enforcement.",
-      "source": "Juan Cole / openDemocracy",
-      "url": "https://www.juancole.com/2026/11/google-whistleblower-breaking.html",
-      "date": "2026-11-11",
-      "pillar": "uncaged",
-      "category": "Whistleblower",
-      "topic": "AI / Institutional Censorship",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Planned Parenthood Faces $1.8 Billion Medicaid Fraud Allegations \u2014 The Billing Scandal the Media Won't Lead With",
-      "summary": "Legal proceedings now allege that Planned Parenthood engaged in Medicaid fraud to the tune of approximately $1.8 billion in improper reimbursements, in a case seeking full taxpayer recovery. The allegations fit a documented pattern of federally funded health organizations operating with minimal financial accountability while receiving blanket institutional protection from regulators. If the fraud claims are substantiated, the case represents one of the largest healthcare billing scandals involving a nonprofit recipient of public health funds.",
-      "source": "WND.com",
-      "url": "https://www.wnd.com/2026/11/medicaid-fraud-allegations-now-rope-abortion-industry-behemoth/",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / NIH Capture",
-      "topic": "Healthcare Billing / Federal Oversight",
       "suppression_score": 3,
       "age": ""
     }
