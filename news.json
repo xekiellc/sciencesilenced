@@ -1,6 +1,78 @@
 {
-  "updated": "2026-11-16T05:29:49.103883+00:00",
+  "updated": "2026-11-16T15:11:42.839075+00:00",
   "articles": [
+    {
+      "title": "Eli Lilly Whistleblower Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
+      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro as a weight-loss drug prior to FDA approval \u2014 a textbook case of pharma reps being punished for refusing to break the rules. The lawsuit exposes the routine pressure companies place on field staff to expand drug markets beyond approved indications, maximizing revenue at patient safety's expense. Lilly denies wrongdoing, but the pattern fits a well-documented industry playbook of off-label promotion followed by denial.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Metabolic / Obesity",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Gender-Affirming Care Complications Silenced: Federal Employees Sue Over Surgical Disasters",
+      "summary": "Federal employees enrolled in government health insurance are coming forward in a class action lawsuit detailing severe, ongoing physical harm from gender-affirming surgeries and hormone treatments \u2014 complications the mainstream medical establishment has consistently downplayed or denied. Plaintiffs describe needing additional corrective surgeries to address disfiguring outcomes, while also facing documented health risks from abrupt hormone discontinuation. These are the adverse outcomes that gender medicine's institutional gatekeepers have worked to keep out of the clinical literature.",
+      "source": "Just The News",
+      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
+      "date": "2026-11-11",
+      "pillar": "suppressed",
+      "category": "Pharma Fraud",
+      "topic": "Endocrinology / Surgical Outcomes",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "Cancer's Antioxidant Addiction: The Metabolic Truth Big Oncology Keeps Burying",
+      "summary": "A Nature Perspectives piece confirms what metabolic cancer researchers have argued for years \u2014 that cancer cells exploit antioxidant pathways to survive, metastasize, and resist therapy, including shielding themselves from ferroptosis. This stage-specific antioxidant dependency has profound implications for treatment design that challenge the cytotoxic-only paradigm dominating oncology funding. The fact that this metabolic framework is now appearing in a mainstream journal signals slow, grudging acknowledgment of what alternative cancer researchers have been suppressed for saying for decades.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41568-026-00997-x",
+      "date": "2026-11-11",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Oncology",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Planned Parenthood Faces $1.8 Billion Medicaid Fraud Allegations \u2014 Where Is the Mainstream Coverage?",
+      "summary": "Allegations of Medicaid fraud totaling approximately $1.8 billion in improper reimbursements are now directed at Planned Parenthood, one of the most politically protected healthcare organizations in the United States. The case raises urgent questions about whether federally subsidized healthcare organizations are held to the same legal and financial accountability standards as other providers \u2014 or whether political alignment buys immunity from scrutiny. The near-total silence from legacy media on a billion-dollar fraud allegation against a favored institution is itself a form of institutional suppression.",
+      "source": "WND.com",
+      "url": "https://www.wnd.com/2026/11/medicaid-fraud-allegations-now-rope-abortion-industry-behemoth/",
+      "date": "2026-11-11",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "Healthcare Fraud / Federal Funding",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Delirium's Neuroinflammatory Engine: The Brain Dysfunction Mainstream Neurology Has Neglected for Decades",
+      "summary": "A major review in Nature Neuroscience finally gives serious academic attention to delirium \u2014 a widespread, devastating acute brain syndrome that has been chronically under-researched and undertreated despite its strong association with long-term dementia risk. The review's focus on metabolic disruption and neuroinflammation as core drivers aligns with frameworks that have long been marginalized in favor of pharmaceutical symptom management. The fact that this condition affects millions of hospitalized patients annually while receiving a fraction of neurology's research funding is a scandal hiding in plain sight.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41583-026-01092-8",
+      "date": "2026-11-11",
+      "pillar": "uncaged",
+      "category": "Metabolic Research",
+      "topic": "Neurology",
+      "suppression_score": 2,
+      "age": ""
+    },
+    {
+      "title": "Parasite-Derived Vesicles Suppress Liver Fibrosis: The Antiparasitic Pathway Pharma Doesn't Want to Fund",
+      "summary": "Researchers have identified that extracellular vesicles from the liver fluke Clonorchis sinensis carry microRNAs that suppress liver fibrosis by targeting key inflammatory signaling pathways \u2014 TGF-\u03b2/Smad and PI3K/AKT \u2014 that drive chronic liver disease. This finding opens a potential non-pharmaceutical avenue for treating fibrosis conditions affecting hundreds of millions globally, using mechanisms derived from organisms that have co-evolved with the human liver. Don't hold your breath for NIH to redirect funding from blockbuster antifibrotic drug development toward investigating what a parasite already knows.",
+      "source": "PLOS Pathogens",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014787",
+      "date": "2026-11-11",
+      "pillar": "uncaged",
+      "category": "Metabolic Research",
+      "topic": "Hepatology / Infectious Disease",
+      "suppression_score": 2,
+      "age": ""
+    },
     {
       "title": "Eli Lilly Whistleblower: Rep Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
       "summary": "A former Eli Lilly sales representative alleges she was terminated after refusing to promote Mounjaro for weight-loss indications before the drug received FDA approval for that use \u2014 a textbook off-label marketing scheme. If proven, this represents illegal promotion that exposes patients to risks never properly disclosed or consented to. Lilly denies wrongdoing, but the pattern fits a pharma industry with billions in motive and a long history of exactly this conduct.",
@@ -230,18 +302,6 @@
       "age": ""
     },
     {
-      "title": "Eli Lilly Whistleblower Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro as a weight-loss drug before FDA approval for that indication. The case exposes the routine pharma playbook: build market demand before regulatory approval, then punish internal dissenters who won't play along. Lilly denies wrongdoing, but the pattern fits decades of documented off-label marketing fraud at major drug companies.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Whistleblower",
-      "topic": "Metabolic / Obesity",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
       "title": "Gender Transition Patients Sue: Gruesome Surgical Complications Hidden From Federal Employees",
       "summary": "Federal employees enrolled in government insurance for gender-affirming care are filing a class action lawsuit detailing severe, undisclosed surgical complications \u2014 including injuries requiring corrective procedures. The case raises urgent questions about whether catastrophic adverse outcomes were systematically downplayed to maintain insurance coverage for these procedures. This is the informed consent and long-term outcomes data the medical establishment has refused to collect rigorously.",
       "source": "Just The News",
@@ -299,66 +359,6 @@
       "category": "Metabolic Research",
       "topic": "Hepatology / Fibrosis",
       "suppression_score": 2,
-      "age": ""
-    },
-    {
-      "title": "Mercola on Zeta Potential and Vaccine Injury: The Blood-Sludging Mechanism Medicine Won't Measure",
-      "summary": "A Mercola deep-dive examines zeta potential \u2014 the electrochemical charge that keeps blood cells from clumping \u2014 as a mechanistic explanation for a wide range of post-vaccine injury presentations, including clotting, fatigue, and cardiovascular events. The hypothesis that injectable adjuvants and nanoparticles disturb zeta potential and cause blood sludging remains entirely outside the FDA's post-market safety monitoring framework and VAERS analysis. If this mechanism is real, it would explain adverse events the system is structurally designed not to find.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/11/zeta-potential-vaccine-injuries-blood-sludging.aspx",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events / Suppressed Safety Data",
-      "topic": "COVID / Cardiovascular",
-      "suppression_score": 5,
-      "age": ""
-    },
-    {
-      "title": "Planned Parenthood Hit With $1.8 Billion Medicaid Fraud Allegations \u2014 The Health Establishment's Sacred Cow Finally Gets Audited",
-      "summary": "Medicaid fraud allegations targeting Planned Parenthood now seek approximately $1.8 billion in taxpayer reimbursement, representing one of the largest healthcare billing fraud cases in the reproductive health sector. The case raises fundamental questions about how federally protected health organizations escape the billing scrutiny that destroys smaller independent practices. If any other provider network faced these numbers, the FDA and HHS would have acted years ago.",
-      "source": "WND.com",
-      "url": "https://www.wnd.com/2026/11/medicaid-fraud-allegations-now-rope-abortion-industry-behemoth/",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "NIH Capture / Pharma Fraud",
-      "topic": "Healthcare Billing / Institutional Fraud",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Eli Lilly Whistleblower Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use \u2014 Pharma's Off-Label Playbook Exposed Again",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to Mounjaro being promoted for weight loss prior to FDA approval \u2014 a textbook off-label marketing violation. The case exposes the routine pressure pharma companies place on reps to push blockbuster drugs beyond their sanctioned indications. Lilly denies wrongdoing, but the pattern mirrors prior off-label scandals that cost the industry billions in DOJ settlements.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Whistleblower",
-      "topic": "Metabolic / Obesity",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Gender-Affirming Care Left Federal Employees Disfigured \u2014 And Now They're Suing for the Truth",
-      "summary": "Federal employees in a class action lawsuit are describing severe, ongoing physical complications from gender-affirming surgeries and hormone treatments \u2014 complications the medical establishment has systematically downplayed. Patients describe needing additional corrective surgeries to address what they call 'gruesome' outcomes, while simultaneously being told they cannot safely discontinue hormones. The case tears open the gap between institutional promises of safety and the documented lived harm of patients who trusted the system.",
-      "source": "Just The News",
-      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
-      "date": "2026-11-11",
-      "pillar": "exposed",
-      "category": "Psychiatry / Medical Censorship",
-      "topic": "Endocrinology / Surgical Outcomes",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Cancer's Antioxidant Addiction: The Metabolic Angle Big Oncology Keeps Burying",
-      "summary": "A Nature Perspective authored by Navdeep Chandel details how cancer cells hijack antioxidant pathways to fuel tumor growth, drive metastasis, and evade therapy \u2014 including resistance to ferroptosis-based treatments. This metabolic framing of cancer contradicts the dominant gene-mutation narrative that has absorbed trillions in research funding with declining returns on survival outcomes. The stage-specific antioxidant dependencies Chandel identifies point toward therapeutic angles that fall outside the patent-protected chemotherapy pipeline.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41568-026-00997-x",
-      "date": "2026-11-11",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Oncology",
-      "suppression_score": 3,
       "age": ""
     }
   ]

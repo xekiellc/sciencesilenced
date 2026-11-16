@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-12T23:20:08.498627+00:00",
+  "updated": "2026-11-16T15:11:43.371668+00:00",
   "items": [
+    {
+      "show": "Peter Attia MD",
+      "title": "416 \u2012 The science of mitochondria: their role in health, aging, disease, and much more",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=nYrLMyUP4S0",
+      "date": "2026-11-16T05:00:04+00:00",
+      "age": "10 hrs ago"
+    },
     {
       "show": "Chrome for Developers",
       "title": "How to find memory leaks with Chrome DevTools for agents",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/shorts/wB170KtVhkg",
       "date": "2026-10-12T19:02:51+00:00",
       "age": "18 hrs ago"
-    },
-    {
-      "show": "Peter Attia MD",
-      "title": "Strong convictions, loosely held: how Peter\u2019s views on fasting, keto, exercise, & more have changed",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=6DR8E5QJoCY",
-      "date": "2026-10-12T04:00:13+00:00",
-      "age": "10 hrs ago"
     }
   ]
 }
