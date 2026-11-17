@@ -1,15 +1,51 @@
 {
-  "updated": "2026-11-16T15:11:42.839075+00:00",
+  "updated": "2026-11-17T01:44:02.444365+00:00",
   "articles": [
     {
       "title": "Eli Lilly Whistleblower Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro as a weight-loss drug prior to FDA approval \u2014 a textbook case of pharma reps being punished for refusing to break the rules. The lawsuit exposes the routine pressure companies place on field staff to expand drug markets beyond approved indications, maximizing revenue at patient safety's expense. Lilly denies wrongdoing, but the pattern fits a well-documented industry playbook of off-label promotion followed by denial.",
+      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to off-label promotion of Mounjaro as a weight-loss drug prior to FDA approval \u2014 a textbook case of pharma pushing products beyond their sanctioned indications for profit. If true, this exposes Lilly's sales culture as prioritizing revenue over regulatory compliance and patient safety. The whistleblower's termination fits a well-documented pattern of silencing internal dissent inside Big Pharma.",
       "source": "Medical Daily",
       "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
-      "date": "2026-11-11",
+      "date": "2026-11-01",
       "pillar": "exposed",
-      "category": "Whistleblower",
+      "category": "Whistleblower / Pharma Fraud",
       "topic": "Metabolic / Obesity",
+      "suppression_score": 4,
+      "age": ""
+    },
+    {
+      "title": "NAD Deficiency Is Destroying You \u2014 And Big Pharma Doesn't Want You Buying a $10 Supplement",
+      "summary": "New research in mice shows that Vitamin B3 \u2014 specifically niacinamide \u2014 can reverse body-wide cellular damage caused by NAD loss, a molecule central to energy metabolism, DNA repair, and aging. NAD precursors like niacinamide are cheap, unpatentable, and widely available, which is precisely why they receive almost no funding or mainstream coverage compared to proprietary pharmaceutical interventions. This research adds to a growing body of metabolic science the system has every incentive to ignore.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
+      "date": "2026-11-16",
+      "pillar": "suppressed",
+      "category": "Nutrition Science / Metabolic Research",
+      "topic": "Longevity / Metabolic Health",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Cancer's Secret Weapon Is Antioxidants \u2014 And the Implications Blow Up Standard Oncology",
+      "summary": "A Nature Perspective authored by Navdeep Chandel reveals that cancer cells exploit antioxidant pathways to fuel tumor growth, resist therapy, and evade ferroptosis \u2014 directly challenging the decades-long mainstream push to sell patients antioxidant supplements as cancer-protective. This metabolic reframing of oncology suggests that stage-specific antioxidant dependencies are targetable, yet the finding also implicates billions in supplement and chemotherapy revenues built on incomplete science. The replication crisis in cancer biology has a new, inconvenient data point.",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41568-026-00997-x",
+      "date": "2026-11-01",
+      "pillar": "vindicated",
+      "category": "Replication Crisis / Metabolic Research",
+      "topic": "Oncology",
+      "suppression_score": 3,
+      "age": ""
+    },
+    {
+      "title": "Gender Transition Patients Sue Federal Government Over Insurance for Surgical Complications \u2014 Their Own Bodies Are the Evidence",
+      "summary": "Federal employees are coming forward in a class action lawsuit detailing severe physical harm from gender-affirming surgical procedures, including the need for additional corrective surgeries to address complications they describe as gruesome. These firsthand accounts constitute adverse event data that has been systematically absent from the triumphalist clinical literature promoted by health agencies and medical societies. The case forces into the public record the kind of post-procedure harm documentation that should have been mandatory before these interventions were normalized and insurance-covered.",
+      "source": "Just The News",
+      "url": "https://justthenews.com/politics-policy/health/federal-employees-detail-how-gender-affirming-care-wrecked-their-bodies",
+      "date": "2026-11-01",
+      "pillar": "exposed",
+      "category": "Whistleblower / Medical Censorship",
+      "topic": "Surgery / Endocrinology",
       "suppression_score": 4,
       "age": ""
     },
@@ -323,42 +359,6 @@
       "category": "Metabolic Research",
       "topic": "Oncology",
       "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Delirium Dismissed for Decades: Neuroscience Finally Confronts Medicine's Most Neglected Brain Crisis",
-      "summary": "A landmark review in Nature details the neurophysiological and neuroinflammatory mechanisms behind delirium \u2014 a syndrome affecting millions of hospitalized patients that mainstream medicine has chronically underdiagnosed and undertreated. The metabolic and neuroinflammatory basis outlined here directly implicates hospital-administered drugs, sedatives, and iatrogenic factors that the medical system has no financial incentive to scrutinize. The link to long-term dementia risk alone should have triggered urgent research decades ago.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41583-026-01092-8",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Metabolic Research / Psychiatry",
-      "topic": "Neurology / Mental Health",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Google Whistleblower Breaks NDA: AI Weaponized for War Contracts While Dissent Was Silenced",
-      "summary": "Sofia Liguori, a former Google employee, has gone public about Project Nimbus \u2014 a cloud and AI contract with the Israeli military \u2014 and the company's aggressive legal campaign to silence former staff through NDAs. Her account is a direct window into how tech corporations suppress internal scientific and ethical dissent using the same tools pharma uses: legal threats, termination, and narrative control. The story connects directly to how AI systems embedded in research and health infrastructure can be corrupted by defense and corporate interests.",
-      "source": "Juan Cole / openDemocracy",
-      "url": "https://www.juancole.com/2026/11/google-whistleblower-breaking.html",
-      "date": "2026-11-11",
-      "pillar": "uncaged",
-      "category": "Whistleblower",
-      "topic": "Research Integrity / AI / Censorship",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Parasite-Derived Vesicles Suppress Liver Fibrosis: The Liver Fluke Research That Challenges Pharma's NASH Pipeline",
-      "summary": "Researchers have identified that extracellular vesicles from the liver fluke Clonorchis sinensis carry miRNAs that actively suppress liver fibrosis by targeting TGF-\u03b2/Smad and PI3K/AKT signaling pathways. This parasite-derived mechanism offers a natural template for anti-fibrotic therapy at a time when pharmaceutical companies are racing to patent synthetic molecules hitting the same pathways for NASH and cirrhosis at enormous cost. Don't expect Eli Lilly or AstraZeneca to fund the follow-up.",
-      "source": "PLOS Pathogens",
-      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014787",
-      "date": "2026-11-11",
-      "pillar": "suppressed",
-      "category": "Metabolic Research",
-      "topic": "Hepatology / Fibrosis",
-      "suppression_score": 2,
       "age": ""
     }
   ]
