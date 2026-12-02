@@ -1,8 +1,104 @@
 {
-  "updated": "2026-11-19T15:26:51.693762+00:00",
+  "updated": "2026-12-02T16:31:58.692Z",
   "articles": [
     {
-      "title": "NIAID Gets New Director \u2014 Bhattacharya Declares End to Fauci's 'Mad Science Experiments'",
+      "title": "Heart Attacks Surging in Under-50s — The Data They Don't Want Connected to 2021",
+      "summary": "Heart attack deaths in adults under 50 have climbed roughly 2% annually for over a decade, with a 2026 JAHA study confirming the trend — yet mainstream coverage refuses to examine the post-2021 acceleration or its possible relationship to novel medical interventions. The warning signs are being systematically missed, or deliberately ignored. When young, healthy adults are dying of cardiac events at record rates, the question of causation is not academic — it is a scandal.",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-11-25-heart-attacks-rising-among-people-under-50.html",
+      "date": "2026-11-25",
+      "pillar": "suppressed",
+      "category": "Replication Crisis",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "7 days ago"
+    },
+    {
+      "title": "NHS 'Slaughterhouse' Hospital Forged Death Certificates — Prosecutors Finally Move",
+      "summary": "Scottish prosecutors are now investigating forged death certificates issued at NHS Grampian, the hospital at the center of Scotland's worst-ever NHS scandal. Staff allegedly falsified cause-of-death records, potentially concealing institutional negligence or worse on a systemic scale. Families have been fighting for accountability for years while politicians collected awards.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16329157/Crown-probing-FORGED-death-certificates-NHS-Grampian-hospital.html",
+      "date": "2026-11-23",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Institutional Fraud",
+      "suppression_score": 5,
+      "age": "9 days ago"
+    },
+    {
+      "title": "Organ Harvesting Alert: 'Certified Dead' Patients Were Waking Up — Doctors Raise Alarm",
+      "summary": "Medical professionals are sounding the alarm over proposed protocols that would allow organ harvesting from patients with beating hearts, with whistleblowers documenting cases where patients declared brain-dead subsequently showed signs of life. The push to expand the legal definition of death to meet organ demand is a direct conflict of interest that has been shielded from public scrutiny. This is not a hypothetical ethics debate — it is an active policy fight with life-and-death consequences.",
+      "source": "Wnd.com",
+      "url": "https://www.wnd.com/2026/11/certified-dead-were-waking-up-alarm-sounded-plan/",
+      "date": "2026-11-23",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Organ Transplant Ethics",
+      "suppression_score": 5,
+      "age": "9 days ago"
+    },
+    {
+      "title": "New York Times Manufactures Measles Panic — Seven Hit Pieces and Counting",
+      "summary": "Brownstone Institute's Alan Cassels documents how the New York Times has published at least seven fear-driven articles in 2026 stoking immunological panic over measles, while ignoring the documented harms of vaccine injury and the suppression of natural immunity research. The pattern is not journalism — it is a coordinated pressure campaign to preempt RFK Jr.'s HHS reforms and silence dissent from approved vaccine narratives. Media as pharma's public relations arm, by any honest definition.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
+      "date": "2026-11-23",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "9 days ago"
+    },
+    {
+      "title": "Follow the Money or Lose the Plot: How Pharma Funding Corrupts Every Study You Read",
+      "summary": "Alan Cassels at Brownstone Institute lays out the financial architecture behind medical research corruption — tracing how pharmaceutical money flows through academic institutions, journals, and regulatory bodies to ensure inconvenient data never reaches the public. The piece names the structural incentives that guarantee suppression of unfavorable trial results and manufacture the illusion of scientific consensus. If you trust a study without asking who paid for it, you are not reading science — you are reading advertising.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/if-you-dont-follow-the-money-youve-lost-the-plot/",
+      "date": "2026-11-23",
+      "pillar": "uncaged",
+      "category": "Pharma Fraud",
+      "topic": "Institutional Corruption",
+      "suppression_score": 4,
+      "age": "9 days ago"
+    },
+    {
+      "title": "Brazil Silences Its Own Citizens: Censorship Infrastructure Goes Global",
+      "summary": "Brownstone Institute's Elisabeth Bennink documents firsthand how Brazil's post-election censorship regime is forcing citizens into silence on medical and scientific dissent, with researchers afraid to publish findings that contradict government health narratives. German researcher Simon Goddek describes an atmosphere of self-censorship enforced not by explicit law but by the credible threat of legal and professional destruction. What began as COVID-era emergency powers has calcified into permanent infrastructure for suppressing scientific heterodoxy.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/whispering-at-the-pump-in-brazil/",
+      "date": "2026-11-23",
+      "pillar": "suppressed",
+      "category": "NIH Capture",
+      "topic": "Medical Censorship",
+      "suppression_score": 4,
+      "age": "9 days ago"
+    },
+    {
+      "title": "Robert Malone Chronicles the MAHA Movement: How Tracy Hoeg and the Dissenters Built the Resistance",
+      "summary": "In an excerpt from his new Brownstone Institute book, Robert Malone documents how Dr. Tracy Beth Hoeg and other marginalized researchers became the foundation of the Make America Healthy Again movement after being professionally ostracized for publishing data that contradicted CDC COVID guidance. Malone names the institutional actors who weaponized licensure, funding, and media access to silence legitimate scientific voices during the pandemic. The movement they built is now inside HHS — and the establishment is terrified.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-view-from-butler/",
+      "date": "2026-11-23",
+      "pillar": "vindicated",
+      "category": "Whistleblower",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "9 days ago"
+    },
+    {
+      "title": "Vaccine Religious Exemptions Under Siege: Pennsylvania Parents Fight State-Mandated Injection or Lose Their Children's Education",
+      "summary": "Brownstone Institute documents how Pennsylvania families exercising religious exemptions to vaccination are being systematically pressured, penalized, and threatened with exclusion from public education — a direct assault on bodily autonomy dressed up as public health policy. Gwendolyn Kull details the bureaucratic mechanisms used to make religious objection practically impossible even where it is technically legal. The state is not offering a choice; it is manufacturing compliance through attrition.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-ravaging-of-religious-liberty/",
+      "date": "2026-11-23",
+      "pillar": "suppressed",
+      "category": "NIH Capture",
+      "topic": "Vaccine Adverse Events",
+      "suppression_score": 3,
+      "age": "9 days ago"
+    },
+    {
+      "title": "NIAID Gets New Director — Bhattacharya Declares End to Fauci's 'Mad Science Experiments'",
       "summary": "NIH Director Jay Bhattacharya is installing John Powers as NIAID's fourth director in four years, explicitly framing the move as a repudiation of Anthony Fauci's legacy of what he calls 'mad science experiments.' The appointment signals a structural break from two decades of Fauci-era grant capture, gain-of-function research, and pandemic policy orthodoxy. Whether Powers delivers real reform or institutional continuity remains the defining question.",
       "source": "New York Post",
       "url": "https://nypost.com/2026/11/16/us-news/nihs-bhattacharya-announces-new-niaid-director-will-pivot-agency-away-from-mad-science-experiments-of-anthony-fauci/",
@@ -15,7 +111,7 @@
     },
     {
       "title": "Lilly Whistleblower Alleges She Was Fired for Refusing to Push Mounjaro as Unapproved Weight-Loss Drug",
-      "summary": "A former Eli Lilly sales representative claims she was terminated after pushing back against colleagues promoting Mounjaro for weight loss prior to FDA approval \u2014 a textbook off-label promotion scheme. Lilly denies wrongdoing, but the allegation fits a well-documented industry pattern of using reps to seed unapproved indications ahead of regulatory sign-off. If proven, this represents illegal promotion of a blockbuster drug generating billions in revenue.",
+      "summary": "A former Eli Lilly sales representative claims she was terminated after pushing back against colleagues promoting Mounjaro for weight loss prior to FDA approval — a textbook off-label promotion scheme. Lilly denies wrongdoing, but the allegation fits a well-documented industry pattern of using reps to seed unapproved indications ahead of regulatory sign-off. If proven, this represents illegal promotion of a blockbuster drug generating billions in revenue.",
       "source": "Medical Daily",
       "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
       "date": "2026-11-16",
@@ -27,7 +123,7 @@
     },
     {
       "title": "The Paper That Manufactured Pandemic Consensus: How One Study Locked the COVID Narrative",
-      "summary": "Brownstone Institute's Jessica Rose dissects how a single influential paper was weaponized to cement the official pandemic narrative, shutting down legitimate scientific debate. The piece names the mechanisms by which institutional science \u2014 peer review, journal access, media amplification \u2014 was used not to find truth but to enforce it. This is the replication crisis meets pandemic politics: one paper, enormous damage.",
+      "summary": "Brownstone Institute's Jessica Rose dissects how a single influential paper was weaponized to cement the official pandemic narrative, shutting down legitimate scientific debate. The piece names the mechanisms by which institutional science — peer review, journal access, media amplification — was used not to find truth but to enforce it. This is the replication crisis meets pandemic politics: one paper, enormous damage.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/the-paper-that-locked-the-plandemic-narrative/",
       "date": "2026-11-16",
@@ -38,8 +134,8 @@
       "age": ""
     },
     {
-      "title": "Real-World Data Is Being Weaponized \u2014 And Maryanne Demasi Explains Exactly How",
-      "summary": "Investigative medical journalist Maryanne Demasi at Brownstone Institute exposes the methodological shell game behind 'real-world evidence' \u2014 the post-approval data framework increasingly used by pharma and regulators to validate drugs that never survived rigorous RCT scrutiny. When randomized trials are inconvenient, industry and captured agencies pivot to observational data they can shape. This is how approval becomes permanent without proof.",
+      "title": "Real-World Data Is Being Weaponized — And Maryanne Demasi Explains Exactly How",
+      "summary": "Investigative medical journalist Maryanne Demasi at Brownstone Institute exposes the methodological shell game behind 'real-world evidence' — the post-approval data framework increasingly used by pharma and regulators to validate drugs that never survived rigorous RCT scrutiny. When randomized trials are inconvenient, industry and captured agencies pivot to observational data they can shape. This is how approval becomes permanent without proof.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/the-real-world-data-dilemma/",
       "date": "2026-11-16",
@@ -50,8 +146,8 @@
       "age": ""
     },
     {
-      "title": "Vitamin B3 Reverses Systemic NAD Collapse in Mice \u2014 And the Preferred Form Isn't What Pharma Sells",
-      "summary": "New preclinical research shows that niacinamide \u2014 a cheap, unpatentable form of Vitamin B3 \u2014 reversed body-wide cellular damage caused by NAD depletion in mice, raising urgent questions about why the medical establishment has pushed expensive NAD precursor supplements over accessible alternatives. NAD is foundational to mitochondrial function, DNA repair, and metabolic health, yet mainstream medicine barely acknowledges its therapeutic potential. The suppression of cheap nutrient interventions in favor of patentable compounds is not an accident.",
+      "title": "Vitamin B3 Reverses Systemic NAD Collapse in Mice — And the Preferred Form Isn't What Pharma Sells",
+      "summary": "New preclinical research shows that niacinamide — a cheap, unpatentable form of Vitamin B3 — reversed body-wide cellular damage caused by NAD depletion in mice, raising urgent questions about why the medical establishment has pushed expensive NAD precursor supplements over accessible alternatives. NAD is foundational to mitochondrial function, DNA repair, and metabolic health, yet mainstream medicine barely acknowledges its therapeutic potential. The suppression of cheap nutrient interventions in favor of patentable compounds is not an accident.",
       "source": "Mercola.com",
       "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
       "date": "2026-11-16",
@@ -62,8 +158,8 @@
       "age": ""
     },
     {
-      "title": "Cancer's Antioxidant Addiction Upends Standard Treatment Logic \u2014 Was Oncology's Oxidative Stress Model Always Wrong?",
-      "summary": "A Nature review reveals that cancers actively exploit antioxidant pathways to survive, metastasize, and resist therapy \u2014 directly challenging the decades-old clinical assumption that antioxidants are universally beneficial and that oxidative stress is the enemy. This metabolic framing of cancer, long marginalized in favor of genetic mutation models, has significant implications for how chemotherapy, supplementation, and ferroptosis-based therapies are deployed. The oncology establishment has been slow to follow the evidence.",
+      "title": "Cancer's Antioxidant Addiction Upends Standard Treatment Logic — Was Oncology's Oxidative Stress Model Always Wrong?",
+      "summary": "A Nature review reveals that cancers actively exploit antioxidant pathways to survive, metastasize, and resist therapy — directly challenging the decades-old clinical assumption that antioxidants are universally beneficial and that oxidative stress is the enemy. This metabolic framing of cancer, long marginalized in favor of genetic mutation models, has significant implications for how chemotherapy, supplementation, and ferroptosis-based therapies are deployed. The oncology establishment has been slow to follow the evidence.",
       "source": "Nature.com",
       "url": "https://www.nature.com/articles/s41568-026-00997-x",
       "date": "2026-11-16",
@@ -74,8 +170,8 @@
       "age": ""
     },
     {
-      "title": "Delirium Is an Epidemic of Acute Brain Failure \u2014 And Medicine Has Been Ignoring It for Decades",
-      "summary": "A landmark Nature Neuroscience review confirms that delirium \u2014 affecting millions of hospitalized patients annually \u2014 is a severe, neuroinflammation-driven syndrome with direct links to accelerated dementia, yet it remains 'much neglected' by the medical system. The authors detail how metabolic dysfunction and neuroinflammatory cascades drive acute brain failure in ways that implicate hospital protocols, drug exposures, and systemic inflammation. That this syndrome is finally getting serious mechanistic attention after decades of clinical dismissal is an indictment of psychiatry and hospital medicine alike.",
+      "title": "Delirium Is an Epidemic of Acute Brain Failure — And Medicine Has Been Ignoring It for Decades",
+      "summary": "A landmark Nature Neuroscience review confirms that delirium — affecting millions of hospitalized patients annually — is a severe, neuroinflammation-driven syndrome with direct links to accelerated dementia, yet it remains 'much neglected' by the medical system. The authors detail how metabolic dysfunction and neuroinflammatory cascades drive acute brain failure in ways that implicate hospital protocols, drug exposures, and systemic inflammation. That this syndrome is finally getting serious mechanistic attention after decades of clinical dismissal is an indictment of psychiatry and hospital medicine alike.",
       "source": "Nature.com",
       "url": "https://www.nature.com/articles/s41583-026-01092-8",
       "date": "2026-11-16",
@@ -86,8 +182,8 @@
       "age": ""
     },
     {
-      "title": "Sperm Count Crisis: Researchers Move to Soften the Alarm \u2014 But the Decline Is Real and the Causes Unnamed",
-      "summary": "New analysis attempts to reassure the public that falling sperm counts won't cause human extinction, but conspicuously sidesteps the environmental and chemical drivers \u2014 endocrine disruptors, seed oils, plasticizers, and herbicides \u2014 that researchers outside the mainstream have been naming for years. The declining male fertility trend is documented and accelerating, yet the conversation is being carefully managed to avoid implicating industrial food systems and regulatory failures. Softening the alarm without naming the cause is its own form of suppression.",
+      "title": "Sperm Count Crisis: Researchers Move to Soften the Alarm — But the Decline Is Real and the Causes Unnamed",
+      "summary": "New analysis attempts to reassure the public that falling sperm counts won't cause human extinction, but conspicuously sidesteps the environmental and chemical drivers — endocrine disruptors, seed oils, plasticizers, and herbicides — that researchers outside the mainstream have been naming for years. The declining male fertility trend is documented and accelerating, yet the conversation is being carefully managed to avoid implicating industrial food systems and regulatory failures. Softening the alarm without naming the cause is its own form of suppression.",
       "source": "The Conversation Africa",
       "url": "https://theconversation.com/sperm-counts-may-be-falling-but-humans-are-unlikely-to-run-out-295002",
       "date": "2026-11-16",
@@ -99,7 +195,7 @@
     },
     {
       "title": "NIAID Gets New Director as Bhattacharya Vows to End Fauci's 'Mad Science' Era",
-      "summary": "Jay Bhattacharya is installing John Powers as NIAID's new director with an explicit mandate to dismantle the institutional culture Anthony Fauci built over decades. Bhattacharya used the phrase 'mad science experiments' \u2014 a direct indictment of gain-of-function research and pandemic-era policy capture that Fauci presided over. This is the fourth NIAID director in four years, signaling institutional collapse at the agency that funneled billions into contested research.",
+      "summary": "Jay Bhattacharya is installing John Powers as NIAID's new director with an explicit mandate to dismantle the institutional culture Anthony Fauci built over decades. Bhattacharya used the phrase 'mad science experiments' — a direct indictment of gain-of-function research and pandemic-era policy capture that Fauci presided over. This is the fourth NIAID director in four years, signaling institutional collapse at the agency that funneled billions into contested research.",
       "source": "New York Post",
       "url": "https://nypost.com/2026/11/16/us-news/nihs-bhattacharya-announces-new-niaid-director-will-pivot-agency-away-from-mad-science-experiments-of-anthony-fauci/",
       "date": "2026-11-16",
@@ -111,7 +207,7 @@
     },
     {
       "title": "Eli Lilly Whistleblower: Rep Fired After Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to colleagues promoting Mounjaro for weight loss before the FDA granted approval for that indication \u2014 a textbook case of illegal off-label promotion. Lilly denies wrongdoing, but the lawsuit exposes the routine industry pressure placed on reps to push drugs beyond their sanctioned use. If proven, this is pharma fraud carried on the backs of field staff while executives maintain plausible deniability.",
+      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to colleagues promoting Mounjaro for weight loss before the FDA granted approval for that indication — a textbook case of illegal off-label promotion. Lilly denies wrongdoing, but the lawsuit exposes the routine industry pressure placed on reps to push drugs beyond their sanctioned use. If proven, this is pharma fraud carried on the backs of field staff while executives maintain plausible deniability.",
       "source": "Medical Daily",
       "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
       "date": "2026-11-16",
@@ -123,7 +219,7 @@
     },
     {
       "title": "The Paper That Locked the Plandemic Narrative: How One Study Shaped Global COVID Policy",
-      "summary": "Jessica Rose at the Brownstone Institute dissects a foundational scientific paper that she argues was used to cement the official COVID narrative and foreclose legitimate scientific debate. The analysis suggests that a single influential publication functioned as a policy lever, not a neutral scientific contribution, shaping lockdowns, masking, and vaccine mandates worldwide. This is the replication crisis meets regulatory capture \u2014 one paper, unlimited consequences, zero accountability.",
+      "summary": "Jessica Rose at the Brownstone Institute dissects a foundational scientific paper that she argues was used to cement the official COVID narrative and foreclose legitimate scientific debate. The analysis suggests that a single influential publication functioned as a policy lever, not a neutral scientific contribution, shaping lockdowns, masking, and vaccine mandates worldwide. This is the replication crisis meets regulatory capture — one paper, unlimited consequences, zero accountability.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/the-paper-that-locked-the-plandemic-narrative/",
       "date": "2026-11-16",
@@ -135,7 +231,7 @@
     },
     {
       "title": "CDC's Secret Vaccine Safety Database: The VSD Has Been Shielding Industry Data from Public Scrutiny for Decades",
-      "summary": "The Brownstone Institute exposes the Vaccine Safety Datalink \u2014 a CDC-managed database containing vaccine adverse event data that researchers outside the approved circle cannot freely access. The VSD has been used selectively to produce studies that clear vaccines of harm while independent scientists are denied the raw data needed to replicate or challenge those findings. This is not science \u2014 it is a closed system designed to produce predetermined outcomes.",
+      "summary": "The Brownstone Institute exposes the Vaccine Safety Datalink — a CDC-managed database containing vaccine adverse event data that researchers outside the approved circle cannot freely access. The VSD has been used selectively to produce studies that clear vaccines of harm while independent scientists are denied the raw data needed to replicate or challenge those findings. This is not science — it is a closed system designed to produce predetermined outcomes.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/the-secret-cult-of-vsd/",
       "date": "2026-11-16",
@@ -159,7 +255,7 @@
     },
     {
       "title": "Real-World Data, Pharma's Rules: How Post-Market Safety Studies Are Engineered to Fail",
-      "summary": "Maryanne Demasi at Brownstone Institute methodically unpacks how real-world data \u2014 heralded as a breakthrough for drug safety monitoring \u2014 has become another tool for pharmaceutical companies to generate favorable evidence outside the constraints of randomized trials. The design choices embedded in these studies routinely minimize the detection of adverse events and amplify apparent benefits. Regulators accept the results without demanding the underlying data, completing the capture loop.",
+      "summary": "Maryanne Demasi at Brownstone Institute methodically unpacks how real-world data — heralded as a breakthrough for drug safety monitoring — has become another tool for pharmaceutical companies to generate favorable evidence outside the constraints of randomized trials. The design choices embedded in these studies routinely minimize the detection of adverse events and amplify apparent benefits. Regulators accept the results without demanding the underlying data, completing the capture loop.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/the-real-world-data-dilemma/",
       "date": "2026-11-16",
@@ -171,7 +267,7 @@
     },
     {
       "title": "Psychiatric Overdiagnosis Is a Feature, Not a Bug: When a Label Replaces Human Experience",
-      "summary": "Sinead Murphy's Brownstone essay argues that psychiatric diagnosis has become a mechanism for pathologizing normal human emotional and cognitive responses, replacing moral reasoning and lived experience with billable DSM codes. The expansion of diagnostic categories has tracked perfectly with the expansion of the psychiatric drug market \u2014 a correlation that regulators and journal editors have consistently refused to treat as evidence of systemic harm. The patients carrying these labels are not disordered; the system diagnosing them is.",
+      "summary": "Sinead Murphy's Brownstone essay argues that psychiatric diagnosis has become a mechanism for pathologizing normal human emotional and cognitive responses, replacing moral reasoning and lived experience with billable DSM codes. The expansion of diagnostic categories has tracked perfectly with the expansion of the psychiatric drug market — a correlation that regulators and journal editors have consistently refused to treat as evidence of systemic harm. The patients carrying these labels are not disordered; the system diagnosing them is.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/diagnosis-in-place-of-reason-and-feeling/",
       "date": "2026-11-16",
@@ -182,8 +278,8 @@
       "age": ""
     },
     {
-      "title": "NAD Science They Don't Want You Monetizing: Vitamin B3 Reverses Systemic Damage in Mice \u2014 Big Pharma Has No Patent Play",
-      "summary": "New research in mice demonstrates that niacinamide \u2014 a cheap, unpatentable form of Vitamin B3 \u2014 can reverse body-wide damage caused by NAD depletion, a pathway implicated in aging, metabolic disease, and neurodegeneration. Mercola's analysis highlights why niacinamide is mechanistically superior to the more heavily marketed NMN and NR supplements backed by venture capital. When the molecule is free and the evidence is strong, expect mainstream coverage to stay quiet.",
+      "title": "NAD Science They Don't Want You Monetizing: Vitamin B3 Reverses Systemic Damage in Mice — Big Pharma Has No Patent Play",
+      "summary": "New research in mice demonstrates that niacinamide — a cheap, unpatentable form of Vitamin B3 — can reverse body-wide damage caused by NAD depletion, a pathway implicated in aging, metabolic disease, and neurodegeneration. Mercola's analysis highlights why niacinamide is mechanistically superior to the more heavily marketed NMN and NR supplements backed by venture capital. When the molecule is free and the evidence is strong, expect mainstream coverage to stay quiet.",
       "source": "Mercola.com",
       "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
       "date": "2026-11-16",
@@ -194,7 +290,7 @@
       "age": ""
     },
     {
-      "title": "NIAID Gets New Director \u2014 And a Direct Repudiation of Fauci's 'Mad Science' Legacy",
+      "title": "NIAID Gets New Director — And a Direct Repudiation of Fauci's 'Mad Science' Legacy",
       "summary": "NIH Director Jay Bhattacharya has appointed John Powers as NIAID's fourth director in four years, explicitly framing the move as a break from what he called Anthony Fauci's 'mad science experiments.' The institutional acknowledgment that NIAID under Fauci pursued dangerous or reckless research is a remarkable on-the-record condemnation from inside the system. This signals a potential reckoning for gain-of-function research, pandemic policy failures, and the culture of unaccountable science that defined Fauci's 38-year reign.",
       "source": "New York Post",
       "url": "https://nypost.com/2026/11/16/us-news/nihs-bhattacharya-announces-new-niaid-director-will-pivot-agency-away-from-mad-science-experiments-of-anthony-fauci/",
@@ -206,8 +302,8 @@
       "age": ""
     },
     {
-      "title": "Fired for Telling the Truth: Ex-Lilly Rep Blew the Whistle on Illegal Mounjaro Weight-Loss Promotion \u2014 and Lost Her Job",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to Mounjaro being pitched for weight loss prior to receiving FDA approval for that indication \u2014 a textbook off-label promotion violation. Eli Lilly denies wrongdoing, but the allegation fits a well-documented pattern of pharma companies using their sales forces to illegally expand drug markets before regulators catch up. This case exposes the internal pressure on reps to push drugs beyond their approved uses, with employees who resist facing retaliation.",
+      "title": "Fired for Telling the Truth: Ex-Lilly Rep Blew the Whistle on Illegal Mounjaro Weight-Loss Promotion — and Lost Her Job",
+      "summary": "A former Eli Lilly sales representative alleges she was terminated after objecting to Mounjaro being pitched for weight loss prior to receiving FDA approval for that indication — a textbook off-label promotion violation. Eli Lilly denies wrongdoing, but the allegation fits a well-documented pattern of pharma companies using their sales forces to illegally expand drug markets before regulators catch up. This case exposes the internal pressure on reps to push drugs beyond their approved uses, with employees who resist facing retaliation.",
       "source": "Medical Daily",
       "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
       "date": "2026-11-16",
@@ -218,8 +314,8 @@
       "age": ""
     },
     {
-      "title": "NAD Science the Mainstream Ignores: Vitamin B3 Reversed Systemic Damage in Mice \u2014 Niacinamide Beats Expensive Supplements",
-      "summary": "New research demonstrates that vitamin B3 \u2014 specifically niacinamide \u2014 restored NAD levels and reversed body-wide cellular damage in mice, raising pointed questions about why billion-dollar NAD precursor supplements like NMN and NR dominate the longevity market while the cheapest, most bioavailable form gets almost no clinical attention. The suppression of low-cost nutritional interventions in favor of patentable analogs is a recurring pattern in metabolic research. If niacinamide works as well or better, the financial incentive to bury that finding is obvious.",
+      "title": "NAD Science the Mainstream Ignores: Vitamin B3 Reversed Systemic Damage in Mice — Niacinamide Beats Expensive Supplements",
+      "summary": "New research demonstrates that vitamin B3 — specifically niacinamide — restored NAD levels and reversed body-wide cellular damage in mice, raising pointed questions about why billion-dollar NAD precursor supplements like NMN and NR dominate the longevity market while the cheapest, most bioavailable form gets almost no clinical attention. The suppression of low-cost nutritional interventions in favor of patentable analogs is a recurring pattern in metabolic research. If niacinamide works as well or better, the financial incentive to bury that finding is obvious.",
       "source": "Mercola.com",
       "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
       "date": "2026-11-16",
@@ -231,7 +327,7 @@
     },
     {
       "title": "Cancer's Antioxidant Addiction: The Metabolic Vulnerability Big Oncology Has Largely Ignored",
-      "summary": "A Nature Perspective piece reveals that cancer cells develop stage-specific dependencies on antioxidant pathways to survive, metastasize, and resist therapy \u2014 including protection from ferroptosis, a form of cell death that metabolic researchers have been investigating for years outside mainstream oncology funding. This work validates an alternative, metabolism-first framework for understanding cancer that has struggled for decades against a gene-mutation-centric orthodoxy backed by the cancer-drug industrial complex. Exploiting these antioxidant dependencies could open non-toxic therapeutic avenues that threaten the chemotherapy revenue model.",
+      "summary": "A Nature Perspective piece reveals that cancer cells develop stage-specific dependencies on antioxidant pathways to survive, metastasize, and resist therapy — including protection from ferroptosis, a form of cell death that metabolic researchers have been investigating for years outside mainstream oncology funding. This work validates an alternative, metabolism-first framework for understanding cancer that has struggled for decades against a gene-mutation-centric orthodoxy backed by the cancer-drug industrial complex. Exploiting these antioxidant dependencies could open non-toxic therapeutic avenues that threaten the chemotherapy revenue model.",
       "source": "Nature.com",
       "url": "https://www.nature.com/articles/s41568-026-00997-x",
       "date": "2026-11-16",
@@ -242,8 +338,8 @@
       "age": ""
     },
     {
-      "title": "Delirium Is a Dementia Gateway the Medical System Has Neglected for Decades \u2014 New Neuroscience Finally Explains Why",
-      "summary": "A major Nature Reviews Neuroscience paper details the neurophysiological underpinnings of delirium, confirming it as a serious acute brain syndrome strongly linked to long-term dementia risk \u2014 yet it remains systematically neglected in hospital protocols and psychiatric research funding. The paper points to metabolic and neuroinflammatory mechanisms as central drivers, lending support to researchers who have long argued that brain health is inseparable from systemic metabolic function. That this connection has been 'much neglected' despite its prevalence is an institutional failure with direct patient harm consequences.",
+      "title": "Delirium Is a Dementia Gateway the Medical System Has Neglected for Decades — New Neuroscience Finally Explains Why",
+      "summary": "A major Nature Reviews Neuroscience paper details the neurophysiological underpinnings of delirium, confirming it as a serious acute brain syndrome strongly linked to long-term dementia risk — yet it remains systematically neglected in hospital protocols and psychiatric research funding. The paper points to metabolic and neuroinflammatory mechanisms as central drivers, lending support to researchers who have long argued that brain health is inseparable from systemic metabolic function. That this connection has been 'much neglected' despite its prevalence is an institutional failure with direct patient harm consequences.",
       "source": "Nature.com",
       "url": "https://www.nature.com/articles/s41583-026-01092-8",
       "date": "2026-11-16",
@@ -255,7 +351,7 @@
     },
     {
       "title": "NIAID Gets New Director as Bhattacharya Vows to Bury Fauci's 'Mad Science' Legacy for Good",
-      "summary": "NIH Director Jay Bhattacharya has named John Powers as the new NIAID director with an explicit mandate to dismantle what he called Anthony Fauci's 'mad science experiments.' This represents the most direct institutional repudiation of Fauci's two-decade stranglehold on infectious disease policy and funding. The agency is now on record admitting its prior leadership ran rogue science \u2014 a confession mainstream media buried.",
+      "summary": "NIH Director Jay Bhattacharya has named John Powers as the new NIAID director with an explicit mandate to dismantle what he called Anthony Fauci's 'mad science experiments.' This represents the most direct institutional repudiation of Fauci's two-decade stranglehold on infectious disease policy and funding. The agency is now on record admitting its prior leadership ran rogue science — a confession mainstream media buried.",
       "source": "New York Post",
       "url": "https://nypost.com/2026/11/16/us-news/nihs-bhattacharya-announces-new-niaid-director-will-pivot-agency-away-from-mad-science-experiments-of-anthony-fauci/",
       "date": "2026-11-16",
@@ -263,102 +359,6 @@
       "category": "NIH Capture / Fauci",
       "topic": "COVID",
       "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Eli Lilly Whistleblower: Sales Rep Fired for Refusing to Illegally Push Mounjaro as Weight-Loss Drug Before FDA Approval",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after refusing to participate in off-label promotion of Mounjaro for weight loss prior to its regulatory approval \u2014 a practice that constitutes illegal marketing under federal law. This is a textbook pharma playbook: use reps to expand market share through unapproved channels, then silence those who object. Lilly denies wrongdoing, but the pattern matches prior off-label promotion settlements costing the industry billions.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
-      "date": "2026-11-16",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Whistleblower",
-      "topic": "Metabolic / Obesity",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Cancer's Secret Weapon: How Tumors Weaponize Antioxidant Pathways to Survive, Metastasize, and Resist Treatment",
-      "summary": "A Nature Perspective authored by Navdeep Chandel reveals that cancer cells exploit antioxidant pathways \u2014 the same pathways long promoted as protective in supplement culture \u2014 to fuel tumor growth, enable metastasis, and resist therapy by evading ferroptosis. This metabolic framing of cancer contradicts the dominant genetic mutation model that has consumed hundreds of billions in failed oncology spending. The stage-specific antioxidant dependency identified here opens therapeutic doors that orthodox oncology has systematically ignored.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41568-026-00997-x",
-      "date": "2026-11-16",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Oncology",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Niacinamide Reverses Systemic NAD Collapse in Mice \u2014 The B3 Research Big Pharma Has No Financial Reason to Fund",
-      "summary": "New research shows Vitamin B3 in niacinamide form fully reversed body-wide cellular damage caused by NAD depletion in mice, restoring function across multiple organ systems. NAD is foundational to mitochondrial energy production, DNA repair, and aging \u2014 yet this dirt-cheap, unpatentable nutrient receives a fraction of the research funding lavished on synthetic NAD precursor drugs. Mercola's analysis highlights why niacinamide specifically outperforms other B3 forms, information that never makes it into mainstream dietary guidance.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
-      "date": "2026-11-16",
-      "pillar": "suppressed",
-      "category": "Nutrition Science / Metabolic Research",
-      "topic": "Longevity / Mitochondrial Health",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Delirium Epidemic Hidden in Plain Sight: Neuroscience Review Exposes How Medicine Ignores Its Own Acute Brain Crisis",
-      "summary": "A comprehensive Nature Reviews Neuroscience analysis confirms delirium \u2014 a devastating acute brain syndrome affecting millions of hospitalized patients \u2014 remains 'much neglected' despite its strong causal link to dementia and long-term cognitive decline. The neuroinflammatory and metabolic drivers identified explain why standard hospital protocols, heavily reliant on antipsychotic sedation, make outcomes worse rather than better. This is the psychiatric overmedication crisis playing out in ICUs across the world, in silence.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41583-026-01092-8",
-      "date": "2026-11-16",
-      "pillar": "suppressed",
-      "category": "Psychiatry / Metabolic Research",
-      "topic": "Neurology / Mental Health",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Big Pharma Whistleblower: Eli Lilly Rep Fired for Refusing to Push Mounjaro for Unapproved Weight-Loss Use",
-      "summary": "A former Eli Lilly sales representative alleges she was terminated after refusing to promote Mounjaro for weight loss prior to FDA approval \u2014 a textbook case of off-label promotion that generates billions while burying liability. This is precisely the kind of internal dissent pharma crushes to protect revenue streams over patient safety. If her allegations hold, Lilly ran an illegal marketing operation while regulators looked the other way.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/lilly-mounjaro-weight-loss-promotion-lawsuit-481147",
-      "date": "2026-11-01",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Whistleblower",
-      "topic": "Metabolic / Obesity Drugs",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Cancer's Dirty Secret: Tumors Weaponize Antioxidant Pathways to Evade Treatment and Spread",
-      "summary": "A Nature Perspective by Navdeep Chandel exposes how cancers exploit antioxidant dependencies \u2014 stage by stage \u2014 to fuel metastasis and resist therapy, including protection from ferroptosis-based cell death. This metabolic framing of cancer contradicts the dominant DNA-mutation orthodoxy that has driven decades of largely failed chemotherapy paradigms. The implications for suppressed metabolic cancer therapies are enormous and demand immediate mainstream reckoning.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41568-026-00997-x",
-      "date": "2026-11-01",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Oncology",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "NIH-Ignored NAD Science Vindicated: Vitamin B3 Reverses Body-Wide Cellular Damage in Animal Models",
-      "summary": "New research confirms that niacinamide \u2014 a form of vitamin B3 \u2014 restores NAD levels and reverses systemic cellular damage in mice, lending hard evidence to what integrative medicine practitioners have argued for years while being dismissed by mainstream institutions. The NIH and FDA have shown zero urgency in pursuing this low-cost, unpatentable intervention despite its foundational role in metabolic health. The suppression of NAD research is a case study in how cheap nutrients get buried in favor of expensive pharmaceutical alternatives.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
-      "date": "2026-11-16",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Metabolic Research",
-      "topic": "Longevity / Cellular Health",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "HIV Latency Cracked? Host Factor TXNIP Identified as Key Driver \u2014 Where Was This Research for Decades?",
-      "summary": "Researchers have identified TXNIP as a critical regulator of HIV-1 latency through an EZH2-ETV1 pathway, offering a potential new avenue toward eliminating the viral reservoir that has made HIV incurable despite decades of antiretroviral therapy. The question that demands an answer: why has the multi-billion-dollar HIV research apparatus, dominated by NIH grant structures, taken this long to characterize host-factor pathways that were scientifically accessible years ago? Follow the funding \u2014 cure research doesn't generate the recurring revenue that lifetime ART dependency does.",
-      "source": "Plos.org",
-      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014748",
-      "date": "2026-11-01",
-      "pillar": "suppressed",
-      "category": "NIH Capture / Suppressed Research",
-      "topic": "Infectious Disease / HIV",
-      "suppression_score": 3,
       "age": ""
     }
   ]

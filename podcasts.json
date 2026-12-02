@@ -1,9 +1,109 @@
 {
-  "updated": "2026-11-16T15:11:43.371668+00:00",
+  "updated": "2026-12-02T16:31:58.692Z",
   "items": [
     {
+      "show": "Chrome for Developers",
+      "title": "The cross-origin storage API",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=akM-Mt667Y4",
+      "date": "2026-11-30T22:55:56+00:00",
+      "age": "Yesterday"
+    },
+    {
+      "show": "Chrome for Developers",
+      "title": "What users expect from on-device web AI: Privacy, framing, and control",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=WjkU1gu7x_E",
+      "date": "2026-11-30T22:54:21+00:00",
+      "age": "Yesterday"
+    },
+    {
+      "show": "Chrome for Developers",
+      "title": "The agentic web: Securing WebMCP",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=2qkPF8EAMgo",
+      "date": "2026-11-30T22:53:26+00:00",
+      "age": "Yesterday"
+    },
+    {
+      "show": "Chrome for Developers",
+      "title": "Continual learning: Train on-prem without back propagation",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=XWImsbRqFfE",
+      "date": "2026-11-30T22:52:18+00:00",
+      "age": "Yesterday"
+    },
+    {
+      "show": "Chrome for Developers",
+      "title": "From WebMCP to outcomes: Measuring agent experience on the web",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=QHJd3eEsDBE",
+      "date": "2026-11-30T22:48:28+00:00",
+      "age": "Yesterday"
+    },
+    {
+      "show": "Chrome for Developers",
+      "title": "55 hours, 770M tokens, and one browser-native Canva alternative",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=xnjy4SG85ro",
+      "date": "2026-11-30T22:42:33+00:00",
+      "age": "Yesterday"
+    },
+    {
+      "show": "Chrome for Developers",
+      "title": "Llamas on the web: Introducing WebGPU support for llama.cpp",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=6ubsCqV2jgQ",
+      "date": "2026-11-30T22:36:57+00:00",
+      "age": "Yesterday"
+    },
+    {
+      "show": "Chrome for Developers",
+      "title": "LiteRT-LM.js: Running multimodal, agentic LLMs in the browser",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=2oG1q7fgW3M",
+      "date": "2026-11-30T22:26:22+00:00",
+      "age": "Yesterday"
+    },
+    {
       "show": "Peter Attia MD",
-      "title": "416 \u2012 The science of mitochondria: their role in health, aging, disease, and much more",
+      "title": "417 ‒ AI in healthcare: the potential to transform patient care and drug discovery, & much more",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=iXVNe9yoIX0",
+      "date": "2026-11-30T05:00:20+00:00",
+      "age": "2 days ago"
+    },
+    {
+      "show": "Peter Attia MD",
+      "title": "Cold therapy: pros, cons, and its impact on longevity (AMA #47 rebroadcast)",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=8WDnoTSKQzw",
+      "date": "2026-11-23T05:00:36+00:00",
+      "age": "9 days ago"
+    },
+    {
+      "show": "Peter Attia MD",
+      "title": "416 ‒ The science of mitochondria: their role in health, aging, disease, and much more",
       "guest": "",
       "type": "video",
       "topic": "",
@@ -83,7 +183,7 @@
     },
     {
       "show": "Peter Attia MD",
-      "title": "Jeff\u2019s exercise graveyard | Jeff Cavaliere, M.S.P.T., C.S.C.S.",
+      "title": "Jeff’s exercise graveyard | Jeff Cavaliere, M.S.P.T., C.S.C.S.",
       "guest": "",
       "type": "video",
       "topic": "",
@@ -103,7 +203,7 @@
     },
     {
       "show": "Peter Attia MD",
-      "title": "414 \u2012 Resistance training as we age: exercise selection, training intensity, and much more",
+      "title": "414 ‒ Resistance training as we age: exercise selection, training intensity, and much more",
       "guest": "",
       "type": "video",
       "topic": "",
@@ -213,7 +313,7 @@
     },
     {
       "show": "Peter Attia MD",
-      "title": "Peter\u2019s current thoughts on rapamycin",
+      "title": "Peter’s current thoughts on rapamycin",
       "guest": "",
       "type": "video",
       "topic": "",
@@ -223,7 +323,7 @@
     },
     {
       "show": "Peter Attia MD",
-      "title": "413 \u2012 The neuroscience of emotion: challenging conventional theories of emotion and much more",
+      "title": "413 ‒ The neuroscience of emotion: challenging conventional theories of emotion and much more",
       "guest": "",
       "type": "video",
       "topic": "",
@@ -243,7 +343,7 @@
     },
     {
       "show": "Peter Attia MD",
-      "title": "How Peter\u2019s views have changed over the last 8 years",
+      "title": "How Peter’s views have changed over the last 8 years",
       "guest": "",
       "type": "video",
       "topic": "",
@@ -253,7 +353,7 @@
     },
     {
       "show": "Peter Attia MD",
-      "title": "Strong convictions, loosely held: how Peter\u2019s views have changed (AMA 90 sneak peek)",
+      "title": "Strong convictions, loosely held: how Peter’s views have changed (AMA 90 sneak peek)",
       "guest": "",
       "type": "video",
       "topic": "",
@@ -300,106 +400,6 @@
       "url": "https://www.youtube.com/watch?v=WccuSkL7KOQ",
       "date": "2026-10-20T15:55:34+00:00",
       "age": "37 min ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "Modern Web Guidance in your AI workflow: Declarative dialog",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=hmgkOaJCBcc",
-      "date": "2026-10-13T15:55:07+00:00",
-      "age": "7 days ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "97: Invokers and commands",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=tKiYgvuCWXk",
-      "date": "2026-10-19T18:54:36+00:00",
-      "age": "3 hrs ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "Answering your questions about WebMCP",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=bG5Dwkz65Es",
-      "date": "2026-10-19T16:17:29+00:00",
-      "age": "5 hrs ago"
-    },
-    {
-      "show": "Peter Attia MD",
-      "title": "412 \u2012 The evolving science of cancer: emerging approaches to prevention and early detection, & more",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=xKB5GTsaKKs",
-      "date": "2026-10-19T04:00:05+00:00",
-      "age": "8 hrs ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "Two Updates you NEED to know to build Chrome Extensions with Antigravity",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/shorts/vURZcP6ISFU",
-      "date": "2026-10-16T16:32:06+00:00",
-      "age": "4 hrs ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "Modern Web Guidance for your AI workflow: Declarative dialog",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=hmgkOaJCBcc",
-      "date": "2026-10-13T15:55:07+00:00",
-      "age": "3 days ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "Modern Web Guidance for your AI workflow: Autofill address form",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=-gGsEDvmqbM",
-      "date": "2026-10-06T16:25:52+00:00",
-      "age": "10 days ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "96: CSS anchor positioning",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=_TwxnaeUWl4",
-      "date": "2026-10-13T18:56:49+00:00",
-      "age": "3 hrs ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "Modern Web Guidance: Declarative dialog",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=hmgkOaJCBcc",
-      "date": "2026-10-13T15:55:07+00:00",
-      "age": "6 hrs ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "RIP Replay XHR, Meet Resend",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/shorts/wB170KtVhkg",
-      "date": "2026-10-12T19:02:51+00:00",
-      "age": "18 hrs ago"
     }
   ]
 }
