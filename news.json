@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-02T18:31:42.667Z",
+  "updated": "2026-12-03T00:31:33.846Z",
   "articles": [
     {
-      "title": "Pfizer's mRNA Flu Vaccine Trial Dissected: What the NEJM Didn't Want You to Scrutinize",
-      "summary": "Independent biostatistician Eyal Shahar tears apart Pfizer's randomized trial of its mRNA flu vaccine, published in the New England Journal of Medicine, exposing methodological flaws the journal's peer reviewers either missed or ignored. The trial compared Pfizer's experimental product against a traditional flu vaccine in ways designed to favor the mRNA platform. When pharma funds the trial, designs the endpoints, and the flagship journal publishes without challenge, 'peer review' is just a rubber stamp.",
+      "title": "Pfizer's mRNA Flu Vaccine Trial Dissected: What the NEJM Buried in the Fine Print",
+      "summary": "Eyal Shahar conducts a methodological autopsy of Pfizer's mRNA flu vaccine trial published in the New England Journal of Medicine, exposing critical flaws in how the experimental product was compared against a traditional vaccine. The trial's design choices and outcome reporting raise serious questions about whether efficacy and safety data were presented honestly to regulators and the public. If the same scrutiny applied here had been applied during COVID-19 mRNA rollouts, millions of people might have made different decisions.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/a-critical-look-at-the-pfizer-trial-of-an-mrna-flu-vaccine/",
       "date": "2026-01-01",
@@ -11,59 +11,83 @@
       "category": "Pharma Fraud",
       "topic": "COVID",
       "suppression_score": 4,
-      "age": "335 days ago"
+      "age": "336 days ago"
     },
     {
-      "title": "MMR Vaccine Reaction Logged as 'Measles Case' in North Carolina — How Many Others Have Been Misclassified?",
-      "summary": "A confirmed North Carolina 'measles case' was actually a reaction to the MMR vaccine itself — a fact that slipped through public health reporting with barely a whisper. This misclassification directly inflates outbreak statistics used to justify mandatory vaccination campaigns and silence dissent. If health authorities can't distinguish vaccine-strain measles from wild-type, the entire epidemiological foundation of the measles panic narrative collapses.",
-      "source": "TrialSiteNews Feed",
-      "url": "https://trialsitenews.com/p/trialsitenews/north-carolina-measles-case-was-mmr-vaccine-reactiondoes-it-signal-a-broader-problem-5138c464",
-      "date": "2026-01-01",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "335 days ago"
-    },
-    {
-      "title": "Chemist Sounds Alarm: Old Vascular Drug Shares Cardiovascular Toxicity Fingerprint With mRNA Vaccines",
-      "summary": "A chemist has raised new and uncomfortable questions comparing the cardiovascular toxicity profile of a known vascular drug with that of modern mRNA COVID vaccines — a line of inquiry the mainstream medical establishment has systematically dismissed since 2021. The comparison raises structural and mechanistic red flags that should have triggered regulatory investigation years ago. Instead, the signal was buried under 'safe and effective' press releases while myocarditis data piled up in VAERS.",
-      "source": "TrialSiteNews Feed",
-      "url": "https://trialsitenews.com/p/trialsitenews/an-old-vascular-drug-a-modern-mrna-vaccine-chemist-raises-new-questions-about-cardiovascular-toxicity-6bb56c3e",
-      "date": "2026-01-01",
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events",
-      "topic": "Cardiovascular",
-      "suppression_score": 5,
-      "age": "335 days ago"
-    },
-    {
-      "title": "New York Times Runs Seven Measles Panic Pieces in 2026 — Here's What the Fear Campaign Is Really Selling",
-      "summary": "Alan Cassels at Brownstone Institute documents how the New York Times published seven separate measles-panic articles in 2026, manufacturing an immunological emergency to justify renewed pressure for mandatory vaccination. The coverage systematically ignores natural immunity data, misrepresents outbreak risk, and amplifies CDC talking points with zero critical distance. This is not journalism — it is a pharmaceutical industry PR campaign running on the front page of the paper of record.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
-      "date": "2026-01-01",
-      "pillar": "exposed",
-      "category": "Medical Censorship",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": "335 days ago"
-    },
-    {
-      "title": "Follow the Money in Medicine or Get Played: How Pharma Capture Becomes Consensus",
-      "summary": "Alan Cassels delivers a blunt post-COVID reckoning with how pharmaceutical money corrupts the medical literature, regulatory agencies, and science journalism simultaneously — producing 'consensus' that is purchased rather than earned. He names the structural mechanisms by which buried clinical trial data, ghost-written studies, and captured journals launder industry interests as independent science. If you're not following the financial conflicts in every study you read, you are not reading the study.",
+      "title": "Follow the Money or Get Played: How Pharma Capture Corrupts Medical Journalism",
+      "summary": "Alan Cassels at Brownstone Institute lays out the financial architecture behind captured medical media, demonstrating how pharmaceutical funding shapes what studies get covered, amplified, or quietly buried. Invoking Orwell's definition of real journalism, Cassels indicts the post-COVID press corps for abandoning adversarial inquiry in favor of industry-friendly narratives. The result is a public systematically deceived about drug risks, trial outcomes, and regulatory independence.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/if-you-dont-follow-the-money-youve-lost-the-plot/",
       "date": "2026-01-01",
       "pillar": "exposed",
-      "category": "Pharma Fraud",
+      "category": "NIH Capture",
       "topic": "COVID",
       "suppression_score": 4,
-      "age": "335 days ago"
+      "age": "336 days ago"
     },
     {
-      "title": "Oxford's COVID Vaccine Legacy Demands a Reckoning Before Its Ebola Shot Gets a Free Pass in Africa",
-      "summary": "Oxford's AstraZeneca COVID-19 vaccine program was marked by trial design irregularities, dosing errors presented as breakthroughs, and a rushed rollout that preceded the discovery of rare but serious clotting disorders. Now Oxford is moving a new Ebola vaccine into pivotal African trials — and TrialSiteNews asks the question that regulators won't: does Oxford's COVID track record warrant heightened scrutiny before vulnerable African populations are enrolled? The answer is obviously yes, and the silence is deafening.",
+      "title": "MMR Shot Mislabeled as Measles Outbreak: North Carolina Case Exposes Vaccine Adverse Event Misclassification",
+      "summary": "A confirmed North Carolina 'measles case' was actually a reaction to the MMR vaccine itself — a vaccine-strain infection that public health officials initially counted as wild-type measles. This misclassification is not an isolated anomaly; it distorts outbreak data, inflates the case for mandatory vaccination, and suppresses the true adverse event signal embedded in VAERS and passive surveillance systems. The question the CDC won't answer publicly: how many 'measles cases' in the current panic are vaccine-derived?",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/north-carolina-measles-case-was-mmr-vaccine-reactiondoes-it-signal-a-broader-problem-5138c464",
+      "date": "2026-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Vaccine Adverse Events",
+      "suppression_score": 5,
+      "age": "336 days ago"
+    },
+    {
+      "title": "New York Times Manufactures Measles Panic — Seven Articles Deep and Still No Honest Risk Math",
+      "summary": "Alan Cassels dissects the New York Times' relentless 2026 measles coverage, arguing it functions as immunological fearmongering designed to stampede public opinion toward mandated vaccination rather than inform it. Seven separate NYT pieces amplify alarm without providing honest denominator data, historical context, or any acknowledgment of natural immunity's durability. This is not science journalism — it is public relations for a vaccination agenda, dressed in the Times' institutional authority.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
+      "date": "2026-01-01",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "336 days ago"
+    },
+    {
+      "title": "mRNA Cardiovascular Toxicity: Chemist Links Vaccine Mechanism to Known Vascular Drug Dangers",
+      "summary": "A chemist has drawn a methodologically rigorous comparison between the cardiovascular toxicity profile of a known vascular drug and the mechanism of action in Pfizer and Moderna's mRNA COVID vaccines, raising urgent questions about myocarditis, endothelial damage, and spike protein biodistribution that regulators dismissed during emergency authorization. This is precisely the kind of independent pharmacological analysis that peer-reviewed journals — dependent on pharma advertising and NIH funding — have systematically refused to publish. The suppression of mechanistic safety research is not caution; it is capture.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/an-old-vascular-drug-a-modern-mrna-vaccine-chemist-raises-new-questions-about-cardiovascular-toxicity-6bb56c3e",
+      "date": "2026-01-01",
+      "pillar": "suppressed",
+      "category": "Pharma Fraud",
+      "topic": "Cardiovascular",
+      "suppression_score": 5,
+      "age": "336 days ago"
+    },
+    {
+      "title": "RFK Jr. Is Being Scapegoated — Because He's Right About Pharma Capture",
+      "summary": "A TrialSiteNews analysis argues that the institutional pile-on targeting Robert F. Kennedy Jr. as HHS Secretary follows a predictable playbook: discredit the messenger to protect a system of regulatory capture that has corrupted the FDA, CDC, and NIH for decades. Kennedy's specific, documented claims about buried clinical trial data, VAERS undercounting, and industry-funded revolving-door regulators are never actually refuted — only ridiculed. When the best argument against a reformer is mockery rather than evidence, the reformer is usually onto something.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/michellerabin_phd/the-scapegoating-of-robert-f.-kennedy-jr.-abe97181",
+      "date": "2026-01-01",
+      "pillar": "uncaged",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "336 days ago"
+    },
+    {
+      "title": "Religious Exemptions Under Siege: Pennsylvania Parents Punished for Refusing Ingredients Regulators Won't Fully Disclose",
+      "summary": "Gwendolyn Kull reports that Pennsylvania parents exercising religious exemptions to vaccination mandates are facing escalating institutional pressure, legal threats, and school exclusion — even as the full ingredient and long-term safety data for mandated vaccines remains inaccessible to the public in digestible form. The state is effectively compelling participation in a medical intervention whose risks have been officially minimized and whose dissenting science has been censored. When governments punish religious conscience to enforce pharmaceutical compliance, the word for that is coercion.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-ravaging-of-religious-liberty/",
+      "date": "2026-01-01",
+      "pillar": "suppressed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "336 days ago"
+    },
+    {
+      "title": "Oxford's COVID Vaccine Legacy Should Disqualify It From Leading Africa's Ebola Trial",
+      "summary": "TrialSiteNews demands scrutiny of Oxford's AstraZeneca COVID-19 vaccine record — including paused trials, undisclosed dosing errors, and a rushed regulatory pathway — before the same institutional actors are trusted to run a pivotal Ebola vaccine trial across African populations with far less regulatory infrastructure to catch problems. The pattern of opacity that defined the AstraZeneca COVID rollout has never been fully investigated or penalized, meaning the same culture of expedient data management is now being exported to populations with the least power to push back. Scientific credibility is not restored by moving on — it is restored by accountability.",
       "source": "TrialSiteNews Feed",
       "url": "https://trialsitenews.com/p/trialsitenews/oxfords-ebola-vaccine-enters-pivotal-african-trialbut-its-covid-19-legacy-demands-scrutiny-57683f78",
       "date": "2026-01-01",
@@ -71,31 +95,7 @@
       "category": "Pharma Fraud",
       "topic": "COVID",
       "suppression_score": 4,
-      "age": "335 days ago"
-    },
-    {
-      "title": "Immune Imprinting Science Confirms What Vaccine Critics Were Censored for Saying: Repeated COVID Shots Backfire",
-      "summary": "A Chinese study on immune imprinting reveals the core immunological reason why universal coronavirus vaccines remain out of reach — the immune system locks onto its first antigen exposure and resists updating, blunting responses to new variants. This is the same mechanism that critics of endless COVID booster campaigns were flagged, deplatformed, and dismissed for raising as early as 2021. The science now validates the dissent; the censorship has never been accounted for.",
-      "source": "TrialSiteNews Feed",
-      "url": "https://trialsitenews.com/p/trialsitenews/the-immune-imprinting-puzzle-chinese-study-reveals-why-universal-coronavirus-vaccines-remain-elusive-5e43eced",
-      "date": "2026-01-01",
-      "pillar": "vindicated",
-      "category": "Suppressed Research",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "335 days ago"
-    },
-    {
-      "title": "Religious Exemptions Under Fire: Pennsylvania Parents Forced to Inject Unknown Risks Into Their Children or Lose the Right to Choose",
-      "summary": "Pennsylvania parents seeking religious exemptions from vaccine mandates are being systematically denied, forcing them to accept products carrying acknowledged known and unknown health risks — or face exclusion of their children from public institutions. Gwendolyn Kull documents how religious liberty is being weaponized away, replacing parental informed consent with state-mandated medical compliance. When regulators cannot quantify all risks and parents cannot opt out, the social contract around bodily autonomy has been unilaterally dissolved.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-ravaging-of-religious-liberty/",
-      "date": "2026-01-01",
-      "pillar": "suppressed",
-      "category": "Medical Censorship",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": "335 days ago"
+      "age": "336 days ago"
     },
     {
       "title": "Heart Attacks Surging in Under-50s — The Data They Don't Want Connected to 2021",
