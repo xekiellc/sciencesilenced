@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-04T18:31:42.891Z",
+  "updated": "2026-12-05T00:31:31.099Z",
   "articles": [
+    {
+      "title": "NYT Manufactures Measles Panic While Real Immunology Gets Buried: Brownstone Calls Out the Fear Campaign",
+      "summary": "Brownstone Institute's Alan Cassels dissects the New York Times' seven-article measles alarm blitz in 2026, exposing how establishment media manufactures immunological panic to drive vaccine compliance narratives. The coverage systematically ignores natural immunity research and suppresses nuanced risk-benefit analysis. This is legacy media functioning as a pharma-adjacent PR operation — not journalism.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
+      "date": "2026-11-01",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "34 days ago"
+    },
+    {
+      "title": "Follow the Money or Lose the Plot: How Pharma Cash Corrupts Every Study You Trust",
+      "summary": "Brownstone's Alan Cassels — a post-COVID convert to financial forensics in medicine — lays out the systematic mechanism by which pharmaceutical funding shapes research outcomes, buries negative data, and captures the journalists who cover it. He names the structural incentives that make 'independent' science a fiction in the current funding environment. If you aren't auditing funding sources, you aren't reading science — you're reading marketing.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/if-you-dont-follow-the-money-youve-lost-the-plot/",
+      "date": "2026-11-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Dietary Guidelines",
+      "suppression_score": 4,
+      "age": "34 days ago"
+    },
+    {
+      "title": "Brazil Criminalizes Dissent at the Pump: Speech Suppression Goes Global After 2022 Elections",
+      "summary": "Researcher Simon Goddek documented post-election Brazil enforcing political silence on ordinary citizens — a pattern Brownstone's Elisabeth Bennink connects directly to the global infrastructure of censorship built during COVID. The mechanism that silenced doctors questioning vaccine mandates is now being applied to everyday political speech. Silence that starts as fear ends as law — and the template was field-tested on medical dissenters first.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/whispering-at-the-pump-in-brazil/",
+      "date": "2026-11-01",
+      "pillar": "suppressed",
+      "category": "Whistleblower",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "34 days ago"
+    },
+    {
+      "title": "MAHA Movement Origin Story: Malone Documents How COVID Dissenters Built the Counter-Establishment",
+      "summary": "Robert Malone's introduction to 'The Chronic Rebellion' traces the founding of the MAHA movement through the lens of Dr. Tracy Beth Hoeg's return to Butler in September 2025 — connecting the dots between suppressed COVID science, license revocation threats, and the political realignment of health freedom advocates. This is the institutional memory the mainstream wants erased. Malone names the moment the dissenters stopped whispering.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-view-from-butler/",
+      "date": "2026-11-01",
+      "pillar": "uncaged",
+      "category": "Whistleblower",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "34 days ago"
+    },
+    {
+      "title": "6 Million UK Adults Reject All Vaccines — And a Pfizer-Funded Survey Had to Admit It",
+      "summary": "A survey bankrolled by Pfizer itself found that 12% of UK adults — over 6 million people — would refuse any vaccine, and 7% would not vaccinate their children. The establishment is framing this as a 'crisis' requiring more messaging and mandates rather than asking why trust has collapsed. When even your own funded research exposes mass rejection, the cover-up narrative is breaking down.",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-03-6m-uk-decline-all-jabs-new-survey-reveals.html",
+      "date": "2026-12-03",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Common Vitamin Targets Fatty Liver at the Genetic Root — So Why Isn't Your Doctor Prescribing It?",
+      "summary": "Researchers have identified miR-93, a small RNA molecule, as a hidden genetic driver of fatty liver disease — and found that a widely available, inexpensive vitamin can counteract it. This metabolic mechanism has been sitting outside the high-margin drug pipeline, which may explain why it isn't headline news in hepatology circles. When a cheap nutrient outperforms a patentable drug target, the silence is never accidental.",
+      "source": "Science Daily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+      "date": "2026-11-30",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Cardiovascular",
+      "suppression_score": 3,
+      "age": "5 days ago"
+    },
+    {
+      "title": "Sunscreen Over Sunlight: The Biophysics Case for Light Exposure Your Dermatologist Won't Make",
+      "summary": "Joel Zaslofsky's biophysics deep-dive argues that light delivers nine distinct biological signals to the human body — and that reflexive sunscreen use may be blocking mechanisms critical to sleep regulation, energy, and circadian health. This is the kind of evidence-based challenge to billion-dollar sunscreen and sleep-pharma markets that gets buried under 'skin cancer risk' talking points. Free daily light exposure protocols have zero side effects and zero profit margin.",
+      "source": "Joelzaslofsky.com",
+      "url": "https://joelzaslofsky.com/light-all-the-way-down-biophysics-3-smj-012/",
+      "date": "2026-11-01",
+      "pillar": "suppressed",
+      "category": "Nutrition Science",
+      "topic": "Dietary Guidelines",
+      "suppression_score": 2,
+      "age": "34 days ago"
+    },
+    {
+      "title": "USAID Racketeering Files Exposed: Benz Drops Internal Documents Showing Biden-Era Boondoggles Abroad",
+      "summary": "Mike Benz released hundreds of internal USAID documents revealing systematic racketeering and financial corruption during the Biden administration — an agency that also funneled money into global health infrastructure with zero accountability. Brownstone's James Bovard connects the financial rot to the broader capture of international health and science policy by unelected bureaucratic networks. The same institutional corruption that killed Third World farmers also shaped pandemic policy.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/usaid-grim-reaper-of-third-world-farmers/",
+      "date": "2026-11-01",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "34 days ago"
+    },
     {
       "title": "6 Million UK Adults Reject All Vaccines — Pfizer's Own Survey Reveals the Trust Collapse Pharma Built",
       "summary": "A Pfizer-funded survey of 2,081 UK adults found 12% now refuse all vaccines and 7% refuse to vaccinate their children — extrapolating to over 6 million adult refusers nationally. The establishment frames this as a 'crisis' requiring more messaging, not a signal to investigate the policies and mandates that destroyed public trust. When your own funder's data exposes the blowback, the suppression instinct is to pathologize the public rather than audit the product.",
@@ -24,78 +120,6 @@
       "topic": "Cardiovascular",
       "suppression_score": 3,
       "age": "4 days ago"
-    },
-    {
-      "title": "NYT's Measles Hysteria Is a Pharma PR Campaign — Brownstone Calls Out the Immunological Panic Machine",
-      "summary": "Alan Cassels at the Brownstone Institute systematically dismantles the New York Times' seven-article measles panic campaign in 2026, exposing it as fear-based narrative engineering rather than evidence-based public health reporting. The coverage omits natural immunity data, inflates risk framing, and consistently platforms voices with undisclosed pharmaceutical funding. This is what regulatory capture looks like in the press corps.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
-      "date": "2026-01-01",
-      "pillar": "exposed",
-      "category": "NIH Capture / Medical Censorship",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "337 days ago"
-    },
-    {
-      "title": "Follow the Money or Lose the Plot: Cassels Exposes the Financial Architecture Behind Captured Medical Journalism",
-      "summary": "Investigative health journalist Alan Cassels lays out the post-COVID financial incentive structure that keeps medical reporters tethered to pharmaceutical narratives — and names the institutional mechanisms that punish deviation. The piece argues that most health journalism is now functionally public relations, with editorial independence sold off grant by grant and conference junket by conference junket. If you're not auditing the funding, you're not doing journalism.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/if-you-dont-follow-the-money-youve-lost-the-plot/",
-      "date": "2026-01-01",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "337 days ago"
-    },
-    {
-      "title": "Brazil Silences Dissent at the Pump: Scientific Censorship Goes Offline and Into the Streets",
-      "summary": "Elisabeth Bennink documents how post-election Brazil has extended speech suppression beyond digital platforms into physical public spaces, with researchers and dissenters self-censoring out of documented fear of legal retaliation. German scientist Simon Goddek's firsthand account from rural Brazil illustrates how censorship infrastructure built for social media is migrating into civil society. The lab coat doesn't protect you when the law itself is the censor.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/whispering-at-the-pump-in-brazil/",
-      "date": "2026-01-01",
-      "pillar": "suppressed",
-      "category": "Medical Censorship / Whistleblower",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "337 days ago"
-    },
-    {
-      "title": "Malone's MAHA Chronicle: Tracy Hoeg, Butler, and the Doctors Who Refused to Disappear",
-      "summary": "Robert Malone's introduction to 'The Chronic Rebellion' documents how physicians like Dr. Tracy Beth Hoeg faced institutional retaliation for publishing data that contradicted COVID policy orthodoxy — and refused to be silenced. The piece frames the MAHA movement not as political insurgency but as a scientific correction forced on a system that weaponized licensing boards and journal gatekeepers against honest researchers. This is the suppression record establishment medicine doesn't want written.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-view-from-butler/",
-      "date": "2026-01-01",
-      "pillar": "uncaged",
-      "category": "Whistleblower / Medical Censorship",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "337 days ago"
-    },
-    {
-      "title": "Sunscreen Over Sunlight: How Biophysics Research on Light and Human Health Gets Buried Under SPF Marketing",
-      "summary": "Joel Zaslofsky's deep dive into biophysics research reveals nine distinct biological signaling pathways triggered by sunlight exposure — pathways that regulate sleep, energy, and metabolic function — that are systematically ignored by dermatology guidelines captured by sunscreen industry interests. The emerging science suggests chronic sunlight avoidance, driven by decades of fear-based public health messaging, may itself be a significant driver of metabolic disease. The body runs on light; the guidelines run on liability.",
-      "source": "Joelzaslofsky.com",
-      "url": "https://joelzaslofsky.com/light-all-the-way-down-biophysics-3-smj-012/",
-      "date": "2026-01-01",
-      "pillar": "suppressed",
-      "category": "Metabolic Research / Nutrition Science",
-      "topic": "Dietary Guidelines",
-      "suppression_score": 3,
-      "age": "337 days ago"
-    },
-    {
-      "title": "USAID's Racketeering Files Drop: Mike Benz Exposes How U.S. Foreign Aid Apparatus Was Running Covert Influence Operations",
-      "summary": "Investigative researcher Mike Benz released hundreds of internal USAID files documenting the agency's coordinated boondoggles and racketeering operations during the Biden era, with Brownstone's James Bovard laying out the specifics of how development funds were weaponized for ideological control rather than humanitarian ends. While not strictly a medical story, the same infrastructure documented here funds global vaccine narrative enforcement and censors health dissent internationally. The machine suppressing science and the machine suppressing farmers share the same wiring diagram.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/usaid-grim-reaper-of-third-world-farmers/",
-      "date": "2026-01-01",
-      "pillar": "exposed",
-      "category": "NIH Capture / Whistleblower",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": "337 days ago"
     },
     {
       "title": "NYT Measles Hysteria Exposed: Corporate Media's Fear Campaign Against Natural Immunity",
@@ -335,30 +359,6 @@
       "category": "Pharma Fraud / Replication Crisis",
       "topic": "Regulatory Capture",
       "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Vitamin B3 Reverses Systemic NAD Collapse in Mice — And the Preferred Form Isn't What Pharma Sells",
-      "summary": "New preclinical research shows that niacinamide — a cheap, unpatentable form of Vitamin B3 — reversed body-wide cellular damage caused by NAD depletion in mice, raising urgent questions about why the medical establishment has pushed expensive NAD precursor supplements over accessible alternatives. NAD is foundational to mitochondrial function, DNA repair, and metabolic health, yet mainstream medicine barely acknowledges its therapeutic potential. The suppression of cheap nutrient interventions in favor of patentable compounds is not an accident.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
-      "date": "2026-11-16",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Metabolic Research",
-      "topic": "Longevity / Metabolic Health",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Cancer's Antioxidant Addiction Upends Standard Treatment Logic — Was Oncology's Oxidative Stress Model Always Wrong?",
-      "summary": "A Nature review reveals that cancers actively exploit antioxidant pathways to survive, metastasize, and resist therapy — directly challenging the decades-old clinical assumption that antioxidants are universally beneficial and that oxidative stress is the enemy. This metabolic framing of cancer, long marginalized in favor of genetic mutation models, has significant implications for how chemotherapy, supplementation, and ferroptosis-based therapies are deployed. The oncology establishment has been slow to follow the evidence.",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41568-026-00997-x",
-      "date": "2026-11-16",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Oncology",
-      "suppression_score": 3,
       "age": ""
     }
   ]
