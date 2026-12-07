@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-07T06:31:45.027Z",
+  "updated": "2026-12-07T12:31:35.737Z",
   "articles": [
+    {
+      "title": "One Million VAERS Reports Analyzed: High School Researchers Expose What the CDC Won't Touch",
+      "summary": "Student researchers dug into over one million VAERS reports on COVID-19 vaccines and surfaced safety signals that federal agencies have systematically ignored or downplayed. The analysis highlights the gap between what the data shows and what public health officials have communicated to the public. This is the kind of independent scrutiny that should be coming from the FDA and CDC — but isn't.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/high-school-researchers-investigate-covid-19-vaccine-safety-what-one-million-vaers-reports-revealand-what-remains-unknown-92e11f57",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Suppressed",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "705 days ago"
+    },
+    {
+      "title": "Pfizer's Own Side Effect Data Betrays the 'Safe and Effective' Mantra — Japanese Study Finds Antibody-Adverse Event Link",
+      "summary": "A Japanese study has found a direct correlation between higher antibody levels and adverse side effects following Pfizer's COVID-19 vaccine, undermining the narrative that stronger immune response is unambiguously good. The findings raise fundamental questions about the risk-benefit calculus that regulators never honestly performed. Western health agencies have shown zero appetite for publishing equivalent research.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/pfizer-covid-19-vaccine-side-effects-linked-to-higher-antibody-levels-in-japanese-study-3a5d12c1",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Suppressed",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "705 days ago"
+    },
+    {
+      "title": "Moderna's President Pocketed $220 Million While Hyping Unproven Cancer Therapy — Wall Street Played Along",
+      "summary": "Moderna's president liquidated $220 million in stock as speculative mRNA cancer therapy hype inflated the company's valuation to $100 billion — before the clinical data exists to justify it. This is textbook insider enrichment riding a media-amplified narrative, the same playbook used to push COVID vaccines before long-term safety data was in. No major financial regulator has opened an inquiry.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/moderna-president-cashes-out-220-million-as-cancer-therapy-hype-fuels-100-billion-valuation-8f5fd52d",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "705 days ago"
+    },
+    {
+      "title": "COVID-19 Genetic Clock Research Blows Up the Natural-Origin Story — Lab Leak Is Back and It Has Data",
+      "summary": "New genomic research undermines the natural-origin scenario for SARS-CoV-2 by identifying evolutionary patterns inconsistent with zoonotic spillover timelines, explicitly reopening the lab escape hypothesis. This is the science that journals like Nature and The Lancet refused to publish in 2020 while Anthony Fauci and Peter Daszak were privately coordinating a counter-narrative. The suppression cost the world a timely, honest investigation.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/covid-19s-genetic-clock-new-research-challenges-natural-origin-scenarios-and-reopens-the-laboratory-escape-question-47d9db77",
+      "date": "2025-01-01",
+      "pillar": "vindicated",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "705 days ago"
+    },
+    {
+      "title": "CDC Finally Admits COVID-Era Policy Overreach as Measles Cases Triple and Elimination Status Collapses",
+      "summary": "The CDC has acknowledged COVID-era policy overreach as measles cases triple and the U.S. loses its elimination status — a direct consequence of institutional credibility collapse driven by years of mandate-first, evidence-later public health governance. The agency that vilified vaccine hesitancy is now reaping what it sowed. The children paying the price didn't get a vote.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/measles-cases-triple-as-america-loses-elimination-statuscdc-acknowledges-covid-era-policy-overreach-fb3bad86",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "705 days ago"
+    },
+    {
+      "title": "FDA Showdown: New Commissioner Brenner's Independence Put to the Test Over Suppressed Peptide Access",
+      "summary": "FDA Commissioner Brenner is facing an early-tenure battle over peptide therapy access — compounds with real therapeutic potential that the agency has kept off-limits while approved drugs with far worse safety profiles remain on the market. The fight exposes the FDA's regulatory capture in real time: the question isn't whether peptides are safe, it's whether the agency will allow anything it doesn't control. Scientific independence is exactly what's at stake.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/brenner-faces-early-fda-showdown-over-peptide-access-and-scientific-independence-0e62765f",
+      "date": "2025-01-01",
+      "pillar": "uncaged",
+      "category": "NIH Capture",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "705 days ago"
+    },
+    {
+      "title": "New York Times Manufactures Immunological Panic Over Measles While Ignoring the Institutional Rot That Caused It",
+      "summary": "The New York Times ran seven separate measles scare pieces in 2026, using immunological panic as a cudgel against anyone questioning the COVID-era public health consensus — while refusing to report on the trust collapse that drove vaccination rates down in the first place. Alan Cassels at Brownstone dissects how legacy media has become the PR arm of a failed health bureaucracy. Alarm without accountability is not journalism.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
+      "date": "2026-01-01",
+      "pillar": "exposed",
+      "category": "Suppressed",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "340 days ago"
+    },
+    {
+      "title": "Whole-Genome Sequencing Reveals Leukemia Diagnostics Are Broken — And Commercial Interests Are Why",
+      "summary": "Research using whole-genome sequencing has exposed critical diagnostic gaps in leukemia detection that current standard-of-care testing systematically misses — gaps that persist in part because incumbent diagnostic companies have no financial incentive to adopt disruptive new methods. Patients are being misdiagnosed or under-diagnosed while commercial interests slow the science. This is the medical-industrial complex working exactly as designed.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/whole-genome-sequencing-exposes-major-gaps-in-leukemia-diagnosticsbut-commercial-interests-warrant-scrutiny-7b579668",
+      "date": "2025-01-01",
+      "pillar": "suppressed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "705 days ago"
+    },
     {
       "title": "Bhattacharya Names Names: Fauci's Lockdowns Were Self-Protection, Not Science",
       "summary": "Jay Bhattacharya — one of the Great Barrington Declaration authors systematically silenced by NIH — now offers a damning theory: Fauci's lockdown policies were driven by arrogance and institutional self-preservation, not epidemiological evidence. Bhattacharya was personally targeted by Fauci and Collins in emails designed to orchestrate a 'devastating takedown' of dissenting scientists. The suppression of credentialed lockdown critics cost millions of lives and livelihoods while protecting Fauci's legacy and funding empire.",
@@ -264,102 +360,6 @@
       "topic": "Cardiovascular",
       "suppression_score": 3,
       "age": "5 days ago"
-    },
-    {
-      "title": "Sunscreen Over Sunlight: The Biophysics Case for Light Exposure Your Dermatologist Won't Make",
-      "summary": "Joel Zaslofsky's biophysics deep-dive argues that light delivers nine distinct biological signals to the human body — and that reflexive sunscreen use may be blocking mechanisms critical to sleep regulation, energy, and circadian health. This is the kind of evidence-based challenge to billion-dollar sunscreen and sleep-pharma markets that gets buried under 'skin cancer risk' talking points. Free daily light exposure protocols have zero side effects and zero profit margin.",
-      "source": "Joelzaslofsky.com",
-      "url": "https://joelzaslofsky.com/light-all-the-way-down-biophysics-3-smj-012/",
-      "date": "2026-11-01",
-      "pillar": "suppressed",
-      "category": "Nutrition Science",
-      "topic": "Dietary Guidelines",
-      "suppression_score": 2,
-      "age": "34 days ago"
-    },
-    {
-      "title": "USAID Racketeering Files Exposed: Benz Drops Internal Documents Showing Biden-Era Boondoggles Abroad",
-      "summary": "Mike Benz released hundreds of internal USAID documents revealing systematic racketeering and financial corruption during the Biden administration — an agency that also funneled money into global health infrastructure with zero accountability. Brownstone's James Bovard connects the financial rot to the broader capture of international health and science policy by unelected bureaucratic networks. The same institutional corruption that killed Third World farmers also shaped pandemic policy.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/usaid-grim-reaper-of-third-world-farmers/",
-      "date": "2026-11-01",
-      "pillar": "exposed",
-      "category": "NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": "34 days ago"
-    },
-    {
-      "title": "6 Million UK Adults Reject All Vaccines — Pfizer's Own Survey Reveals the Trust Collapse Pharma Built",
-      "summary": "A Pfizer-funded survey of 2,081 UK adults found 12% now refuse all vaccines and 7% refuse to vaccinate their children — extrapolating to over 6 million adult refusers nationally. The establishment frames this as a 'crisis' requiring more messaging, not a signal to investigate the policies and mandates that destroyed public trust. When your own funder's data exposes the blowback, the suppression instinct is to pathologize the public rather than audit the product.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-03-6m-uk-decline-all-jabs-new-survey-reveals.html",
-      "date": "2026-12-03",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events / Public Trust",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "Yesterday"
-    },
-    {
-      "title": "Common Vitamin Targets Fatty Liver Disease at the Genetic Root — Why Isn't This Front-Page News?",
-      "summary": "Researchers identified miR-93, a small RNA molecule, as a hidden genetic driver of fatty liver disease — and found that a widely available, inexpensive vitamin may counteract it. This metabolic mechanism challenges the pharmaceutical pipeline that profits from managing NAFLD with patentable drugs rather than resolving its root cause. The silence from major health agencies on nutritional interventions with this level of mechanistic evidence is deafening.",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "date": "2026-11-30",
-      "pillar": "vindicated",
-      "category": "Metabolic Research / Nutrition Science",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "4 days ago"
-    },
-    {
-      "title": "NYT Measles Hysteria Exposed: Corporate Media's Fear Campaign Against Natural Immunity",
-      "summary": "Brownstone Institute's Alan Cassels dissects the New York Times' seven-article measles panic campaign in 2026, documenting how legacy media systematically manufactures immunological fear to drive vaccine compliance. The strategy deliberately buries the robust literature on natural immunity and suppresses any discussion of risk-benefit analysis. This is coordinated narrative management, not science journalism.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
-      "date": "2026-11-30",
-      "pillar": "exposed",
-      "category": "NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Brazil Censorship Goes Viral: Researcher Silenced for Questioning Official Health Narrative",
-      "summary": "German researcher Simon Goddek, based in Brazil, faced direct censorship and social pressure after posting commentary challenging official health positions following Brazil's 2026 elections. Brownstone's Elisabeth Bennink documents how silence is institutionalized — beginning as social fear and hardening into law. This is a live case study in how government-aligned speech enforcement crushes independent scientific dissent across borders.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/whispering-at-the-pump-in-brazil/",
-      "date": "2026-11-30",
-      "pillar": "suppressed",
-      "category": "Whistleblower",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Robert Malone Names Names: The MAHA Movement's War on Captured Medicine Is Just Beginning",
-      "summary": "Dr. Robert Malone — mRNA pioneer turned dissident — chronicles the founding of the MAHA movement and Dr. Tracy Beth Hoeg's return to public health battles in his introduction to 'The Chronic Rebellion.' Malone documents the systematic institutional retaliation against physicians who broke from COVID orthodoxy. This is a firsthand account of how the medical establishment weaponizes credentials and licensing to suppress dissent.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-view-from-butler/",
-      "date": "2026-11-30",
-      "pillar": "uncaged",
-      "category": "Whistleblower",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Common Vitamin Targets Hidden Genetic Driver of Fatty Liver Disease — Why Has This Been Buried?",
-      "summary": "Researchers have identified miR-93, a small RNA molecule that disrupts liver metabolism and drives fat accumulation, inflammation, and scarring — and found that a widely available vitamin can counteract it. This metabolic mechanism challenges the pharmaceutical industry's drug-first approach to NAFLD, a condition now affecting hundreds of millions globally. Expect this to be quietly deprioritized in favor of patentable interventions.",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "date": "2026-11-30",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "3 days ago"
     }
   ]
 }
