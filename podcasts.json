@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-03T18:31:37.018Z",
+  "updated": "2026-12-07T06:31:45.027Z",
   "items": [
+    {
+      "show": "Peter Attia MD",
+      "title": "418 ‒ Understanding arthritis: causes, diagnosis, current treatments, and emerging therapies",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=RqHAbEFbTog",
+      "date": "2026-12-07T05:00:30+00:00",
+      "age": "1 hrs ago"
+    },
     {
       "show": "Chrome for Developers",
       "title": "How to convert browser flows to reusable CLI scripts",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/watch?v=mB0eWkWubuk",
       "date": "2026-10-22T19:02:00+00:00",
       "age": "2 hrs ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "Modern Web Guidance in your AI workflow: Modal dialog transitions",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=WccuSkL7KOQ",
-      "date": "2026-10-20T15:55:34+00:00",
-      "age": "Yesterday"
     }
   ]
 }
