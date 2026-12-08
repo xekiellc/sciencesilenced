@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-08T12:31:44.609Z",
+  "updated": "2026-12-08T18:31:35.111Z",
   "articles": [
+    {
+      "title": "5,336 VAERS Reports Later: mRNA Vaccines and Cardiac Arrhythmias Still Dismissed",
+      "summary": "An analysis of 5,336 VAERS reports raises serious questions about the official safety narrative surrounding COVID-19 mRNA vaccines and cardiac arrhythmias. Regulators and manufacturers have consistently downplayed these signals despite accumulating post-market data. The pattern of dismissal follows the same playbook used to bury every inconvenient vaccine safety finding since 2021.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/covid-19-mrna-vaccines-and-cardiac-arrhythmias-analysis-of-5336-vaers-reports-raises-questions-about-safety-conclusions-85407090",
+      "date": "2025-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events / VAERS",
+      "topic": "Cardiovascular / COVID",
+      "suppression_score": 5,
+      "age": "706 days ago"
+    },
+    {
+      "title": "Systematic Review Finds Neurological Damage From COVID Vaccines — And a Wall of Silence From Regulators",
+      "summary": "A peer-reviewed systematic review has identified persistent neurological safety signals following COVID-19 vaccination, including evidence gaps that should have triggered immediate regulatory review. Instead, health authorities have continued to characterize these vaccines as universally safe and effective. The refusal to honestly investigate neurological complications represents a catastrophic failure of post-market surveillance.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/covid-19-vaccines-and-neurological-complications-systematic-review-reveals-safety-signals-and-persistent-evidence-gaps-effb70f6",
+      "date": "2025-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events / NIH Capture",
+      "topic": "Neurology / COVID",
+      "suppression_score": 5,
+      "age": "706 days ago"
+    },
+    {
+      "title": "Ultra-Processed Food Is Killing More Americans Than Any Other Cause — The Data They Hoped You'd Never See",
+      "summary": "New analysis makes the case that ultra-processed food is the number one driver of death in the United States, with documented evidence to back it up. The USDA dietary guidelines — shaped for decades by food industry lobbyists — have never reflected this reality. The same agencies tasked with protecting public health have actively protected the processed food industry's bottom line instead.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/fm1/ultra-processed-food-is-the-leading-cause-of-death-in-america-and-i-have-the-receipts-61e9626d",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Nutrition Science",
+      "topic": "Dietary Guidelines / Metabolic",
+      "suppression_score": 4,
+      "age": "706 days ago"
+    },
+    {
+      "title": "Tirzepatide Data Discrepancies Surface — Are the GLP-1 Miracle Drug Numbers Too Clean?",
+      "summary": "A new study probing the gastrointestinal side effects of Eli Lilly's tirzepatide has uncovered troubling data discrepancies that raise questions about the integrity of the underlying safety data. This follows a now-familiar pattern in blockbuster drug launches where adverse event data is managed, not measured. When billions of dollars are on the line, clean numbers have a way of appearing on demand.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/tirzepatide-safety-study-identifies-potential-new-mechanism-behind-gastrointestinal-side-effects-but-data-discrepancies-raise-questions-f29220b4",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Metabolic / Oncology",
+      "suppression_score": 3,
+      "age": "706 days ago"
+    },
+    {
+      "title": "COVID Vaccines, Pregnant Women, and 138 Preventable Deaths: The Study That Asks the Questions Officials Won't",
+      "summary": "Researchers have attempted to model preventable maternal COVID-19 deaths and collided with a fundamental methodological problem: separating the effects of vaccination from other confounding factors. This is exactly the kind of rigorous safety signal analysis that the CDC and FDA refused to commission themselves. The question of whether the maternal vaccination push caused net harm remains deliberately unanswered.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/covid-19-maternal-mortality-researchers-estimate-138-preventable-deathsbut-can-their-model-separate-vaccination-from-other-factors-9cfcd8df",
+      "date": "2025-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events / NIH Capture",
+      "topic": "COVID / Maternal Health",
+      "suppression_score": 4,
+      "age": "706 days ago"
+    },
+    {
+      "title": "Gut Microbiome Research Challenges Genetic Dogma on Autism — The Brain-Gut Connection They've Been Ignoring",
+      "summary": "A new review presents mounting evidence that early-life microbial disruption — driven by antibiotics, formula, C-sections, and processed food — may fundamentally shape neurodevelopment and contribute to autism spectrum disorder. This metabolic and microbiome-based framework has been systematically marginalized in favor of purely genetic explanations that conveniently implicate no product liability. The research community that profits from pharmaceutical intervention has little incentive to fund the microbiome model.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/gut-microbiome-and-autism-new-review-explores-how-early-life-microbial-disruption-may-shape-brain-development-567436c8",
+      "date": "2025-01-01",
+      "pillar": "vindicated",
+      "category": "Metabolic Research / Suppressed",
+      "topic": "Neurology / Mental Health",
+      "suppression_score": 4,
+      "age": "706 days ago"
+    },
+    {
+      "title": "New York Times Manufactures Measles Panic — Seven Articles to Scare You Back Into the Injection Queue",
+      "summary": "Brownstone Institute's Alan Cassels documents how the New York Times ran seven separate fear-based articles on measles in 2026, in what amounts to a coordinated immunological panic campaign. This is not journalism — it is pharmaceutical advertising dressed in editorial clothing, designed to rehabilitate vaccine mandates and suppress the ongoing conversation about natural immunity. The Times has not disclosed its financial relationships with pharmaceutical advertisers while running this content.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
+      "date": "2026-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship / Vaccine Adverse Events",
+      "topic": "COVID / Immunology",
+      "suppression_score": 3,
+      "age": "341 days ago"
+    },
+    {
+      "title": "Medical Coercion Exposed: Dutch Official Refused to Be the State's Vaccine Photo Op — Here's What He Saw",
+      "summary": "Jacco Vroegop, a government official in Aruba, details his firsthand refusal to be photographed receiving the Pfizer COVID vaccine when it arrived on the island in February 2021 — and the political pressure machine that followed. His account is a rare insider document of how governments weaponized photo propaganda to manufacture vaccine consent. The body autonomy violations he describes were replicated in every country that ran a mass vaccination campaign.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/your-body-is-not-the-states-property/",
+      "date": "2025-01-01",
+      "pillar": "uncaged",
+      "category": "Whistleblower / Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "706 days ago"
+    },
     {
       "title": "Bhattacharya Names Names: Fauci's Lockdowns Were Self-Protection, Not Science",
       "summary": "Jay Bhattacharya — one of the Great Barrington Declaration authors systematically silenced by NIH — now offers a damning theory: Fauci weaponized COVID lockdown policy to suppress scientists who threatened his narrative and his institutional power. This isn't speculation; Bhattacharya lived it, watched his career get targeted, and is now speaking from inside the machinery. The arrogance-and-self-protection model explains everything Collins and Fauci did that pure public health logic cannot.",
@@ -264,102 +360,6 @@
       "topic": "COVID",
       "suppression_score": 3,
       "age": "6 days ago"
-    },
-    {
-      "title": "The Human Lifespan Has a Ceiling — And the Longevity Industry Doesn't Want You to Know Where It Is",
-      "summary": "Current scientific consensus places a practical human lifespan ceiling at 115–125 years, a finding that sits uncomfortably alongside the multi-billion-dollar longevity supplement and biotech sector selling the promise of radical life extension. Independent researchers note that the same institutional forces that suppressed metabolic disease research now have financial stakes in longevity therapeutics — meaning the science will follow the money, not the evidence. Understanding the real biological limits is the first step to rejecting the grift.",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/is-there-a-human-age-limit/",
-      "date": "2026-11-30",
-      "pillar": "suppressed",
-      "category": "Longevity",
-      "topic": "Aging / Longevity",
-      "suppression_score": 2,
-      "age": "7 days ago"
-    },
-    {
-      "title": "UK Vaccine Refusal Hits 6 Million — Even Pfizer's Own Survey Can't Hide the Collapse in Public Trust",
-      "summary": "A Pfizer-funded survey of 2,081 UK adults found that 12% would refuse any vaccine and 7% would not vaccinate their children — extrapolating to over 6 million adult refusers nationally. The fact that this data emerged from a pharma-commissioned poll makes it impossible to dismiss as anti-vax propaganda. Establishment health authorities are framing this as a 'crisis' requiring more messaging, refusing to ask why trust collapsed in the first place.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-03-6m-uk-decline-all-jabs-new-survey-reveals.html",
-      "date": "2026-12-03",
-      "pillar": "exposed",
-      "category": "Vaccine Safety / Public Trust",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "NYT's Measles Hysteria Is a Masterclass in Manufactured Immunological Panic — Brownstone Calls It Out",
-      "summary": "Alan Cassels at the Brownstone Institute dissects how the New York Times ran seven separate measles scare pieces in 2026, engineering public fear to prop up flagging vaccine compliance. The coverage systematically omits natural immunity data, risk-benefit context, and any discussion of waning public trust rooted in documented COVID-era institutional failures. This is media-as-pharma-proxy, and it has a body count in credibility.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-alarmist-new-york-times-banks-on-immunological-panic/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Pharma Capture",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Itaconate Suppresses Neuroinflammation Across Multiple Brain Disease Models — Has Metabolic Medicine Been Sitting on the Answer?",
-      "summary": "Peer-reviewed research published in PLOS Biology shows that the endogenous metabolite itaconate — produced by the enzyme IRG1 — acts as a natural brake on microglial overactivation, limiting neuropathology across multiple mouse models of brain injury and neurodegeneration. This is precisely the kind of metabolic, non-pharmacological mechanism that gets buried while billion-dollar biologics dominate neurology research funding. If itaconate can be safely modulated, the implications for Alzheimer's, TBI, and MS are enormous.",
-      "source": "Plos.org",
-      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004139",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Neurology",
-      "suppression_score": 3,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Common Vitamin Targets Root Genetic Driver of Fatty Liver Disease — Why Is This Not Front-Page News?",
-      "summary": "Scientists have identified miR-93, a small RNA molecule, as a hidden genetic driver of non-alcoholic fatty liver disease — and found that a widely available, inexpensive vitamin can counteract it. This metabolic and nutritional intervention strikes at the root cause rather than managing symptoms with expensive drugs. The fact that this research isn't driving dietary guideline reform tells you everything about who controls the conversation around metabolic disease.",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "date": "2026-11-30",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Metabolic Research",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Bodily Autonomy Under State Siege: The Aruba COVID Vaccine Photo-Op Coercion Story the Media Ignored",
-      "summary": "Jacco Vroegop writing for the Brownstone Institute documents how politicians in Aruba actively pressured citizens to perform vaccine compliance for propaganda photographs when the first Pfizer doses arrived in February 2021. This is a firsthand account of state-coordinated coercion masquerading as public health — the kind of story that demolishes the 'nobody was forced' talking point that institutional media still defends. When the state wants your body for a photo, your body was never your own.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/your-body-is-not-the-states-property/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Vaccine Safety",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Robert Malone Documents the MAHA Movement's Origins — The Dissident Medical History They Don't Want Written",
-      "summary": "In an excerpt from his new book co-authored with Jill Glasspool Malone, Robert Malone traces the founding arc of the Make America Healthy Again movement, centering Dr. Tracy Beth Hoeg's return to Butler in September 2025 as a symbolic inflection point for physician-led medical dissent. This is the institutional history of doctors who refused to comply with COVID orthodoxy, lost positions, and built a parallel credibility structure outside captured academia. The establishment hasn't forgiven them — and that's precisely why this record matters.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-view-from-butler/",
-      "date": "2026-12-01",
-      "pillar": "uncaged",
-      "category": "Whistleblower / Medical Censorship",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Brazil's Censorship Regime: Silence Begins as Fear and Ends as Law — Firsthand Account from the Amazon",
-      "summary": "Elisabeth Bennink writing at Brownstone Institute reports on the post-election censorship climate in Brazil, citing German researcher Simon Goddek's direct account of speech suppression in a rural Brazilian region. The piece documents how political censorship and medical narrative enforcement are converging into legal mandates — a pattern already visible in the EU's Digital Services Act and Canada's online harms legislation. What happens to scientific dissent when the law can delete it is not a hypothetical anymore.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/whispering-at-the-pump-in-brazil/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Medical Censorship",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": "5 days ago"
     }
   ]
 }

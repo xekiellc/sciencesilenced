@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T06:31:45.027Z",
+  "updated": "2026-12-08T18:31:35.111Z",
   "items": [
+    {
+      "show": "Chrome for Developers",
+      "title": "CSS Wrapped 2026: Explore 33 new CSS features across five categories shipped in Chrome",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=e9fDnruqBJ8",
+      "date": "2026-12-08T17:12:15+00:00",
+      "age": "1 hrs ago"
+    },
     {
       "show": "Peter Attia MD",
       "title": "418 ‒ Understanding arthritis: causes, diagnosis, current treatments, and emerging therapies",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/watch?v=6Bhq-PBWG8c",
       "date": "2026-09-21T04:00:06+00:00",
       "age": "32 days ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "HTML-in-canvas: Where interactive content and high performance graphics meet",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=mB0eWkWubuk",
-      "date": "2026-10-22T19:02:00+00:00",
-      "age": "2 hrs ago"
     }
   ]
 }
