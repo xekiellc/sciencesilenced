@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-08T18:31:35.111Z",
+  "updated": "2026-12-09T00:31:29.854Z",
   "items": [
+    {
+      "show": "Chrome for Developers",
+      "title": "How agents use WebMCP",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/shorts/73ksqOWDs8I",
+      "date": "2026-12-08T22:43:23+00:00",
+      "age": "1 hrs ago"
+    },
     {
       "show": "Chrome for Developers",
       "title": "CSS Wrapped 2026: Explore 33 new CSS features across five categories shipped in Chrome",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/watch?v=6DR8E5QJoCY",
       "date": "2026-10-12T04:00:13+00:00",
       "age": "11 days ago"
-    },
-    {
-      "show": "Peter Attia MD",
-      "title": "Thyroid health: interpreting symptoms, diagnosing & treating dysfunction (AMA 89 sneak peek)",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=6Bhq-PBWG8c",
-      "date": "2026-09-21T04:00:06+00:00",
-      "age": "32 days ago"
     }
   ]
 }
