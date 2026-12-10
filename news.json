@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-09T18:31:38.814Z",
+  "updated": "2026-12-10T00:31:31.704Z",
   "articles": [
+    {
+      "title": "Ventilator Protocol Killed My Daughter: A Mother's Account of COVID Hospital Capture",
+      "summary": "A firsthand account from Brownstone Institute details how COVID-era hospital ventilator protocols — enforced behind locked doors — resulted in a patient's death with family barred from the bedside. The piece implicates institutional groupthink and financial incentives behind ventilator overuse, a practice multiple independent researchers have since identified as a primary driver of COVID mortality. Families were denied advocacy access while hospitals collected federal bonuses for ventilator placement.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-ventilator-maestro-and-his-orchestra-of-white-coats/",
+      "date": "2024-12-10",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "730 days ago"
+    },
+    {
+      "title": "AAP Expands Infant Vaccine Schedule — With Zero Published Risk-Benefit Analysis",
+      "summary": "The American Academy of Pediatrics quietly expanded measles vaccination guidance for infants without releasing any formal risk-benefit analysis to support the policy change. TrialSiteNews flags the absence of transparent evidentiary standards — the same failure pattern that has defined pandemic-era vaccine policy. Parents and clinicians are being asked to comply with expanded schedules while the data justifying them remains unpublished.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/deepikats/holiday-measles-alert-aap-expands-infant-vaccination-guidancebut-where-is-the-risk-benefit-analysis-70249dad",
+      "date": "2024-12-10",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Vaccines / Pediatrics",
+      "suppression_score": 4,
+      "age": "730 days ago"
+    },
+    {
+      "title": "2.6 Million Kids, a 7% Autism Signal, and a Study That Calls It Nothing: The MMR Data Problem",
+      "summary": "A large-scale study covering 2.6 million children detected a 7% association between MMR vaccination and autism — then its authors declared the vaccine exonerated. TrialSiteNews dissects how sweeping statistical conclusions are being drawn from data that, by any independent reading, demands further investigation rather than closure. The willingness to publish a signal and simultaneously suppress its implications is a defining feature of captured vaccine science.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/2.6-million-children-a-7-autism-association-and-a-sweeping-conclusion-inside-the-latest-mmr-vaccine-study-c9f54d8f",
+      "date": "2024-12-10",
+      "pillar": "suppressed",
+      "category": "Replication Crisis",
+      "topic": "Vaccines / Neurology",
+      "suppression_score": 5,
+      "age": "730 days ago"
+    },
+    {
+      "title": "Vaccine-Autism Stats Laundered Through 12 Countries to Manufacture American Certainty",
+      "summary": "TrialSiteNews exposes how epidemiological sleight-of-hand transforms international vaccine data into definitive American public health conclusions — with 12 countries' worth of confounded data extrapolated to 44,200 U.S. children as if it were direct evidence. This is the statistical architecture behind 'the science is settled' — foreign datasets, incompatible registries, and population-level noise laundered into policy certainty. Independent biostatisticians have been raising these methodological red flags for years without mainstream coverage.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/vaccines-autism-and-the-seduction-of-statistics-when-12-countries-become-44200-american-children-1761ad8a",
+      "date": "2024-12-10",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Vaccines / Neurology",
+      "suppression_score": 4,
+      "age": "730 days ago"
+    },
+    {
+      "title": "FDA Drug Withdrawal Exposes the Lie at the Heart of Precision Oncology: Failed Trials Don't Mean Failed Drugs — Or Do They?",
+      "summary": "When an FDA-approved precision oncology drug is withdrawn after a failed trial, the agency and its industry partners scramble to reframe failure as an evidentiary nuance rather than a systemic indictment. TrialSiteNews examines how the FDA's accelerated approval pathway has allowed drugs with thin clinical evidence to reach patients — and how withdrawal decisions expose the gap between marketed certainty and actual proof of benefit. Patients enrolled in these trials were never told they were human test subjects for hypotheses, not treatments.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/when-a-cancer-trial-fails-does-the-drug-fail-fda-withdrawal-exposes-precision-oncologys-evidentiary-dilemma-80fb5cfb",
+      "date": "2024-12-10",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "730 days ago"
+    },
+    {
+      "title": "Florida Childhood Vaccine Mandate Hits Legal Wall — And the Safety Data Is Finally Being Asked For",
+      "summary": "Florida's challenge to childhood vaccine mandates is forcing a legal reckoning that the medical establishment has successfully avoided for decades: producing transparent, independently verifiable safety data to justify compulsory schedules. TrialSiteNews covers the case as a collision between parental informed consent rights and a public health apparatus that has routinely treated safety scrutiny as a threat rather than a scientific obligation. If the courts demand the data, it will be the first time many of these mandates have faced evidentiary challenge.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/floridas-childhood-vaccine-requirements-face-legal-test-balancing-parental-choice-vaccine-safety-and-public-health-5b26712e",
+      "date": "2024-12-10",
+      "pillar": "uncaged",
+      "category": "Whistleblower",
+      "topic": "Vaccines / COVID",
+      "suppression_score": 3,
+      "age": "730 days ago"
+    },
+    {
+      "title": "Jalen Hurts' Blood Clots Trigger Calls to Investigate NFL Vaccine Mandates — The NFL Wants No Part of That Conversation",
+      "summary": "After Philadelphia Eagles quarterback Jalen Hurts was sidelined with blood clots, independent researchers and critics are calling for a formal investigation that includes COVID-19 vaccination status — a demand the NFL and mainstream sports media are actively resisting. TrialSiteNews reports that the same myocarditis and clotting signals documented in VAERS and peer-reviewed cardiology literature are now appearing in elite athletes, yet the institutional reflex is to wall off vaccine inquiry from any clinical investigation. The pattern of dismissing adverse event signals in high-profile cases is itself a form of suppression.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/jalen-hurts-blood-clots-nfl-investigation-faces-calls-for-broader-scrutiny-including-covid-19-vaccination-f601d875",
+      "date": "2024-12-10",
+      "pillar": "suppressed",
+      "category": "NIH Capture",
+      "topic": "Cardiovascular / COVID",
+      "suppression_score": 4,
+      "age": "730 days ago"
+    },
+    {
+      "title": "Medical Journalism Is Now a Thought-Police Operation: Dissent Gets Prosecuted, Compliance Gets Published",
+      "summary": "TrialSiteNews directly confronts the collapse of independent science journalism, documenting how outlets that once held institutions accountable now function as enforcement arms of the approved narrative — actively targeting researchers, doctors, and journalists who challenge consensus positions. The piece names the structural capture: pharma advertising dependence, NIH press access, and CDC talking point distribution pipelines that have turned science media into a credentialing system for orthodoxy. Those who break rank face professional destruction, not rebuttal.",
+      "source": "TrialSiteNews Feed",
+      "url": "https://trialsitenews.com/p/trialsitenews/the-liberty-bell-and-the-thought-police-when-journalism-puts-dissent-on-trial-49846d95",
+      "date": "2024-12-10",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "730 days ago"
+    },
     {
       "title": "Bhattacharya Names Fauci's Motive: Arrogance, Self-Protection, and the Lockdown Lie",
       "summary": "Jay Bhattacharya — one of the scientists Fauci's NIH actively worked to discredit — has gone on record with an explosive theory: that COVID lockdowns were driven not by science but by institutional ego and cover-your-ass politics. Bhattacharya, a Stanford epidemiologist and co-author of the Great Barrington Declaration, was targeted by Fauci and Collins in emails calling for a 'takedown' of dissenting scientists. This is what regulatory capture looks like when it kills people.",
@@ -264,102 +360,6 @@
       "topic": "Dietary Guidelines",
       "suppression_score": 3,
       "age": "8 days ago"
-    },
-    {
-      "title": "Metformin and the Anti-Aging Hype: Who Benefits When a Cheap Generic Gets Repackaged as a Longevity Drug?",
-      "summary": "Metformin — a decades-old, off-patent diabetes drug costing pennies — is suddenly at the center of multi-million-dollar longevity trials. The science on aging mechanisms is real and worth examining; what's worth examining harder is who funds the clinical translation, what gets patented around it, and why unpatentable lifestyle interventions with comparable data never reach the same trial stage. The aging research ecosystem is not neutral.",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/does-metformin-reverse-aging/",
-      "date": "2026-11-30",
-      "pillar": "uncaged",
-      "category": "Longevity",
-      "topic": "Cardiovascular",
-      "suppression_score": 2,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Scottish Government 'Lost' Records of NHS Grampian Death Briefings — Families Call It an Insult",
-      "summary": "Key documents recording ministerial briefings on patient deaths within NHS Grampian have gone missing, with the Scottish Government unable to account for their absence. Families of victims are calling it deliberate erasure; the pattern — deaths, official inquiry, vanished records — is one that has preceded every major institutional healthcare cover-up in recent memory. When governments lose the paperwork on dead patients, it is never an accident.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16346153/Fury-missing-record-Humza-briefing-NHS-Grampian-deaths.html",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Oncology",
-      "suppression_score": 4,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Bhattacharya Names Names: Fauci's Lockdowns Were About Ego and Self-Protection, Not Science",
-      "summary": "Jay Bhattacharya, co-author of the Great Barrington Declaration and now NIH director, has gone on record with an explosive theory: Fauci's COVID lockdown policy was driven by arrogance and institutional self-preservation, not epidemiological evidence. Bhattacharya was smeared and sidelined by Fauci's NIH apparatus for daring to challenge lockdown orthodoxy. This is the same scientific dissent-suppression machine that destroyed careers, silenced researchers, and caused incalculable public health damage.",
-      "source": "Legalinsurrection.com",
-      "url": "https://legalinsurrection.com/2026/12/pandoras-box-bhattacharya-offers-explosive-theory-behind-faucis-covid-lockdowns/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Common Vitamin Targets Fatty Liver Disease at the Genetic Root — So Why Isn't Your Doctor Prescribing It?",
-      "summary": "Researchers have identified a small RNA molecule, miR-93, as a hidden genetic driver of non-alcoholic fatty liver disease — and found that a widely available, inexpensive vitamin can counteract it. This kind of metabolic, nutrition-adjacent finding consistently fails to reach clinical guidelines because it threatens the NASH drug pipeline worth billions. The medical establishment's silence on accessible interventions for a disease affecting hundreds of millions is not an oversight — it's a business model.",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "date": "2026-11-30",
-      "pillar": "suppressed",
-      "category": "Nutrition Science",
-      "topic": "Metabolic / Hepatology",
-      "suppression_score": 3,
-      "age": "8 days ago"
-    },
-    {
-      "title": "The Paper That Manufactured Pandemic Consensus: How One Study Locked the Narrative and Silenced Dissent",
-      "summary": "A forensic breakdown of how a single influential paper was used to cement the official COVID origin and policy narrative, sidelining contrary evidence and suppressing scientific debate at the moment it mattered most. The piece names the institutional incentives — fame, funding, and pharmaceutical profit — that turned peer review into a gatekeeping operation. The scientists who challenged this paper faced coordinated reputational destruction, not rebuttal.",
-      "source": "Activistpost.com",
-      "url": "https://activistpost.com/the-paper-that-locked-the-plandemic-narrative/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Sunlight as Medicine: Why Biophysics Research on Light and Human Biology Gets Buried Under SPF Marketing",
-      "summary": "Emerging biophysics research suggests that light penetrates human tissue with layered biological effects — influencing sleep, energy, and systemic health in ways that the sunscreen industry has every incentive to obscure. The piece explores nine distinct biological signals triggered by light exposure that have been largely absent from mainstream dermatology guidance. When a simple, free daily habit competes with a multi-billion dollar photoprotection market, don't expect the NIH to fund the trial.",
-      "source": "Joelzaslofsky.com",
-      "url": "https://joelzaslofsky.com/light-all-the-way-down-biophysics-3-smj-012/",
-      "date": "2026-11-30",
-      "pillar": "uncaged",
-      "category": "Metabolic Research",
-      "topic": "Metabolic / Circadian Biology",
-      "suppression_score": 3,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Metformin and the Anti-Aging Pipeline: Promising Science or the Next Pharma Subscription Drug?",
-      "summary": "Metformin, a decades-old off-patent diabetes drug, is showing genuine mechanistic potential in longevity research — which is precisely why the industry is racing to rebrand it, reformulate it, and monetize it before the evidence base becomes impossible to ignore. The TAME trial and related research suggest real effects on aging pathways, but the same system that buried cheap generic interventions for decades is now positioning itself to own the aging market. Watch who funds the next phase.",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/does-metformin-reverse-aging/",
-      "date": "2026-11-28",
-      "pillar": "uncaged",
-      "category": "Longevity",
-      "topic": "Aging / Metabolic Research",
-      "suppression_score": 2,
-      "age": "10 days ago"
-    },
-    {
-      "title": "Scottish Government 'Missing' Key Documents on NHS Grampian Patient Deaths — Families Call It an Insult",
-      "summary": "The Scottish Government has been accused of contempt after documents relating to a ministerial briefing on patient deaths at NHS Grampian went missing, leaving families without accountability or answers. The pattern of disappearing records surrounding institutional healthcare failures is not unique to Scotland — it mirrors the document destruction and FOIA obstruction documented at the FDA, NIH, and CDC during COVID. When governments lose records about dead patients, it is never accidental.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16346153/Fury-missing-record-Humza-briefing-NHS-Grampian-deaths.html",
-      "date": "2026-12-02",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Institutional Accountability / Patient Safety",
-      "suppression_score": 3,
-      "age": "6 days ago"
     }
   ]
 }
