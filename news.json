@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-11T00:31:11.035Z",
+  "updated": "2026-12-11T06:31:09.959Z",
   "articles": [
+    {
+      "title": "The Ventilator Maestro: How Hospital Protocols Locked Out Families and Silenced Dissent During COVID",
+      "summary": "Firsthand account of how hospital isolation policies during COVID prevented family access while patients were placed on ventilators without informed consent or alternative treatment protocols. Exposes the systematic suppression of questions about ventilator-first treatment decisions that contradicted emerging evidence of harm.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-ventilator-maestro-and-his-orchestra-of-white-coats/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1075 days ago"
+    },
+    {
+      "title": "CDC Buried 1,513 Pneumococcal Vaccine Adverse Events Including Fatal Guillain-Barré—Questions Unanswered",
+      "summary": "CDC reviewed over 1,500 adverse event reports for pneumococcal vaccines with at least one confirmed fatal case of Guillain-Barré syndrome, yet safety data remained obscured from public view. Demonstrates systematic suppression of serious vaccine safety signals and lack of transparent risk-benefit analysis.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/cdc-reviews-1513-pneumococcal-vaccine-adverse-event-reports-fatal-guillain-barre-case-raises-unanswered-questions-04d40679",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "Vaccine Safety",
+      "suppression_score": 5,
+      "age": "1075 days ago"
+    },
+    {
+      "title": "HHS Vaccine Injury Commission Holds Four Meetings in One Day—Federal Oversight Theater Exposed",
+      "summary": "Investigation reveals compressed meeting schedule of HHS vaccine injury commission that circumvents meaningful deliberation and public scrutiny. Exposes systemic dysfunction in the federal mechanism designed to investigate and compensate vaccine injuries, suggesting deliberate obstruction of accountability.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/four-meetings-one-day-does-current-hhs-vaccine-injury-commission-tests-the-meaning-of-federal-oversight-d649c6a9",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "HHS Corruption",
+      "topic": "Vaccine Safety",
+      "suppression_score": 4,
+      "age": "1075 days ago"
+    },
+    {
+      "title": "DARPA's Black Budget Brain Warfare Research: Government Secrecy Shields Havana Syndrome Evidence from Public View",
+      "summary": "DARPA's classified neurotechnology research operates without transparency while apparent directed-energy injuries to U.S. personnel (Havana Syndrome) remain officially unresolved. Exposes how government classification privileges military research over victims' right to independent investigation and causation data.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/darpas-brain-warfare-frontier-real-science-government-secrecy-and-the-shadow-of-havana-syndrome-bdde67fd",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Government Secrecy",
+      "topic": "Neurology",
+      "suppression_score": 4,
+      "age": "1075 days ago"
+    },
+    {
+      "title": "AAP Expands Infant Measles Vaccination Without Publishing Risk-Benefit Analysis—Standard Science Skipped",
+      "summary": "American Academy of Pediatrics issues expanded vaccination guidance to infants while withholding the underlying risk-benefit analysis. Violates foundational principles of informed consent and evidence-based medicine by keeping safety comparison data from parents and physicians.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/deepikats/holiday-measles-alert-aap-expands-infant-vaccination-guidancebut-where-is-the-risk-benefit-analysis-70249dad",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "Pediatric Health",
+      "suppression_score": 4,
+      "age": "1075 days ago"
+    },
+    {
+      "title": "RCT Quality Crisis: How Flawed Measurement Protocols Invalidate Drug Efficacy Claims Across Trials",
+      "summary": "Analysis exposes systematic failures in randomized controlled trial measurement standards that undermine data integrity across the pharmaceutical research ecosystem. Demonstrates how regulatory acceptance of substandard measurement protocols allows fraudulent efficacy claims to pass FDA review.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/caldous/a-randomised-controlled-trial-is-only-as-good-as-the-measurements-it-makes-b8daf1e8",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Clinical Trial Integrity",
+      "suppression_score": 4,
+      "age": "1075 days ago"
+    },
+    {
+      "title": "Your Body Is Not the State's Property: How Coercive Vaccination Programs Violated Medical Autonomy",
+      "summary": "Firsthand account from Netherlands reveals how governments partnered with pharma and media to manufacture consent for COVID vaccines, pressuring citizens and demanding propaganda photo opportunities from politicians. Exposes the systematic erosion of bodily autonomy and informed consent doctrine.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/your-body-is-not-the-states-property/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1075 days ago"
+    },
+    {
+      "title": "Chinese Genetic Study Identifies 70 Drug Targets for Obesity Beyond GLP-1—Western Pharma Monopoly Threatened",
+      "summary": "International research outside FDA-pharma capture identifies 70 potential therapeutic targets for metabolic disease, challenging the GLP-1 monopoly and suggesting alternative mechanistic pathways suppressed by Western pharmaceutical interests. Demonstrates how geopolitical control of research determines which therapies reach market.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/beyond-glp-1-chinese-genetic-study-identifies-70-potential-drug-targets-for-obesity-and-diabetes-befc99e2",
+      "date": "2024",
+      "pillar": "uncaged",
+      "category": "Metabolic Research",
+      "topic": "Metabolic Disease",
+      "suppression_score": 3,
+      "age": "1075 days ago"
+    },
     {
       "title": "Fauci's Feet Fetish Texts Expose Personal Conduct During COVID Command",
       "summary": "Newly revealed messages show Anthony Fauci exchanging sexually suggestive texts and photos with his special assistant while directing pandemic policy. The correspondence raises questions about judgment and institutional oversight during his tenure as White House COVID czar.",
@@ -264,102 +360,6 @@
       "topic": "Aging / Metabolic Research",
       "suppression_score": 2,
       "age": "38 days ago"
-    },
-    {
-      "title": "Medical Curiosity Is Being Killed — And the System Is Doing It Deliberately",
-      "summary": "An essay from Brownstone Institute documents how the same institutional apparatus that censored COVID dissent is now systematically discouraging scientific curiosity and open inquiry across medicine. Doctors who ask the wrong questions lose hospital privileges; researchers who pursue unorthodox hypotheses lose funding. The replication crisis isn't a bug in the system — it's a feature designed to protect entrenched medical dogma and the industries that profit from it.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/curiosity-still-kills-the-cat/",
-      "date": "2026-12-01",
-      "pillar": "suppressed",
-      "category": "Medical Censorship",
-      "topic": "Replication Crisis",
-      "suppression_score": 4,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Bhattacharya Names Names: Fauci Crushed Dissenting Scientists to Protect His COVID Narrative — Not Public Health",
-      "summary": "Jay Bhattacharya, now NIH director, is publicly theorizing that Anthony Fauci's suppression of lockdown critics was driven by arrogance and institutional self-protection, not science. Bhattacharya was himself targeted after co-authoring the Great Barrington Declaration, which challenged lockdown orthodoxy. This is a sitting NIH director accusing his predecessor of weaponizing federal health infrastructure against legitimate scientific debate.",
-      "source": "Legalinsurrection.com",
-      "url": "https://legalinsurrection.com/2026/12/pandoras-box-bhattacharya-offers-explosive-theory-behind-faucis-covid-lockdowns/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Fauci / NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "6 Million UK Adults Now Refuse All Vaccines — And the Survey Funding It Was Pfizer's",
-      "summary": "A Pfizer-commissioned survey of UK adults reveals that 12% now refuse all vaccines and 7% would not vaccinate their children — translating to over 6 million adult refusers nationally. The bitter irony: Pfizer funded the data that documents the collapse of public trust in Pfizer's products. Establishment media frames this as a 'crisis of misinformation' while ignoring the documented adverse event record that drove it.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-03-6m-uk-decline-all-jabs-new-survey-reveals.html",
-      "date": "2026-12-03",
-      "pillar": "vindicated",
-      "category": "Vaccine Adverse Events / Pharma Fraud",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "6 days ago"
-    },
-    {
-      "title": "ADHD 'Persists Into Adulthood' — Or Did Psychiatry Just Build a Lifelong Drug Market?",
-      "summary": "A JAMA review of 21 long-term studies claims two-thirds of children diagnosed with ADHD carry it into adulthood, a finding that conveniently justifies decades of stimulant prescriptions with no end date. The review glosses over the well-documented overdiagnosis epidemic and the financial ties between ADHD researchers and amphetamine manufacturers. What the mainstream press calls 'ongoing support,' critics call a pharmaceutical subscription model built on a subjective diagnosis.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/adhd-persists-adulthood-two-thirds-jama-review-482122",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Psychiatry",
-      "topic": "Mental Health",
-      "suppression_score": 3,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Vitamin Beats Fatty Liver at the Genetic Root — Will the FDA Let You Know About It?",
-      "summary": "Researchers have identified a small RNA molecule, miR-93, as a hidden genetic driver of non-alcoholic fatty liver disease, and found that a common, cheap vitamin can counteract it. This metabolic intervention targets the root cause rather than managing symptoms — the exact kind of research that gets buried when it threatens the market for patentable liver drugs. No pharma company profits from vitamins, which may explain why this finding isn't front-page news.",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "date": "2026-11-30",
-      "pillar": "suppressed",
-      "category": "Metabolic Research / Nutrition Science",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "9 days ago"
-    },
-    {
-      "title": "Metformin and Aging: The Drug That Could Redefine Longevity Is Being Studied Outside Big Pharma's Sandbox",
-      "summary": "Metformin, a decades-old off-patent diabetes drug, is being investigated as a genuine anti-aging compound, with studies suggesting it targets core mechanisms of cellular senescence and metabolic decline. Because it cannot be patented, there is no financial incentive for pharmaceutical giants to fund definitive trials — making this a textbook case of profit-motive suppression of longevity research. Independent scientists are filling the gap the industry refuses to fund.",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/does-metformin-reverse-aging/",
-      "date": "2026-11-01",
-      "pillar": "suppressed",
-      "category": "Longevity",
-      "topic": "Metabolic Research",
-      "suppression_score": 3,
-      "age": "38 days ago"
-    },
-    {
-      "title": "The Lancet Paper That Froze the COVID Narrative: How One Study Killed Lab Leak Debate for Two Years",
-      "summary": "Activist Post's deep dive into the proximal origin paper and coordinated scientific statements exposes how a small group of virologists — with direct conflicts of interest tied to gain-of-function funding — authored the studies that shut down mainstream lab leak inquiry from 2020 onward. Fauci's NIH fingerprints are on the funding chains of the very scientists who declared the question settled. The result: two years of censored debate, smeared researchers, and a compromised WHO investigation.",
-      "source": "Activistpost.com",
-      "url": "https://activistpost.com/the-paper-that-locked-the-plandemic-narrative/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "NIH Capture / Pharma Fraud",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Scottish Government 'Lost' Records of NHS Grampian Death Briefings — Families Call It a Cover-Up",
-      "summary": "Key documents recording ministerial briefings on patient deaths within NHS Grampian have gone missing, with the Scottish Government unable to account for them. Victims' families are accusing officials of deliberately obscuring accountability for preventable deaths inside a nationalized health system. When governments both run healthcare and control the records of its failures, missing documents are not accidents — they are policy.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16346153/Fury-missing-record-Humza-briefing-NHS-Grampian-deaths.html",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Whistleblower / NIH Capture",
-      "topic": "Oncology",
-      "suppression_score": 3,
-      "age": "8 days ago"
     }
   ]
 }
