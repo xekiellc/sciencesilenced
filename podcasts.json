@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-09T00:31:29.854Z",
+  "updated": "2026-12-11T00:31:11.035Z",
   "items": [
+    {
+      "show": "Chrome for Developers",
+      "title": "CSS Wrapped 2026: Feature detection in CSS",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/shorts/hbe7gSg_Prw",
+      "date": "2026-12-10T22:49:30+00:00",
+      "age": "1 hrs ago"
+    },
     {
       "show": "Chrome for Developers",
       "title": "How agents use WebMCP",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/shorts/o0CMaP3t-qM",
       "date": "2026-10-25T17:30:14+00:00",
       "age": "3 hrs ago"
-    },
-    {
-      "show": "Peter Attia MD",
-      "title": "Strong convictions, loosely held: how Peter’s views have changed (AMA 90 sneak peek)",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=6DR8E5QJoCY",
-      "date": "2026-10-12T04:00:13+00:00",
-      "age": "11 days ago"
     }
   ]
 }

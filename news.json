@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-10T18:31:21.268Z",
+  "updated": "2026-12-11T00:31:11.035Z",
   "articles": [
+    {
+      "title": "Fauci's Feet Fetish Texts Expose Personal Conduct During COVID Command",
+      "summary": "Newly revealed messages show Anthony Fauci exchanging sexually suggestive texts and photos with his special assistant while directing pandemic policy. The correspondence raises questions about judgment and institutional oversight during his tenure as White House COVID czar.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/09/us-news/anthony-fauci-gushed-over-aides-nice-feet-after-she-sent-naked-bath-pic/",
+      "date": "2026-12-09",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "2 days ago"
+    },
+    {
+      "title": "'Pandora's Box': Bhattacharya Exposes Arrogance and Self-Protection as Drivers of Fauci's Lockdown Dogma",
+      "summary": "Jay Bhattacharya theorizes that Fauci's suppression of dissenting scientists and aggressive defense of lockdowns stemmed from institutional self-protection rather than sound epidemiology. The analysis suggests systematic silencing of legitimate scientific challenge during the pandemic.",
+      "source": "Legal Insurrection",
+      "url": "https://legalinsurrection.com/2026/12/pandora's-box-bhattacharya-offers-explosive-theory-behind-faucis-covid-lockdowns/",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "10 days ago"
+    },
+    {
+      "title": "Daily Habits Crush Pharma's Anti-Aging Pipeline: Evidence Shows Lifestyle Beats Expensive Drugs",
+      "summary": "A Cureus review analyzing human evidence for longevity interventions concludes that mundane daily habits outperform experimental anti-aging pharmaceuticals. The finding exposes the marketing hype behind the $billions anti-aging drug industry with minimal human validation.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/09/daily-habits-anti-aging-drugs.aspx",
+      "date": "2026-12-09",
+      "pillar": "uncaged",
+      "category": "Longevity",
+      "topic": "Metabolic Health",
+      "suppression_score": 3,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Sleep, Gut Bacteria, Neuroinflammation: The Metabolic Axis Big Pharma Ignores",
+      "summary": "A Pathophysiology review maps the communication between sleep quality, microbiome composition, and brain health—a metabolic pathway largely absent from psychiatric drug protocols. This integrative research reveals how lifestyle and gut biology prevent neurodegeneration without pharmaceutical intervention.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/10/sleep-gut-bacteria-brain-health.aspx",
+      "date": "2026-12-10",
+      "pillar": "uncaged",
+      "category": "Metabolic Research",
+      "topic": "Neurology",
+      "suppression_score": 2,
+      "age": "Yesterday"
+    },
+    {
+      "title": "WHO Mission Creep and Globalism's Assault on National Medical Sovereignty",
+      "summary": "Analysis of WHO overreach exposes how international health bureaucracies bypass democratic accountability to consolidate power over member states. The institutional expansion and media capture reveal systematic erosion of physician and patient autonomy in treatment decisions.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/who-globalisms-overreach-and-falling-trust-in-media/",
+      "date": "2026-12-01",
+      "pillar": "exposed",
+      "category": "NIH/FDA/CDC/HHS Corruption",
+      "topic": "Medical Censorship",
+      "suppression_score": 4,
+      "age": "10 days ago"
+    },
+    {
+      "title": "Locked Out and Silenced: Hospital Protocols Strip Families and Doctors of Treatment Authority During Crisis",
+      "summary": "First-hand account documents systematic exclusion of family members and denial of alternative treatment options during COVID hospitalizations, with ventilator protocols applied uniformly despite individual circumstances. Testimony exposes institutional capture overriding informed consent and physician discretion.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-ventilator-maestro-and-his-orchestra-of-white-coats/",
+      "date": "2026-12-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "10 days ago"
+    },
+    {
+      "title": "ADHD Diagnosis Explosion: Two-Thirds Persist Into Adulthood—Are We Medicalizing Normal Development?",
+      "summary": "JAMA meta-analysis confirms ADHD continuity into adulthood, but raises unasked questions: how many diagnoses are premature or driven by school/parental convenience rather than genuine pathology? The finding justifies continued stimulant escalation without addressing overdiagnosis and medication harm.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/adhd-persists-adulthood-two-thirds-jama-review-482122",
+      "date": "2026-12-01",
+      "pillar": "exposed",
+      "category": "Psychiatry",
+      "topic": "Mental Health",
+      "suppression_score": 3,
+      "age": "10 days ago"
+    },
+    {
+      "title": "Kenyan Journalist Exposes Six-Year Organ Trafficking Scheme: Vulnerable Youth Coerced Into Kidney Sales",
+      "summary": "Award-winning investigation reveals systematic recruitment of impoverished young people to sell kidneys through criminal middlemen networks. The exposé documents institutional complicity and medical corruption in human trafficking for organ procurement—a story suppressed by mainstream media.",
+      "source": "Eastleigh Voice",
+      "url": "https://eastleighvoice.co.ke/health/433219/kenyan-journalist-leon-lidigu-wins-inaugural-2026-blueprint-journalism-prize-for-kidney-trafficking-expose",
+      "date": "2026-12-01",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Medical Ethics",
+      "suppression_score": 4,
+      "age": "10 days ago"
+    },
     {
       "title": "Bhattacharya Exposes Fauci's Lockdown Rationale: Arrogance, Self-Protection, and Suppressed Dissent",
       "summary": "Jay Bhattacharya reveals that Fauci's COVID lockdowns were driven by arrogance and institutional self-protection rather than science, while Fauci systematically silenced credible scientists who challenged the narrative. The theory explains how career preservation and ego overrode public health evidence.",
@@ -60,18 +156,6 @@
       "topic": "COVID",
       "suppression_score": 4,
       "age": "9 days ago"
-    },
-    {
-      "title": "Itaconate Metabolite Demonstrates Endogenous Neuroprotection—Metabolic Science Vindicated Over Pharmaceutical Intervention",
-      "summary": "Research reveals that itaconate, an endogenous immunomodulatory metabolite, acts as the body's natural brake on neuroinflammation across multiple brain injury and neurodegeneration models. The finding vindicates metabolic disease theory while highlighting why pharma-dependent neurology ignores the body's own repair mechanisms.",
-      "source": "PLOS Biology",
-      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004139",
-      "date": "2026-01-01",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Neurology",
-      "suppression_score": 3,
-      "age": "343 days ago"
     },
     {
       "title": "ADHD Persists in Two-Thirds of Children Into Adulthood—Evidence of Systemic Overdiagnosis and Insufficient Alternative Approaches",
@@ -274,90 +358,6 @@
       "pillar": "exposed",
       "category": "Whistleblower / NIH Capture",
       "topic": "Oncology",
-      "suppression_score": 3,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Itaconate Suppresses Neuroinflammation Across Multiple Brain Disease Models — A Metabolic Lead the Drug Industry Will Ignore",
-      "summary": "New research published in PLOS Biology identifies the endogenous metabolite itaconate and its producing enzyme IRG1 as a natural brake on microglial overactivation — the inflammatory process implicated in Alzheimer's, Parkinson's, and traumatic brain injury. This is precisely the kind of metabolic, non-patentable mechanism that disrupts the market for expensive biologics targeting neuroinflammation downstream. Expect this to remain in academic obscurity while billion-dollar antibody therapies dominate the neurology pipeline.",
-      "source": "Plos.org",
-      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004139",
-      "date": "2026-12-01",
-      "pillar": "suppressed",
-      "category": "Metabolic Research",
-      "topic": "Neurology",
-      "suppression_score": 2,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Bhattacharya Names Names: Fauci's Lockdowns Were Self-Protection, Not Science",
-      "summary": "Jay Bhattacharya — one of the Great Barrington Declaration authors systematically silenced by NIH — now offers a damning theory: Fauci weaponized COVID lockdown policy to suppress scientists who threatened his narrative and his institutional power. This isn't speculation; Bhattacharya lived it, watched his career get targeted, and is now speaking from inside the machinery. The arrogance-and-self-protection model explains everything Collins and Fauci did that pure public health logic cannot.",
-      "source": "Legalinsurrection.com",
-      "url": "https://legalinsurrection.com/2026/12/pandoras-box-bhattacharya-offers-explosive-theory-behind-faucis-covid-lockdowns/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "7 days ago"
-    },
-    {
-      "title": "6 Million UK Adults Now Refuse All Vaccines — And a Pfizer-Funded Survey Accidentally Proved It",
-      "summary": "A survey bankrolled by Pfizer itself reveals that 12% of UK adults — over 6 million people — will no longer accept any vaccine, with 7% refusing to vaccinate their children. The establishment is screaming 'crisis' while burying the obvious question: what drove this collapse in trust? Years of suppressed adverse event data, VAERS manipulation, and regulatory capture built this wall — Pfizer's own money just measured it.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-03-6m-uk-decline-all-jabs-new-survey-reveals.html",
-      "date": "2026-12-03",
-      "pillar": "vindicated",
-      "category": "NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "The Paper That Manufactured Pandemic Consensus: How One Study Locked the COVID Narrative",
-      "summary": "A dissection of the foundational research that hardened the official COVID story into unchallengeable dogma — identifying the financial and reputational incentives that aligned powerful actors behind a single narrative while dissenting data was buried, retracted, or never published. The piece names the mechanism by which scientific consensus becomes a product rather than a conclusion. This is the replication crisis weaponized at pandemic scale.",
-      "source": "Activistpost.com",
-      "url": "https://activistpost.com/the-paper-that-locked-the-plandemic-narrative/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Curiosity Is Still Being Killed: Medical Censorship in the Age of AI and Tribal Science",
-      "summary": "Brownstone Institute documents the suffocating paradox of an era with unprecedented access to information and unprecedented punishment for following it honestly. Doctors, researchers, and independent scientists who pursue inconvenient questions face license revocation, deplatforming, and institutional exile — while AI tools trained on approved literature quietly close the circle. The gatekeeping hasn't ended; it's been automated.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/curiosity-still-kills-the-cat/",
-      "date": "2026-12-01",
-      "pillar": "suppressed",
-      "category": "NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Vitamin Intervention Targets Fatty Liver Disease at the Genetic Root — Will Pharma Let This See Daylight?",
-      "summary": "Researchers have identified miR-93, a small RNA molecule, as a hidden genetic driver of non-alcoholic fatty liver disease — and found that a common, unpatentable vitamin can counteract it. This is precisely the kind of metabolic, low-cost finding that gets three paragraphs in ScienceDaily and zero FDA attention while billion-dollar NASH drug trials consume the research agenda. Watch how fast this disappears.",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "date": "2026-11-30",
-      "pillar": "suppressed",
-      "category": "Metabolic Research",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Sunscreen Over Sunlight: How Blocking the Sun Became Official Health Policy While the Evidence Pointed the Other Way",
-      "summary": "An independent biophysics deep-dive argues that light penetrates human tissue in nine biologically distinct ways — affecting sleep, energy, and cellular repair — and that the reflexive push for sunscreen may be suppressing a free, unpatentable therapeutic with measurable systemic benefits. No pharma funding. No approved narrative. Just the physics of photons and the biology of what happens when you block them. This is the kind of research that doesn't get NIH grants.",
-      "source": "Joelzaslofsky.com",
-      "url": "https://joelzaslofsky.com/light-all-the-way-down-biophysics-3-smj-012/",
-      "date": "2026-11-30",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Dietary Guidelines",
       "suppression_score": 3,
       "age": "8 days ago"
     }
