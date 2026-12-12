@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-12T00:31:13.616Z",
+  "updated": "2026-12-12T06:31:28.007Z",
   "articles": [
     {
       "title": "Fauci Files Expose Deleted Emails, Personal Messages: Senator Paul Releases 1,000+ Pages of Suppressed Records",
-      "summary": "Rand Paul released over 1,000 pages of texts and communications involving Anthony Fauci that were previously withheld from public scrutiny, including evidence of deleted emails and personal messaging that raise questions about accountability and transparency during the COVID response. The documents reveal communications that mainstream media largely ignored or minimized.",
+      "summary": "Rand Paul released over 1,000 pages of Fauci texts and records revealing deleted emails and personal communications deliberately withheld from public scrutiny. These documents expose attempts to conceal communications central to COVID policy decisions and institutional accountability.",
       "source": "RT English",
       "url": "https://rt-english.com/news/649975-fauci-aide-files-covid-secrets/",
       "date": "2026-12-10",
@@ -11,6 +11,90 @@
       "category": "Fauci",
       "topic": "COVID",
       "suppression_score": 5,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Fauci Takes Fifth 111 Times Before Senate Panel—Looks 'Guilty as Hell,' Paul Says",
+      "summary": "Anthony Fauci invoked the Fifth Amendment 111 times during Senate testimony, alongside aide Patricia Conrad, refusing to answer questions about COVID policy origins and institutional misconduct. The coordinated Fifth Amendment invocations signal coordinated obstruction of congressional oversight.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/10/us-news/sen-rand-paul-tells-post-fauci-looks-guilty-as-hell-after-he-and-foot-loose-aide-pleaded-fifth/",
+      "date": "2026-12-10",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Daily Habits Beat Pharma's Anti-Aging Pipeline: Evidence-Based Review Demolishes Billion-Dollar Drug Narratives",
+      "summary": "A Cureus narrative review systematically ranks longevity interventions by human evidence quality, finding basic daily habits outperform expensive experimental pharmaceuticals and biological age tests. The research exposes how pharma marketing captures anti-aging science while suppressing lifestyle intervention data.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/09/daily-habits-anti-aging-drugs.aspx",
+      "date": "2026-12-09",
+      "pillar": "vindicated",
+      "category": "Longevity",
+      "topic": "Metabolic Health",
+      "suppression_score": 4,
+      "age": "3 days ago"
+    },
+    {
+      "title": "Gut-Brain-Sleep Axis: Narrative Review Maps Microbiome Mechanism Absent From Psychiatric Medication Guidelines",
+      "summary": "Oklahoma University research synthesizes animal, observational, and clinical data showing gut bacteria regulate sleep and brain function through established pathways. This mechanistic understanding is systematically excluded from psychiatric medicine's standard treatment protocols favoring pharmaceutical intervention.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/10/sleep-gut-bacteria-brain-health.aspx",
+      "date": "2026-12-10",
+      "pillar": "suppressed",
+      "category": "Psychiatry",
+      "topic": "Neurology",
+      "suppression_score": 4,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Fermented Kimchi Bacteria Strain Reverses Sun Damage in Mice: Metabolic Therapy Suppressed as Supplement, Not Drug",
+      "summary": "Korean researchers identified Pediococcus inopinatus WiKim0108 from kimchi reducing inflammatory skin damage through oral administration—a metabolic intervention with zero pharma pathway to market approval. Such dietary-microbiome therapies face systematic institutional suppression in favor of pharmaceutical alternatives.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/11/kimchi-bacteria-sun-damage.aspx",
+      "date": "2026-12-11",
+      "pillar": "suppressed",
+      "category": "Metabolic Research",
+      "topic": "Nutrition Science",
+      "suppression_score": 3,
+      "age": "Yesterday"
+    },
+    {
+      "title": "ADHD Diagnosis & Medication: JAMA Review Documents Persistent Overdiagnosis While Psychiatric Industry Profits Surge",
+      "summary": "A JAMA review of 21 long-term studies finds two-thirds of childhood ADHD diagnoses persist into adulthood, raising critical questions about diagnostic validity and medication appropriateness. The finding contradicts profit-driven pharmaceutical expansion of ADHD treatment in adolescents and adults.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/adhd-persists-adulthood-two-thirds-jama-review-482122",
+      "date": "2026-12-11",
+      "pillar": "exposed",
+      "category": "Psychiatry",
+      "topic": "Mental Health",
+      "suppression_score": 3,
+      "age": "Yesterday"
+    },
+    {
+      "title": "Emily Oster Admits: 'I'd Choose to Do This Differently'—Big Tech Reputation Laundering via Science Influencer Exposed",
+      "summary": "New York Magazine investigation reveals how Meta, OpenAI, and other tech giants use science communicator Emily Oster to launder corporate reputations, with Oster herself acknowledging the problematic dynamic. The exposé demonstrates institutional capture of public health messaging by technology monopolies.",
+      "source": "New York Magazine",
+      "url": "https://nymag.com/intelligencer/article/emily-oster-big-tech-meta-instagram-facebook-openai-kalshi-parenting-influencers.html",
+      "date": "2026-12-10",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "Institutional Capture",
+      "suppression_score": 4,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Kenyan Journalist Wins Blueprint Prize for Six-Year Kidney Trafficking Exposé—Medical Exploitation Networks Remain Operational",
+      "summary": "Leon Lidigu's award-winning investigation documents systematic recruitment of vulnerable youth to sell kidneys through organized middlemen networks. The suppressed trafficking apparatus operates at intersection of medical exploitation, poverty, and regulatory capture in developing health systems.",
+      "source": "The Eastleigh Voice",
+      "url": "https://eastleighvoice.co.ke/health/433219/kenyan-journalist-leon-lidigu-wins-inaugural-2026-blueprint-journalism-prize-for-kidney-trafficking-expose",
+      "date": "2026-12-10",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Medical Ethics",
+      "suppression_score": 4,
       "age": "2 days ago"
     },
     {
@@ -276,90 +360,6 @@
       "topic": "Medical Ethics",
       "suppression_score": 5,
       "age": "9 days ago"
-    },
-    {
-      "title": "Bhattacharya Names Fauci's Motive: Arrogance, Self-Protection, and the Lockdown Lie",
-      "summary": "Jay Bhattacharya — one of the scientists Fauci's NIH actively worked to discredit — has gone on record with an explosive theory: that COVID lockdowns were driven not by science but by institutional ego and cover-your-ass politics. Bhattacharya, a Stanford epidemiologist and co-author of the Great Barrington Declaration, was targeted by Fauci and Collins in emails calling for a 'takedown' of dissenting scientists. This is what regulatory capture looks like when it kills people.",
-      "source": "Legalinsurrection.com",
-      "url": "https://legalinsurrection.com/2026/12/pandoras-box-bhattacharya-offers-explosive-theory-behind-faucis-covid-lockdowns/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "COVID's Founding Narrative Paper: How One Study Locked Down the World and Silenced Dissent",
-      "summary": "A deep investigation into the paper that hardwired lockdown ideology into global pandemic policy — a document that bypassed normal peer scrutiny and was laundered through institutional authority to shut down competing scientific frameworks. The individuals behind it had financial and reputational stakes in the outcome. The human cost of the narrative it enforced — economic devastation, delayed cancer diagnoses, mental health collapse — has never been reckoned with.",
-      "source": "Activistpost.com",
-      "url": "https://activistpost.com/the-paper-that-locked-the-plandemic-narrative/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Ventilators Killed COVID Patients — And the Medical Establishment Covered It Up",
-      "summary": "A grieving mother describes watching her daughter die on a ventilator while hospital COVID protocols locked families out. Early data showing ventilators were killing rather than saving COVID patients was systematically ignored as hospitals received federal bonuses for ventilator use. This is not a tragedy — it is a crime scene dressed in white coats.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-ventilator-maestro-and-his-orchestra-of-white-coats/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "6 Million UK Adults Now Refuse All Vaccines — And a Pfizer-Funded Survey Had to Admit It",
-      "summary": "A survey bankrolled by Pfizer found that 12% of UK adults — over 6 million people — now refuse all vaccines, with 7% refusing to vaccinate their children. The establishment is calling it a crisis of 'misinformation'; independent analysts call it the entirely predictable consequence of post-COVID trust collapse and suppressed adverse event data. When you hide the harms long enough, the public stops listening.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-03-6m-uk-decline-all-jabs-new-survey-reveals.html",
-      "date": "2026-12-03",
-      "pillar": "vindicated",
-      "category": "Vaccine Adverse Events",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "6 days ago"
-    },
-    {
-      "title": "ADHD Persists Into Adulthood — But No One Is Asking Why We're Diagnosing It in Millions of Children",
-      "summary": "A JAMA review confirms that two-thirds of children diagnosed with ADHD carry the label — and the medications — into adulthood, but the study conspicuously avoids interrogating the epidemic-level surge in diagnoses or the conflicts of interest riddling ADHD research. The pharmaceutical industry generates billions annually from stimulant prescriptions for children; independent researchers who question diagnostic thresholds have faced professional retaliation. The question isn't whether ADHD persists — it's whether it was ever accurately diagnosed.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/adhd-persists-adulthood-two-thirds-jama-review-482122",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Psychiatry",
-      "topic": "Mental Health",
-      "suppression_score": 3,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Common Vitamin Targets Root Cause of Fatty Liver Disease — Where Was This a Decade Ago?",
-      "summary": "Researchers have identified a small RNA molecule, miR-93, as a key driver of fatty liver disease — and found that a widely available, inexpensive vitamin can counteract it. This raises an uncomfortable question: why has the medical establishment spent decades pushing pharmaceutical interventions for metabolic liver disease while suppressing low-cost nutritional solutions? Follow the money.",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "date": "2026-11-30",
-      "pillar": "vindicated",
-      "category": "Nutrition Science",
-      "topic": "Metabolic / Hepatology",
-      "suppression_score": 3,
-      "age": "9 days ago"
-    },
-    {
-      "title": "Metformin and Aging: The Off-Patent Drug Big Pharma Doesn't Want You Studying",
-      "summary": "Metformin — a cheap, decades-old, off-patent diabetes drug — is showing repeated signals in longevity research, activating pathways linked to cellular aging and metabolic regulation. The TAME trial, funded largely outside the traditional pharma pipeline, is one of the few serious longevity studies not dependent on industry money. If metformin extends healthy lifespan, it represents an existential threat to the patent-dependent drug model — which may explain why the research has moved so slowly.",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/does-metformin-reverse-aging/",
-      "date": "2026-11-01",
-      "pillar": "uncaged",
-      "category": "Longevity",
-      "topic": "Aging / Metabolic Research",
-      "suppression_score": 2,
-      "age": "38 days ago"
     }
   ]
 }
