@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-12T06:31:28.007Z",
+  "updated": "2026-12-12T12:31:10.800Z",
   "articles": [
+    {
+      "title": "How the U.S. Descended into Pharma Fascism in 10 Steps — The Political Economy of Corporate Medicine Capture",
+      "summary": "Toby Rogers maps the systematic capture of American medicine by pharmaceutical interests, documenting how regulatory agencies became industry extensions. The piece traces regulatory capture, revolving door appointments, and the dismantling of independent science—exposing the institutional mechanisms that buried competing research and silenced dissent.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/how-the-u-s-descended-into-pharma-fascism-in-10-steps/",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Regulatory Capture",
+      "suppression_score": 5,
+      "age": "710 days ago"
+    },
+    {
+      "title": "The Ventilator Maestro: Hospital Protocols, Locked-Out Families, and Treatment Decisions Immune from Scrutiny",
+      "summary": "Rebecca Charles Jackson documents how hospital ventilator protocols operated without family consent or transparency, with no mechanism for questioning aggressive intubation decisions. The piece reveals systematic institutional suppression of alternative treatment pathways and family access during critical care.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-ventilator-maestro-and-his-orchestra-of-white-coats/",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "710 days ago"
+    },
+    {
+      "title": "AI Detects 96% Accuracy in Post-Vaccination Death Classification — But Mortality Signal Remains Buried and Unexamined",
+      "summary": "An AI-driven analysis claims to classify COVID-post-vaccination death reports with 96% accuracy, yet the underlying mortality association remains unexplored and suppressed in mainstream medical literature. The disconnect between technical capability and institutional unwillingness to investigate signals a systematic gap in pharmacovigilance.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/ai-claims-96-accuracy-in-classifying-covid-19-post-vaccination-death-reportsbut-an-unresolved-mortality-association-demands-scrutiny-782305f7",
+      "date": "2025-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "710 days ago"
+    },
+    {
+      "title": "Korean mRNA Vaccine Safety Study Favors the Narrative — But the Raw Numbers Tell a Different Story",
+      "summary": "A Korean COVID-19 vaccine safety study marketed as mRNA-favorable obscures adverse signal data in its methodology and framing. The piece interrogates how safety conclusions are manufactured from ambiguous data to maintain institutional narratives rather than serve public health.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/korean-covid-19-vaccine-safety-study-favors-mrnabut-what-do-the-numbers-really-tell-us-05212dfa",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "710 days ago"
+    },
+    {
+      "title": "Your Body Is Not the State's Property — How Vaccine Coercion Became Medical Policy",
+      "summary": "Jacco Vroegop documents how state and institutional pressure weaponized vaccine mandates into medical coercion, with health officials manufacturing photo-op compliance narratives. The piece exposes the abolition of informed consent and bodily autonomy under emergency doctrine.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/your-body-is-not-the-states-property/",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "710 days ago"
+    },
+    {
+      "title": "The Havana Syndrome Mystery: Five Years of Whistleblower Vindication Washington Refused to Acknowledge",
+      "summary": "Catherine Herridge's investigation into mysterious attacks on U.S. intelligence personnel documents years of institutional denial and suppression of a credible threat. A new House report vindicates long-silenced whistleblowers, exposing how official channels marginalized credible accounts of harm.",
+      "source": "The Free Press",
+      "url": "https://www.thefp.com/p/havana-syndrome-mystery-house-report",
+      "date": "2025-01-01",
+      "pillar": "vindicated",
+      "category": "Whistleblower",
+      "topic": "Medical Harm",
+      "suppression_score": 4,
+      "age": "710 days ago"
+    },
+    {
+      "title": "WHO and Globalism's Overreach: Mission Creep, Power Consolidation, and the Erosion of Legitimate Debate",
+      "summary": "Ramesh Thakur examines how international health institutions have drifted from mandate into overreach, centralizing power while media and academic institutions suppress substantive criticism. The piece documents how dissent from WHO narratives became institutionally punished.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/who-globalisms-overreach-and-falling-trust-in-media/",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "Regulatory Capture",
+      "suppression_score": 4,
+      "age": "710 days ago"
+    },
+    {
+      "title": "Bronx VA Psilocybin Trial for Veterans: Psychedelic Research Finally Breaks FDA's Decades-Long Suppression",
+      "summary": "A landmark VA trial using psilocybin for spinal cord injury and depression represents breakthrough research long excluded from mainstream medicine by DEA scheduling and institutional hostility. The trial vindicates decades of suppressed research showing psychedelics' therapeutic potential for severe psychiatric and neurological conditions.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/bronx-va-launches-landmark-psilocybin-trial-for-veterans-with-spinal-cord-injuries-and-depression-ff6af6e5",
+      "date": "2025-01-01",
+      "pillar": "uncaged",
+      "category": "Psychiatry",
+      "topic": "Mental Health",
+      "suppression_score": 3,
+      "age": "710 days ago"
+    },
     {
       "title": "Fauci Files Expose Deleted Emails, Personal Messages: Senator Paul Releases 1,000+ Pages of Suppressed Records",
       "summary": "Rand Paul released over 1,000 pages of Fauci texts and records revealing deleted emails and personal communications deliberately withheld from public scrutiny. These documents expose attempts to conceal communications central to COVID policy decisions and institutional accountability.",
@@ -264,102 +360,6 @@
       "topic": "Mental Health",
       "suppression_score": 3,
       "age": "10 days ago"
-    },
-    {
-      "title": "Kenyan Journalist Exposes Six-Year Organ Trafficking Scheme: Vulnerable Youth Coerced Into Kidney Sales",
-      "summary": "Award-winning investigation reveals systematic recruitment of impoverished young people to sell kidneys through criminal middlemen networks. The exposé documents institutional complicity and medical corruption in human trafficking for organ procurement—a story suppressed by mainstream media.",
-      "source": "Eastleigh Voice",
-      "url": "https://eastleighvoice.co.ke/health/433219/kenyan-journalist-leon-lidigu-wins-inaugural-2026-blueprint-journalism-prize-for-kidney-trafficking-expose",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Medical Ethics",
-      "suppression_score": 4,
-      "age": "10 days ago"
-    },
-    {
-      "title": "Bhattacharya Exposes Fauci's Lockdown Rationale: Arrogance, Self-Protection, and Suppressed Dissent",
-      "summary": "Jay Bhattacharya reveals that Fauci's COVID lockdowns were driven by arrogance and institutional self-protection rather than science, while Fauci systematically silenced credible scientists who challenged the narrative. The theory explains how career preservation and ego overrode public health evidence.",
-      "source": "Legal Insurrection",
-      "url": "https://legalinsurrection.com/2026/12/pandoras-box-bhattacharya-offers-explosive-theory-behind-faucis-covid-lockdowns/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "9 days ago"
-    },
-    {
-      "title": "Survey Funded by Pfizer Shows 6 Million UK Adults Rejecting All Vaccines—Establishment Panics Over Health Freedom",
-      "summary": "A Pfizer-funded survey inadvertently revealed that 12% of UK adults refuse all vaccines, extrapolating to 6 million nationally, with 7% refusing to vaccinate children. Rather than examining legitimate safety concerns, establishment outlets frame vaccine hesitancy as a crisis while ignoring the suppressed adverse event data fueling the refusal.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-03-6m-uk-decline-all-jabs-new-survey-reveals.html",
-      "date": "2026-12-03",
-      "pillar": "exposed",
-      "category": "Vaccine adverse events, VAERS, suppressed safety data",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Daily Habits Beat Pharma's Anti-Aging Drugs—Evidence Review Exposes the Longevity Industrial Complex",
-      "summary": "A Cureus narrative review systematically ranked longevity interventions by human evidence quality, finding that mundane daily habits outperform experimental anti-aging pharmaceuticals in rigorous trials. The review demolishes the multi-billion dollar longevity industry's marketing of unproven drugs while cheap, proven metabolic strategies are systematically overlooked.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/09/daily-habits-anti-aging-drugs.aspx",
-      "date": "2026-12-09",
-      "pillar": "vindicated",
-      "category": "Longevity",
-      "topic": "Aging",
-      "suppression_score": 4,
-      "age": "Yesterday"
-    },
-    {
-      "title": "Nutritional Resilience Against Stress-Induced Immunosuppression—What Big Pharma Doesn't Want You to Know",
-      "summary": "Research documents how prolonged stress depletes essential nutrients and suppresses immune function through elevated cortisol, yet nutritional interventions remain systematically underfunded while costly pharmaceutical stress management dominates clinical practice. The suppression of cost-effective nutritional strategies ensures continued dependency on pharma.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-08-stress-immune-function-nutritional-strategies-rebuild-resilience.html",
-      "date": "2026-12-08",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Mental Health",
-      "suppression_score": 3,
-      "age": "2 days ago"
-    },
-    {
-      "title": "WHO Mission Creep Exposed: Globalist Overreach Erodes Public Trust in Media and Institutions",
-      "summary": "Ramesh Thakur documents WHO's systematic expansion of power beyond its mandate, with international institutions engaging in mission drift while suppressing legitimate debate about their accountability and sovereignty violations. Media capture prevents critical examination of globalist health governance overreach.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/who-globalisms-overreach-and-falling-trust-in-media/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "NIH, FDA, CDC, HHS corruption or political interference",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "9 days ago"
-    },
-    {
-      "title": "ADHD Persists in Two-Thirds of Children Into Adulthood—Evidence of Systemic Overdiagnosis and Insufficient Alternative Approaches",
-      "summary": "JAMA review of 21 long-term studies confirms ADHD persistence into adulthood for 67% of childhood cases, yet mainstream psychiatry continues expanding stimulant prescriptions while suppressing research into metabolic, nutritional, and environmental root causes. The replication of diagnosis without investigation of causation perpetuates pharmaceutical dependency.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/adhd-persists-adulthood-two-thirds-jama-review-482122",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Psychiatry",
-      "topic": "Mental Health",
-      "suppression_score": 3,
-      "age": "9 days ago"
-    },
-    {
-      "title": "Kenyan Journalist Exposes Kidney Trafficking Network—Six-Year Investigation Reveals Exploitation of Vulnerable Populations by Medical System",
-      "summary": "Leon Lidigu's award-winning six-year investigation documented systematic organ trafficking targeting vulnerable youth through medical middlemen, exposing how institutional complicity in the biomedical supply chain exploits the economically desperate. The investigation reveals the dark underbelly of transplant medicine and regulatory capture.",
-      "source": "The Eastleigh Voice",
-      "url": "https://eastleighvoice.co.ke/health/433219/kenyan-journalist-leon-lidigu-wins-inaugural-2026-blueprint-journalism-prize-for-kidney-trafficking-expose",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Medical Ethics",
-      "suppression_score": 5,
-      "age": "9 days ago"
     }
   ]
 }
