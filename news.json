@@ -1,69 +1,81 @@
 {
-  "updated": "2026-12-13T18:31:15.826Z",
+  "updated": "2026-12-14T00:31:06.001Z",
   "articles": [
     {
-      "title": "How the U.S. Descended into Pharma Fascism in 10 Steps: The Political Economy of Regulatory Capture",
-      "summary": "Toby Rogers maps the systematic transformation of America into a pharma-controlled state, documenting how regulatory agencies became industry servants and democratic oversight evaporated. The analysis exposes the structural mechanisms that eliminated genuine drug safety review and subordinated public health to pharmaceutical profit.",
+      "title": "How the U.S. Descended into Pharma Fascism in 10 Steps — The Political Economy of Regulatory Capture",
+      "summary": "Toby Rogers dissects the systematic takeover of American regulatory agencies by pharmaceutical interests, tracing how the FDA, CDC, and NIH became extensions of corporate pharma rather than public health guardians. This is the structural anatomy of institutional capture that enables all downstream corruption.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/how-the-u-s-descended-into-pharma-fascism-in-10-steps/",
       "date": "2024",
       "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Regulatory Capture",
+      "category": "NIH/FDA/CDC Capture",
+      "topic": "Regulatory Corruption",
       "suppression_score": 5,
-      "age": "1077 days ago"
+      "age": "1078 days ago"
     },
     {
-      "title": "Reject the 30-Day Mortality Shortcut: CDC Caught Manipulating Disease Death Counts",
-      "summary": "James Lyons-Weiler reveals how the CDC adopted statistical sleight-of-hand to artificially inflate disease mortality figures through the Council of State and Territorial Epidemiologists. The 30-day attribution window obscures causation and inflates official death tallies for political purposes.",
+      "title": "The Ventilator Maestro and His Orchestra of White Coats — Hospital Protocol Deaths and Locked-Out Families",
+      "summary": "Rebecca Charles Jackson documents how standardized ventilator protocols, implemented without informed consent or family input, became a one-way ticket to death for hospitalized patients during COVID. A devastating firsthand account of institutional abandonment and medical autonomy erasure.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-ventilator-maestro-and-his-orchestra-of-white-coats/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1078 days ago"
+    },
+    {
+      "title": "Reject the 30-Day Mortality Shortcut — CDC Cooking the Books on Measles Deaths",
+      "summary": "James Lyons-Weiler exposes how the CDC, via CSTE recommendations, plans to artificially inflate mortality statistics using a 30-day arbitrary cutoff. This methodological sleight-of-hand inflates disease severity estimates and justifies expanded pharmaceutical and vaccine mandates.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/reject-the-30-day-mortality-shortcut/",
       "date": "2024",
       "pillar": "exposed",
       "category": "CDC Corruption",
-      "topic": "Epidemiological Manipulation",
-      "suppression_score": 5,
-      "age": "1077 days ago"
-    },
-    {
-      "title": "The Ventilator Maestro and His Orchestra of White Coats: Hospital Protocols That Killed Patients",
-      "summary": "Rebecca Charles Jackson documents how centralized ventilator protocols—enforced without informed consent—became a death sentence for hospital patients, with families locked out and dissenting doctors silenced. This exposes the institutional capture of critical care medicine and suppression of alternative treatment protocols.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-ventilator-maestro-and-his-orchestra-of-white-coats/",
-      "date": "2024",
-      "pillar": "vindicated",
-      "category": "Medical Censorship",
-      "topic": "COVID Treatment Protocols",
-      "suppression_score": 5,
-      "age": "1077 days ago"
-    },
-    {
-      "title": "The Havana Syndrome Mystery Is Getting Harder for Washington to Ignore: Whistleblowers Vindicated",
-      "summary": "Catherine Herridge's House report investigation validates five years of intelligence community whistleblowers documenting mysterious directed-energy attacks on U.S. personnel—a story aggressively dismissed and mocked by mainstream outlets. The vindication exposes institutional suppression of inconvenient national security truths.",
-      "source": "The Free Press",
-      "url": "https://www.thefp.com/p/havana-syndrome-mystery-house-report",
-      "date": "2024",
-      "pillar": "vindicated",
-      "category": "Whistleblower",
-      "topic": "Government Cover-Up",
+      "topic": "Epidemiology",
       "suppression_score": 4,
-      "age": "1077 days ago"
+      "age": "1078 days ago"
     },
     {
-      "title": "America's Pandemic Mortality Reckoning: Diabetes, Heart Disease, and Drug Poisoning Reveal the Real Public Health Crisis",
-      "summary": "Excess mortality data exposes how metabolic disease, cardiovascular collapse, and drug overdoses surged during pandemic lockdowns while public health focused on a single pathogen. The suppressed narrative reveals institutional failure to address underlying conditions and iatrogenic harm from isolation protocols.",
+      "title": "Your Medical Secrets Are Now Digital Gold — Health Data Harvested for AI Training Without Consent",
+      "summary": "TrialSiteNews reveals how patient health records are being vacuumed into AI training datasets by pharma and tech companies with minimal regulatory oversight and zero transparency. Medical privacy is now a commodity, exploited to build proprietary algorithms that lock in monopoly power.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/your-medical-secrets-are-now-digital-gold-americas-health-data-under-siege-in-the-age-of-ai-06fcf880",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Data Exploitation",
+      "suppression_score": 5,
+      "age": "1078 days ago"
+    },
+    {
+      "title": "Big Pharma's AI Reckoning — Who Controls the Intelligence Behind Tomorrow's Medicines?",
+      "summary": "An investigation into proprietary AI systems controlling drug development pipelines. As pharmaceutical companies weaponize machine learning for drug discovery and clinical trial design, independent researchers and physicians lose visibility—and the ability to challenge findings built on opaque algorithmic decisions.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/deepikats/big-pharmas-ai-reckoning-who-will-control-the-intelligence-behind-tomorrows-medicines-8a9889c1",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Clinical Trials",
+      "suppression_score": 4,
+      "age": "1078 days ago"
+    },
+    {
+      "title": "America's Pandemic Mortality Reckoning — Diabetes, Heart Disease, and Drug Poisoning Reveal Crisis Beyond COVID",
+      "summary": "TrialSiteNews documents how excess mortality from metabolic disease and iatrogenic drug poisoning were systematically downplayed during the pandemic in favor of COVID narratives. Preventable deaths from treatable conditions were buried while pharma profited from novel interventions.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/americas-pandemic-mortality-reckoning-diabetes-heart-disease-and-drug-poisoning-reveal-a-crisis-beyond-covid-19-62ec6457",
       "date": "2024",
       "pillar": "exposed",
       "category": "Metabolic Research",
-      "topic": "Cardiovascular / Metabolic Disease",
+      "topic": "Cardiovascular/Metabolic Disease",
       "suppression_score": 4,
-      "age": "1077 days ago"
+      "age": "1078 days ago"
     },
     {
-      "title": "Washington's Farm Bill Bargain: Corporate Agriculture Wins, Public Health Loses in Nutrition Policy Blackout",
-      "summary": "Food policy captured by agribusiness while nutrition science linking processed seed oils and refined carbohydrates to chronic disease is systematically excluded from dietary guidelines. The Farm Bill protects commodity subsidies over evidence-based nutrition, ensuring continued metabolic disease epidemic.",
+      "title": "Washington's Farm Bill Bargain — Corporate Agriculture Wins, Public Health Gets Sacrificed",
+      "summary": "TrialSiteNews exposes how federal farm subsidies continue rewarding commodity crops (corn, soy, seed oils) while suppressing research into nutritional alternatives. Dietary guidelines remain corrupted by agricultural lobbies, keeping Americans dependent on inflammatory, disease-promoting foods.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/washingtons-farm-bill-bargain-food-aid-protected-corporate-agriculture-winsand-public-health-takes-a-back-seat-00473076",
       "date": "2024",
@@ -71,31 +83,19 @@
       "category": "Nutrition Science",
       "topic": "Dietary Guidelines",
       "suppression_score": 4,
-      "age": "1077 days ago"
+      "age": "1078 days ago"
     },
     {
-      "title": "Your Medical Secrets Are Now Digital Gold: Patient Data Harvested for AI Training Without Consent",
-      "summary": "America's health records—collected under physician-patient confidentiality—are being commercially exploited to train pharmaceutical and AI company algorithms while patients remain unaware. The suppressed consent mechanisms enable privatized control of medical data and predictive medicine capture.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/your-medical-secrets-are-now-digital-gold-americas-health-data-under-siege-in-the-age-of-ai-06fcf880",
-      "date": "2024",
-      "pillar": "exposed",
-      "category": "Medical Censorship",
-      "topic": "Healthcare Data Exploitation",
-      "suppression_score": 4,
-      "age": "1077 days ago"
-    },
-    {
-      "title": "WHO, Globalism's Overreach, and the Collapse of Institutional Trust: Mission Creep in Global Health Governance",
-      "summary": "Ramesh Thakur documents how the World Health Organization exceeded its mandate through mission drift and power consolidation, eroding member-state sovereignty and triggering legitimate backlash against unaccountable international health bureaucracy. The suppressed debate on WHO overreach reflects institutional resistance to accountability.",
+      "title": "WHO, Globalism's Overreach, and Falling Trust in Media — Pandemic Treaty Power Grab Exposed",
+      "summary": "Ramesh Thakur documents how the WHO exploited pandemic panic to consolidate unaccountable global health authority, pushing treaty frameworks that bypass democratic review. This is regulatory mission creep weaponized to enforce pharmaceutical and vaccine mandates at the international level.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/who-globalisms-overreach-and-falling-trust-in-media/",
       "date": "2024",
       "pillar": "exposed",
-      "category": "NIH Capture",
-      "topic": "Global Health Governance",
-      "suppression_score": 3,
-      "age": "1077 days ago"
+      "category": "NIH/FDA/CDC Capture",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1078 days ago"
     },
     {
       "title": "Fauci Files Expose Deleted Emails, Personal Messages: Senator Paul Releases 1,000+ Pages of Suppressed Records",
