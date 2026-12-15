@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-15T12:31:17.494Z",
+  "updated": "2026-12-15T18:31:08.084Z",
   "articles": [
+    {
+      "title": "Rand Paul Releases 1,000+ Pages of Fauci Records: Deleted Emails, Personal Messages, Fifth Amendment Invocations Expose Cover-Up",
+      "summary": "Senator Rand Paul released over 1,000 pages of Fauci texts, emails, and personal records revealing deleted communications and evidence destruction during COVID response. Fauci invoked the Fifth Amendment 111 times before Senate panel, while aide pleaded Fifth on sexual harassment allegations—classic obstruction of justice in public health leadership.",
+      "source": "RT English / New York Post",
+      "url": "https://rt-english.com/news/649975-fauci-aide-files-covid-secrets/",
+      "date": "2026-12-10",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "5 days ago"
+    },
+    {
+      "title": "NIAID Director Fauci Ordered Aide to Cover Sexual Harassment While Concealing COVID Secrets—Pattern of Institutional Corruption",
+      "summary": "Fauci directed an aide involved in a personal relationship to complete sexual harassment training for him while that same aide was implicated in COVID cover-up activities. This dual scandal—personal misconduct shielded while scientific fraud protected—reveals systemic institutional corruption at NIAID under his leadership.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/10/us-news/foot-fetish-fauci-ordered-aide-who-sent-him-naked-bath-pic-to-complete-sexual-harassment-course-for-him/",
+      "date": "2026-12-10",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "5 days ago"
+    },
     {
       "title": "Fauci Files Expose Deleted Emails, Personal Misconduct — Senate Demands Accountability",
       "summary": "Rand Paul released 1,000+ pages of Fauci texts and records revealing deleted emails, personal misconduct, and evidence destruction. Fauci and aide pleaded the Fifth 111 times before Senate panel, triggering obstruction allegations central to COVID origins accountability.",
@@ -334,30 +358,6 @@
       "pillar": "exposed",
       "category": "Medical Censorship",
       "topic": "Institutional Capture",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Kidney Trafficking Exposé Wins Prize—Medical Exploitation Suppressed by Institutional Silence",
-      "summary": "Kenyan journalist's six-year investigation into vulnerable youth coerced into kidney sales wins Blueprint Prize, yet organ trafficking remains marginalized in Western medical ethics discourse. Institutional unwillingness to examine exploitation networks protecting transplant industry profits.",
-      "source": "Eastleigh Voice",
-      "url": "https://eastleighvoice.co.ke/health/433219/kenyan-journalist-leon-lidigu-wins-inaugural-2026-blueprint-journalism-prize-kidney-trafficking-expose",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Medical Ethics",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Daily Habits Beat Pharma's Anti-Aging Pipeline: Evidence-Based Review Demolishes Billion-Dollar Drug Narratives",
-      "summary": "A Cureus narrative review systematically ranks longevity interventions by human evidence quality, finding basic daily habits outperform expensive experimental pharmaceuticals and biological age tests. The research exposes how pharma marketing captures anti-aging science while suppressing lifestyle intervention data.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/09/daily-habits-anti-aging-drugs.aspx",
-      "date": "2026-12-09",
-      "pillar": "vindicated",
-      "category": "Longevity",
-      "topic": "Metabolic Health",
       "suppression_score": 4,
       "age": "3 days ago"
     }
