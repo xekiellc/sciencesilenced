@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T12:31:15.658Z",
+  "updated": "2026-12-17T18:31:17.116Z",
   "articles": [
     {
-      "title": "Dr. Peter Marks and the FDA's Rubber Stamp: How CBER Buried Safety Signals During the Vaccine Rollout",
-      "summary": "Dr. Peter Marks, who directed the FDA's Center for Biologics Evaluation and Research throughout the pandemic, signed off on COVID-19 vaccine authorizations while reportedly suppressing internal safety concerns from senior FDA scientists. This article exposes how institutional capture at CBER prioritized speed over rigorous adverse event evaluation.",
+      "title": "FDA's Dr. Peter Marks Defends Vaccine Authorization Record as Accountability Looms",
+      "summary": "Peter Marks, who ran FDA's CBER throughout the pandemic and rubber-stamped COVID-19 vaccine authorizations, faces reckoning for fast-tracked approvals lacking long-term safety data. His justifications expose the regulatory capture and political pressure that overrode standard safety protocols.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/how-dr-peter-marks-justifies-himself/",
       "date": "2026-09-30",
@@ -12,6 +12,90 @@
       "topic": "COVID",
       "suppression_score": 5,
       "age": "78 days ago"
+    },
+    {
+      "title": "CDC's Mortality Manipulation: The 30-Day Shortcut That Hides the True Death Toll",
+      "summary": "The CDC adopted a statistical sleight-of-hand with the Council of State and Territorial Epidemiologists to artificially inflate certain disease mortality counts while masking causation in others. This methodological shell game obscures the true burden of illness and suppresses accountability.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/reject-the-30-day-mortality-shortcut/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "CDC Corruption",
+      "topic": "Epidemiology",
+      "suppression_score": 4,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "Senior FDA Scientists Openly Challenged CBER's Vaccine Decisions—Here's What They Found",
+      "summary": "Career FDA scientists inside CBER raised red flags about accelerated vaccine approvals and inadequate safety monitoring, only to be sidelined by political appointees. Their internal dissent documents reveal systematic suppression of safety concerns during the pandemic.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/rwmalone/the-senior-fda-scientists-who-challenged-cber-58161139",
+      "date": "2024-01-01",
+      "pillar": "vindicated",
+      "category": "Whistleblower",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "MD Anderson Study Links Spike Protein to Glioblastoma Progression—But Findings Remain Buried",
+      "summary": "Researchers at MD Anderson discovered concerning associations between COVID-19 spike protein exposure and accelerated brain cancer progression, yet this critical safety signal has been isolated and de-prioritized by institutional channels. The suppression of mechanistic cancer research threatens patient safety.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/covid-19-spike-protein-and-brain-cancer-md-anderson-study-raises-critical-questions-about-glioblastoma-progression-e00312df",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Suppressed Research",
+      "topic": "Oncology",
+      "suppression_score": 5,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "Guillain-Barré Syndrome: The Neurological Adverse Event Medicine Refuses to Connect",
+      "summary": "Analysis of GBS cases documents contributing factors and healing protocols systematically excluded from mainstream medical literature and clinical guidelines. The suppression of causal investigations and patient recovery data reflects institutional resistance to acknowledging iatrogenic harm.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/ronald_kostoff/guillain-barre-syndrome-gbs-contributing-factors-healing-factors-7a42a39a",
+      "date": "2024-01-01",
+      "pillar": "uncaged",
+      "category": "Vaccine Adverse Events",
+      "topic": "Neurology",
+      "suppression_score": 4,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "RFK Jr. Overhauls Vaccine Injury Commission—Displacing Pharma-Captured Members",
+      "summary": "Kennedy's reshaping of the vaccine injury commission removes industry-aligned appointees and installs members with genuine injury advocacy credentials. This signals systemic dismantling of the regulatory capture apparatus that buried adverse event data for decades.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/kennedy-reshapes-vaccine-injury-commission-meet-the-new-membersand-the-interests-they-represent-37ded709",
+      "date": "2024-01-01",
+      "pillar": "uncaged",
+      "category": "RFK Jr. HHS Actions",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "Ron Johnson's Final COVID Hearing: The Reckoning America's Health Agencies Tried to Prevent",
+      "summary": "Senator Johnson's closing investigation exposes the deliberate suppression of early treatment data, natural immunity research, and adverse event signals by NIH, CDC, and FDA during the pandemic. The documented institutional malfeasance forced into public record.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/americas-unfinished-covid-reckoning-ron-johnsons-final-hearing-exposes-a-deeply-divided-nation-a99431c5",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "Annual Flu Fearmongering: How Media Manufactures Winter Crisis Narratives",
+      "summary": "Alan Cassels dissects the ritualistic autumn panic-mongering over influenza—a predictable script from pharmaceutical marketing masquerading as public health. Media repetition of unexamined claims about disease severity obscures data showing stable or declining mortality.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/flumongering-the-annual-ritual/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Infectious Disease",
+      "suppression_score": 3,
+      "age": "1081 days ago"
     },
     {
       "title": "Senior FDA Scientists Challenged CBER—And Paid the Price for Dissent",
@@ -276,90 +360,6 @@
       "topic": "Oncology",
       "suppression_score": 3,
       "age": "6 days ago"
-    },
-    {
-      "title": "Fauci's Epic Fall: Institutional Capture Collapses Under Public Scrutiny",
-      "summary": "Analysis of Fauci's downfall tracking how media dominance and institutional protection enabled years of misconduct and scientific fraud. His exposure reveals the depth of NIH/NIAID corruption and demonstrates that accountability—once public pressure mounts—can pierce even the most protected regulatory officials.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/articles/2026/12/fauci-s-epic-fall/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "15 days ago"
-    },
-    {
-      "title": "Rand Paul Releases 1,000+ Pages of Fauci Records: Deleted Emails, Personal Messages, Fifth Amendment Invocations Expose Cover-Up",
-      "summary": "Senator Rand Paul released over 1,000 pages of Fauci texts, emails, and personal records revealing deleted communications and evidence destruction during COVID response. Fauci invoked the Fifth Amendment 111 times before Senate panel, while aide pleaded Fifth on sexual harassment allegations—classic obstruction of justice in public health leadership.",
-      "source": "RT English / New York Post",
-      "url": "https://rt-english.com/news/649975-fauci-aide-files-covid-secrets/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "NIAID Director Fauci Ordered Aide to Cover Sexual Harassment While Concealing COVID Secrets—Pattern of Institutional Corruption",
-      "summary": "Fauci directed an aide involved in a personal relationship to complete sexual harassment training for him while that same aide was implicated in COVID cover-up activities. This dual scandal—personal misconduct shielded while scientific fraud protected—reveals systemic institutional corruption at NIAID under his leadership.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/10/us-news/foot-fetish-fauci-ordered-aide-who-sent-him-naked-bath-pic-to-complete-sexual-harassment-course-for-him/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Fauci Files Expose Deleted Emails, Personal Misconduct — Senate Demands Accountability",
-      "summary": "Rand Paul released 1,000+ pages of Fauci texts and records revealing deleted emails, personal misconduct, and evidence destruction. Fauci and aide pleaded the Fifth 111 times before Senate panel, triggering obstruction allegations central to COVID origins accountability.",
-      "source": "RT English / New York Post",
-      "url": "https://rt-english.com/news/649975-fauci-aide-files-covid-secrets/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "ADHD Overdiagnosis Crisis: Two-Thirds Persist Into Adulthood — Psychiatric Medication Capture Examined",
-      "summary": "JAMA review of 21 long-term studies finds ~67% of children diagnosed with ADHD continue into adulthood, raising questions about diagnostic inflation and pharmaceutical capture of psychiatry. Study highlights systemic overdiagnosis and medication-first protocols driving lucrative pharma markets.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/adhd-persists-adulthood-two-thirds-jama-review-482122",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Psychiatry",
-      "topic": "Mental Health",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Daily Habits Beat Experimental Anti-Aging Drugs — Longevity Science Suppressed by Biotech Hype",
-      "summary": "Cureus narrative review (October 2026) demonstrates robust human evidence for lifestyle-based longevity strategies vastly outweighs experimental pharmaceuticals, exposing industry-funded hype masking ineffective costly interventions. Mainstream media buried findings favoring non-patentable solutions.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/09/daily-habits-anti-aging-drugs.aspx",
-      "date": "2026-12-09",
-      "pillar": "vindicated",
-      "category": "Longevity",
-      "topic": "Metabolic Health",
-      "suppression_score": 4,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Kimchi Probiotic Strain Reverses Sun Damage in Mice — Fermented Food Science Censored by Pharma",
-      "summary": "Korean researchers identified Pediococcus inopinatus WiKim0108 from fermented kimchi as potent anti-inflammatory, reversing UV skin damage in vivo. Cheap, accessible fermented food solutions systematically marginalized in favor of expensive topical and pharmaceutical interventions.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/11/kimchi-bacteria-sun-damage.aspx",
-      "date": "2026-12-11",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Metabolic Research",
-      "suppression_score": 3,
-      "age": "4 days ago"
     }
   ]
 }
