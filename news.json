@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-17T00:31:09.854Z",
+  "updated": "2026-12-17T06:31:11.894Z",
   "articles": [
+    {
+      "title": "Dr. Peter Marks and the FDA's Vaccine Capture: How CBER Signed Off on Inadequate Safety Data",
+      "summary": "Dr. Peter Marks, who directed the FDA's Center for Biologics Evaluation and Research throughout the pandemic, personally authorized COVID-19 vaccine authorizations despite documented concerns from senior FDA scientists. His justifications reveal systemic regulatory capture and suppression of internal dissent on safety protocols.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/how-dr-peter-marks-justifies-himself/",
+      "date": "2026-09-30",
+      "pillar": "exposed",
+      "category": "FDA Corruption",
+      "topic": "COVID-19 Vaccines",
+      "suppression_score": 5,
+      "age": "78 days ago"
+    },
+    {
+      "title": "Senior FDA Scientists Challenged CBER's Vaccine Authorization Process—and Were Silenced",
+      "summary": "Internal FDA scientists raised serious objections to the accelerated approval pathway for COVID vaccines, challenging regulatory rigor at the Center for Biologics Evaluation and Research. Their documented concerns were suppressed as agency leadership prioritized speed over safety validation.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/rwmalone/the-senior-fda-scientists-who-challenged-cber-58161139",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "COVID-19 Vaccines",
+      "suppression_score": 5,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "Guillain-Barré Syndrome and COVID Vaccines: The Adverse Event Signal the CDC Downplayed",
+      "summary": "Peer-reviewed analysis documents Guillain-Barré Syndrome as a contributing factor linked to COVID-19 vaccination, with identified healing protocols. The adverse event signal was systematically minimized in official CDC communications and media coverage despite VAERS reporting.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/ronald_kostoff/guillain-barre-syndrome-gbs-contributing-factors-healing-factors-7a42a39a",
+      "date": "2024-01-01",
+      "pillar": "vindicated",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID-19 Vaccines",
+      "suppression_score": 4,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "RFK Jr.'s Vaccine Injury Commission Purge: New Members Signal War on Pharma Capture in HHS",
+      "summary": "Kennedy's reshaping of the vaccine injury commission with independent members represents the first institutional pushback against decades of pharma influence in federal safety oversight. The new composition signals coordinated action to investigate suppressed adverse event data and institutional conflicts of interest.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/kennedy-reshapes-vaccine-injury-commission-meet-the-new-membersand-the-interests-they-represent-37ded709",
+      "date": "2024-01-01",
+      "pillar": "uncaged",
+      "category": "RFK Jr. HHS Actions",
+      "topic": "Vaccine Safety",
+      "suppression_score": 4,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "CDC's Measles Mortality Inflation Scheme: How Early Infant Dosing Questions Were Buried",
+      "summary": "The CDC recommended inflating official measles death counts while suppressing legitimate scientific questions about early infant vaccination timing. This coordinated approach buried natural immunity research and dismissed documented concerns from epidemiologists about dosing protocols.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/reject-the-30-day-mortality-shortcut/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "CDC Corruption",
+      "topic": "Vaccine Policy",
+      "suppression_score": 4,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "Johnson Exposes the Machinery of COVID-19 Safety Suppression: Systemic Cracks in Federal Oversight",
+      "summary": "Investigative work by Johnson reveals how the FDA, CDC, and NIH systematically managed information flow about COVID-19 vaccine safety, suppressing adverse event signals and marginalizing dissenting scientists. The analysis documents coordinated institutional censorship of safety data.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/searching-for-truth-in-a-sea-of-managed-information-johnson-exposes-sizable-cracks-in-americas-covid-19-safety-system-1f5fa4b3",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID-19 Vaccines",
+      "suppression_score": 5,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "Flumongering: How the FDA and Media Manufacture Annual Flu Hysteria to Drive Unnecessary Vaccination",
+      "summary": "Alan Cassels dissects the annual coordinated campaign by the New York Times, FDA, and health agencies to amplify flu risk and drive mass vaccination uptake. The ritual manipulation of public perception masks flat efficacy data and suppressed analysis of vaccine injury ratios.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/flumongering-the-annual-ritual/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Marketing",
+      "topic": "Vaccine Safety",
+      "suppression_score": 3,
+      "age": "1081 days ago"
+    },
+    {
+      "title": "MAHA Mobilizes: RFK Jr.'s Health Reform Movement Takes on Pharma Capture Nationwide",
+      "summary": "Make America Healthy Again expands its institutional challenge to FDA/NIH regulatory capture by tapping political organizers to build grassroots pressure for genuine reform. The movement targets suppressed nutritional science, metabolic disease research, and pharmaceutical overreach across federal agencies.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/maha-action-taps-iowa-political-organizer-zach-lahn-to-take-health-reform-movement-nationwide-0644fcc6",
+      "date": "2024-01-01",
+      "pillar": "uncaged",
+      "category": "RFK Jr. HHS Actions",
+      "topic": "Health Policy",
+      "suppression_score": 3,
+      "age": "1081 days ago"
+    },
     {
       "title": "Fauci Files Expose Deleted Emails, Personal Messages: Sen. Paul Releases 1,000+ Pages of Suppressed Records",
       "summary": "Sen. Rand Paul released over 1,000 pages of Fauci texts, emails, and personal records that reveal deleted communications and coordination gaps during COVID response. The documents expose what Paul characterizes as deliberate obstruction, with Fauci and aide Patricia Conrad invoking Fifth Amendment protections 111 times before Senate panel—classic behavior of guilty parties avoiding accountability.",
@@ -264,102 +360,6 @@
       "topic": "Metabolic Research",
       "suppression_score": 3,
       "age": "4 days ago"
-    },
-    {
-      "title": "Sleep-Gut-Brain Axis Research Integrates Suppressed Microbiome Science Into Mainstream Neurology",
-      "summary": "Oklahoma University researchers (Pathophysiology, Sept 2026) synthesize animal and clinical evidence linking sleep quality, gut dysbiosis, and neurological outcomes—validating metabolic disease model long dismissed by pharmaceutical neurology establishment. Gut science finally breaking through institutional censorship.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/10/sleep-gut-bacteria-brain-health.aspx",
-      "date": "2026-12-10",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Neurology",
-      "suppression_score": 3,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Emily Oster Admits: Big Tech Using Influencers to Launder Reputations — Science Capture Exposed",
-      "summary": "Data scientist Oster confesses to New York Magazine that Meta, OpenAI, and tech giants weaponize influencer partnerships to sanitize corporate image amid regulatory scrutiny. Admission exposes systematic corruption of scientific communication and policy influence by surveillance capital.",
-      "source": "New York Magazine",
-      "url": "https://nymag.com/intelligencer/article/emily-oster-big-tech-meta-instagram-facebook-openai-kalshi-parenting-influencers.html",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Medical Censorship",
-      "topic": "Institutional Capture",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "1977 Russian Flu Death Toll — Historical Pseudo-Fact Demolishes Pandemic Narratives",
-      "summary": "PLOS Pathogens investigation reveals 1977 'Russian flu' mortality figures were fabricated institutional narratives unsupported by epidemiological data. Landmark study dismantles how health agencies manufacture consensus through historical revision, directly applicable to recent pandemic legitimacy questions.",
-      "source": "PLOS Pathogens",
-      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014826",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "Virology",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Kenyan Journalist Exposes Kidney Trafficking Ring — Medical Black Market Suppressed by Institutional Silence",
-      "summary": "Leon Lidigu's six-year investigation uncovers systematic organ trafficking networks exploiting vulnerable youth through middlemen, winning Blueprint Journalism Prize. Story reveals criminal nexus between medical establishment, trafficking syndicates, and regulatory capture in developing world organ procurement.",
-      "source": "Eastleigh Voice",
-      "url": "https://eastleighvoice.co.ke/health/433219/kenyan-journalist-leon-lidigu-wins-inaugural-2026-blueprint-journalism-prize-for-kidney-trafficking-expose",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Medical Corruption",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Fauci Files Expose Deleted Emails, Personal Messages: Senator Paul Releases 1,000+ Pages of Suppressed Records",
-      "summary": "Sen. Rand Paul released over 1,000 pages of Fauci texts and records involving deleted emails and personal communications—the kind of documentary evidence typically buried by institutional gatekeepers. These files reveal what federal agencies have actively concealed from public scrutiny regarding COVID decision-making and internal NIAID operations.",
-      "source": "RT English",
-      "url": "https://rt-english.com/news/649975-fauci-aide-files-covid-secrets/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Fauci Takes the Fifth 111 Times Before Senate Panel—Rand Paul: 'Guilty as Hell'",
-      "summary": "Fauci invoked the Fifth Amendment 111 times during Senate testimony, alongside aide Patricia Conrad, blocking public access to critical documents related to COVID origins and institutional malfeasance. The coordinated silence on this scale suggests active suppression of evidence in a matter of massive public health significance.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/10/us-news/sen-rand-paul-tells-post-fauci-looks-guilty-as-hell-after-he-and-foot-loose-aide-pleaded-fifth/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "4 days ago"
-    },
-    {
-      "title": "ADHD Overdiagnosis Crisis: Two-Thirds of Children Medicated for Condition That Persists Into Adulthood—JAMA Review Buried Under Psychiatric Capture",
-      "summary": "A JAMA review of 21 long-term studies confirms that roughly 67% of children diagnosed with ADHD remain symptomatic as adults, yet this finding is used to justify lifelong stimulant medication rather than questioning whether initial diagnosis standards are capturing normal variation. Pharmaceutical incentive structures prevent honest discussion of overdiagnosis.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/adhd-persists-adulthood-two-thirds-jama-review-482122",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Psychiatry",
-      "topic": "Mental Health",
-      "suppression_score": 4,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Daily Habits Beat Experimental Anti-Aging Drugs: Cureus Review Exposes Longevity Industry's Evidence-Free Marketing",
-      "summary": "A narrative review in Cureus systematically ranked longevity interventions by human evidence quality and found basic lifestyle factors outperform the expensive pharmaceutical and biotech products flooding the market. Big pharma's expensive 'aging reversal' claims rely on weak mechanistic evidence while suppressing the unglamorous truth that sleep, movement, and diet work better.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/09/daily-habits-anti-aging-drugs.aspx",
-      "date": "2026-12-09",
-      "pillar": "vindicated",
-      "category": "Longevity",
-      "topic": "Metabolic Health",
-      "suppression_score": 4,
-      "age": "5 days ago"
     }
   ]
 }
