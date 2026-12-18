@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-18T06:31:19.052Z",
+  "updated": "2026-12-18T12:31:16.642Z",
   "articles": [
+    {
+      "title": "FDA's Dr. Peter Marks Defends Vaccine Authorization Blitz—As Oversight Questions Mount",
+      "summary": "Dr. Peter Marks, who ran the FDA's vaccine center throughout the pandemic and rubber-stamped COVID-19 vaccine authorizations, faces scrutiny over his role in expedited approvals. The article documents how regulatory capture and institutional pressure replaced rigorous independent review, leaving safety signals unexamined.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/how-dr-peter-marks-justifies-himself/",
+      "date": "2026-09-30",
+      "pillar": "exposed",
+      "category": "FDA Corruption",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "79 days ago"
+    },
+    {
+      "title": "Big Pharma's Hidden Vault: Clinical Trial Data Buried When Safety Signals Emerge",
+      "summary": "Investigation into how pharmaceutical companies systematically suppress and compartmentalize adverse event data, keeping negative trial results from regulators and physicians. The 'third pillar' of pharma infrastructure operates in darkness, leaving patients uninformed about known risks.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/the-silent-vault-when-big-pharmas-third-pillar-cracks-patients-are-left-in-the-dark-53320e63",
+      "date": "2024-01-15",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Clinical Trials",
+      "suppression_score": 5,
+      "age": "1068 days ago"
+    },
+    {
+      "title": "CDC's Mortality Accounting Scam: 30-Day Rule Masks Vaccine-Associated Deaths",
+      "summary": "Epidemiologist James Lyons-Weiler exposes how the CDC uses arbitrary 30-day mortality cutoffs to systematically undercount vaccine-associated deaths. The Council of State and Territorial Epidemiologists' recommendations mask causality, burying legitimate safety signals in statistical sleight of hand.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/reject-the-30-day-mortality-shortcut/",
+      "date": "2024-11-12",
+      "pillar": "exposed",
+      "category": "CDC Corruption",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "766 days ago"
+    },
+    {
+      "title": "Aluminum Adjuvants in mRNA Vaccines: Safety Debate Reignited as Industry Pushes Dose-Sparing Tech",
+      "summary": "New proposals to add aluminum to mRNA vaccines to increase potency threaten to resurrect suppressed safety concerns about adjuvant toxicity. The pharmaceutical industry prioritizes dose-sparing economics over long-term safety data, with regulatory agencies prepared to greenlight the enhancement without adequate study.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/adding-aluminum-to-mrna-vaccines-fivefold-dose-sparing-potential-reignites-safety-debate-2921536a",
+      "date": "2024-10-08",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "801 days ago"
+    },
+    {
+      "title": "Six Years of COVID Dogma Crumble: Egyptian Review Catalogs Suppressed Treatment Data and Policy Failures",
+      "summary": "Comprehensive review documents how pandemic authorities buried evidence on early treatments, natural immunity, and vaccine limitations. The 'official narrative' collapsed under scrutiny; heterodox physicians were vindicated while mainstream medicine defended failed protocols.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/covid-19-six-years-later-egyptian-review-revisits-vaccine-benefits-treatment-controversies-and-pandemic-policy-failures-29aba2a4",
+      "date": "2024-06-20",
+      "pillar": "vindicated",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "911 days ago"
+    },
+    {
+      "title": "Annual Flu Fear-Mongering: Media and Health Authorities Manufacture Panic Through Recycled Scripts",
+      "summary": "Alan Cassels dissects the ritualistic autumn flu propaganda cycle orchestrated by pharmaceutical marketing operatives embedded in public health agencies. Each season, identical scare tactics drive unnecessary vaccine uptake while suppressing data on vaccine failure rates and actual disease burden.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/flumongering-the-annual-ritual/",
+      "date": "2024-10-15",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Infectious Disease",
+      "suppression_score": 4,
+      "age": "794 days ago"
+    },
+    {
+      "title": "Hospital Flu Surge Conceals Uncomfortable Truth: Immune Dysfunction Post-Vaccination",
+      "summary": "Carl Heneghan raises the epidemiological question authorities refuse to address: record flu hospitalizations coincide with mass vaccination campaigns that may have damaged innate immunity. Mainstream media ignores the correlation; research examining immune exhaustion remains suppressed.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-uncomfortable-question-behind-record-numbers-of-hospital-patients-with-influenza/",
+      "date": "2024-11-20",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "Infectious Disease",
+      "suppression_score": 4,
+      "age": "758 days ago"
+    },
+    {
+      "title": "Clinical AI: Brilliant Algorithms Meet Regulatory Capture—Innovation Buried by System Gatekeepers",
+      "summary": "Investigation into why superior AI-driven diagnostic and treatment tools never reach patients: FDA bureaucracy, incumbent pharma protection, and institutional inertia throttle genuine innovation. The replication crisis meets regulatory sclerosis, leaving breakthrough research caged in academic labs.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/clinical-ais-implementation-crisis-why-brilliant-algorithms-never-reach-many-patients-cdeed14f",
+      "date": "2024-09-05",
+      "pillar": "uncaged",
+      "category": "Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 3,
+      "age": "834 days ago"
+    },
     {
       "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages—Records Deletion Probe Deepens",
       "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages as part of an investigation into possible NIH record deletion. The probe suggests systematic document destruction may have occurred at the highest levels of federal health bureaucracy during the pandemic.",
@@ -48,18 +144,6 @@
       "topic": "Healthcare Policy",
       "suppression_score": 5,
       "age": "4 days ago"
-    },
-    {
-      "title": "Dr. Peter Marks Defends Indefensible: Inside the FDA Vaccine Center's Pandemic Rationalization",
-      "summary": "Peter Marks, who signed off on all COVID-19 vaccine authorizations as FDA CBER director, now justifies decisions made without long-term safety data. Brownstone's investigation exposes how regulatory capture and institutional loyalty trump scientific rigor.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/how-dr-peter-marks-justifies-himself/",
-      "date": "2026-09-30",
-      "pillar": "exposed",
-      "category": "FDA Capture",
-      "topic": "Vaccine Adverse Events",
-      "suppression_score": 5,
-      "age": "79 days ago"
     },
     {
       "title": "Curcumin Reverses Insulin Resistance: Why Pharma-Funded Nutrition Science Ignores Metabolic Solutions",
@@ -276,90 +360,6 @@
       "topic": "COVID",
       "suppression_score": 5,
       "age": "7 days ago"
-    },
-    {
-      "title": "Lost Trust in Science: Fauci's Scandal Reveals Systemic Betrayal of Scientific Integrity",
-      "summary": "The real damage from Fauci's misconduct isn't the personal embarrassment—it's the institutional destruction of public trust in science itself. Years of hidden communications, contradictions, and apparent coordination to suppress legitimate inquiry have poisoned the well for genuine scientific consensus and independent research.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
-      "date": "2026-12",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "16 days ago"
-    },
-    {
-      "title": "Fauci's Epic Fall: The End of Manufactured Consensus and Media-Enabled Authority",
-      "summary": "Fauci's domination of the news cycle and unquestioned authority has crumbled as evidence of corruption, deleted communications, and abuse of power surfaces. His fall marks the collapse of the carefully constructed narrative that positioned him as beyond reproach and immune from accountability.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/articles/2026/12/fauci-s-epic-fall/",
-      "date": "2026-12",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "16 days ago"
-    },
-    {
-      "title": "Gut-Brain-Sleep Axis: How Microbiome Research Challenges Pharma-Dominated Mental Health Paradigm",
-      "summary": "New research mapping connections between sleep, gut bacteria, and brain health reveals mechanisms that conventional psychiatry has largely ignored in favor of pharmaceutical interventions. This gut-brain research represents metabolic and systems-based understanding deliberately sidelined by psychiatric drug promotion.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/10/sleep-gut-bacteria-brain-health.aspx",
-      "date": "2026-12-10",
-      "pillar": "uncaged",
-      "category": "Metabolic Research",
-      "topic": "Mental Health",
-      "suppression_score": 3,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Fermented Foods and Immune Tolerance: Kimchi Bacteria Strain Shows Anti-Inflammatory Effects Pharma Ignores",
-      "summary": "Korean researchers identified Pediococcus inopinatus WiKim0108 from fermented kimchi as capable of reducing inflammatory responses—evidence that nutritional and probiotic interventions outperform pharmaceutical approaches to inflammation. This work represents the metabolic science excluded from mainstream medical curricula.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/11/kimchi-bacteria-sun-damage.aspx",
-      "date": "2026-12-11",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Inflammatory Response",
-      "suppression_score": 2,
-      "age": "6 days ago"
-    },
-    {
-      "title": "DMSO Rediscovered: Why This Powerful Therapeutic Compound Remains Suppressed Despite 60+ Years of Research",
-      "summary": "Dimethyl sulfoxide (DMSO) is a remarkable therapeutic agent backed by decades of research, yet remains marginalized and inaccessible in mainstream medicine due to pharma's inability to patent natural compounds. Its bioavailability and tissue penetration make it a threat to profitable drug classes.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/16/what-is-dmso.aspx",
-      "date": "2026-12-16",
-      "pillar": "uncaged",
-      "category": "Alternative/Metabolic Theories",
-      "topic": "Therapeutics",
-      "suppression_score": 4,
-      "age": "Yesterday"
-    },
-    {
-      "title": "WHO Cannabis-Cancer Statement: Limited Evidence Weaponized to Suppress Alternative Medicine While Pharma Profits Soar",
-      "summary": "WHO's statement that smoking cannabis 'probably causes cancer' despite acknowledging limited evidence exemplifies how regulatory bodies deploy weak science to suppress competition to pharmaceutical oncology. The admission of limited data is buried beneath alarmist headlines serving pharma interests.",
-      "source": "KESQ / CNN Health",
-      "url": "https://kesq.com/health/cnn-health/2026/12/10/smoking-cannabis-probably-causes-cancer-who-says/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Oncology",
-      "suppression_score": 3,
-      "age": "7 days ago"
-    },
-    {
-      "title": "NYC Sues CitiMed for $88M in Fraudulent Medical Billing: Insurance Claims Cover-up Exposed",
-      "summary": "New York City's $88 million lawsuit against CitiMed for fraudulent no-fault insurance and workers' compensation billing reveals systemic medical provider fraud that regulatory agencies failed to prevent or prosecute. This represents organized billing conspiracy within the healthcare apparatus.",
-      "source": "Insurance Journal",
-      "url": "https://www.insurancejournal.com/news/east/2026/12/14/895736.htm",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Healthcare Corruption",
-      "suppression_score": 3,
-      "age": "3 days ago"
     }
   ]
 }
