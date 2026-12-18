@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-18T00:31:11.108Z",
+  "updated": "2026-12-18T06:31:19.052Z",
   "articles": [
+    {
+      "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages—Records Deletion Probe Deepens",
+      "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages as part of an investigation into possible NIH record deletion. The probe suggests systematic document destruction may have occurred at the highest levels of federal health bureaucracy during the pandemic.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
+      "date": "2026-12-16",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Fauci's Scorched-Earth Legacy: How One Man Incinerated Public Trust in Science",
+      "summary": "Fauci's dominance over pandemic messaging and his subsequent exposure have obliterated institutional credibility in science. The damage to trust institutions will require decades to repair—if ever.",
+      "source": "American Thinker",
+      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
+      "date": "2026-12-16",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "2 days ago"
+    },
+    {
+      "title": "NYC Doctor Ran Unauthorized Drug Experiments on Pregnant Women—Vulnerable Minorities Kept in the Dark",
+      "summary": "A Manhattan physician conducted undisclosed pharmaceutical experiments on dozens of pregnant women, primarily targeting minorities, non-English speakers, and those with mental illness histories—none informed of fetal risks. Classic research fraud with captive populations.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
+      "date": "2026-12-16",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Oncology",
+      "suppression_score": 5,
+      "age": "2 days ago"
+    },
+    {
+      "title": "UnitedHealth Escapes Medicare Fraud Accountability—While Kaiser, Aetna Pay Hundreds of Millions",
+      "summary": "A federal judge dismissed a Medicare fraud lawsuit against UnitedHealth with prejudice, allowing the insurer to walk free despite allegations identical to those costing Kaiser $556M and Aetna $118M. Selective enforcement of healthcare fraud statutes exposed.",
+      "source": "Zero Hedge",
+      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
+      "date": "2026-12-14",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Healthcare Policy",
+      "suppression_score": 5,
+      "age": "4 days ago"
+    },
+    {
+      "title": "Dr. Peter Marks Defends Indefensible: Inside the FDA Vaccine Center's Pandemic Rationalization",
+      "summary": "Peter Marks, who signed off on all COVID-19 vaccine authorizations as FDA CBER director, now justifies decisions made without long-term safety data. Brownstone's investigation exposes how regulatory capture and institutional loyalty trump scientific rigor.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/how-dr-peter-marks-justifies-himself/",
+      "date": "2026-09-30",
+      "pillar": "exposed",
+      "category": "FDA Capture",
+      "topic": "Vaccine Adverse Events",
+      "suppression_score": 5,
+      "age": "79 days ago"
+    },
+    {
+      "title": "Curcumin Reverses Insulin Resistance: Why Pharma-Funded Nutrition Science Ignores Metabolic Solutions",
+      "summary": "Meta-analysis confirms turmeric's curcumin, alongside green tea extract and resveratrol, meaningfully improves insulin resistance—a metabolic approach systematically downplayed by pharmaceutical research establishment focused on drug interventions. Natural compounds work; profits require patenting.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/17/curcumin-may-ease-insulin-resistance.aspx",
+      "date": "2026-12-17",
+      "pillar": "vindicated",
+      "category": "Nutrition Science",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "Yesterday"
+    },
+    {
+      "title": "Pediococcus inopinatus: Fermented Foods Outperform Pharma Sunscreen in Skin Damage Reversal",
+      "summary": "Korean researchers isolated a kimchi-derived lactic acid bacterium that suppressed inflammatory sun damage in mice—demonstrating fermented food's therapeutic power. This metabolic/microbiome approach contradicts dermatology's chemical sunscreen monopoly and supplement upsell.",
+      "source": "Mercola.com",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/11/kimchi-bacteria-sun-damage.aspx",
+      "date": "2026-12-11",
+      "pillar": "vindicated",
+      "category": "Nutrition Science",
+      "topic": "Metabolic Research",
+      "suppression_score": 3,
+      "age": "7 days ago"
+    },
+    {
+      "title": "Record Flu Hospitalizations Amid Vaccine Campaigns—The Uncomfortable Questions CDC Won't Answer",
+      "summary": "England faces record influenza waves occurring *during* active flu vaccination pushes, raising suppressed questions about vaccine effectiveness, potential antibody-dependent enhancement, or seasonal patterns the establishment refuses to examine transparently.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-uncomfortable-question-behind-record-numbers-of-hospital-patients-with-influenza/",
+      "date": "2026-12-16",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "2 days ago"
+    },
     {
       "title": "Senate Releases 1,000+ Pages of Fauci-Aide Messages as Federal Records Deletion Probe Intensifies",
       "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while investigating potential destruction of federal records tied to Fauci's office. The timing and scope of potential document erasure raises questions about institutional accountability and transparency during the pandemic response.",
@@ -24,18 +120,6 @@
       "topic": "Healthcare System",
       "suppression_score": 4,
       "age": "4 days ago"
-    },
-    {
-      "title": "FDA's Dr. Peter Marks Quietly Steps Down After Signing Off on Pandemic Vaccine Authorizations Without Full Accountability",
-      "summary": "Dr. Peter Marks, who directed the FDA's Center for Biologics Evaluation and Research (CBER) and authorized COVID-19 vaccines throughout the pandemic, departed amid scrutiny over his justifications for expedited approvals. The absence of rigorous post-hoc examination of his decision-making process reveals institutional resistance to vaccine safety oversight.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/how-dr-peter-marks-justifies-himself/",
-      "date": "2026-09-30",
-      "pillar": "exposed",
-      "category": "FDA Capture",
-      "topic": "Vaccine Safety",
-      "suppression_score": 4,
-      "age": "79 days ago"
     },
     {
       "title": "Curcumin Outperforms Pharma Insulin-Resistance Protocols: Why Natural Compounds Remain Marginalized in Metabolic Medicine",
@@ -276,90 +360,6 @@
       "topic": "Healthcare Corruption",
       "suppression_score": 3,
       "age": "3 days ago"
-    },
-    {
-      "title": "Fauci Files Expose Deleted Emails, Personal Messages, Fifth Amendment Flight",
-      "summary": "Senator Rand Paul released over 1,000 pages of Fauci texts and records revealing deleted emails, personal communications, and evidence of obstruction. Fauci and his aide pleaded the Fifth 111 times before Senate panel, with Paul stating he 'looks guilty as hell.' The documents expose the deliberate destruction of evidence central to COVID origins accountability.",
-      "source": "RT English",
-      "url": "https://rt-english.com/news/649975-fauci-aide-files-covid-secrets/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Lost Trust in Science: Fauci's Real Scandal Goes Beyond Misconduct",
-      "summary": "Analysis of how Fauci's scandals—from COVID cover-ups to personal misconduct—have shattered institutional credibility in science itself. The damage extends far beyond one official: it reveals systemic corruption within NIH/NIAID and the capture of scientific institutions by political power and self-interest.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "15 days ago"
-    },
-    {
-      "title": "Fauci Ordered Aide to Cover Sexual Harassment While COVID Crimes Went Unpunished",
-      "summary": "Documents reveal Fauci directed an aide to complete sexual harassment training on his behalf while he engaged in inappropriate exchanges. Senator Paul identifies this as part of broader 'complicity' in Fauci's COVID cover-up. The pattern shows institutional protection of misconduct at the highest levels of NIAID.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/10/us-news/foot-fetish-fauci-ordered-aide-who-sent-him-naked-bath-pic-to-complete-sexual-harassment-course-for-him/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Sleep, Gut Microbiota, and Brain Health: Suppressed Connection Finally Mapped",
-      "summary": "New narrative review in Pathophysiology synthesizes animal and clinical evidence linking sleep quality, gut bacterial composition, and neurological function—a connection mainstream medicine has largely ignored. Research shows the gut-brain axis regulates cognition and mental health through mechanisms pharma prefers treating with pills rather than lifestyle.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/10/sleep-gut-bacteria-brain-health.aspx",
-      "date": "2026-12-10",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Neurology",
-      "suppression_score": 3,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Fermented Foods Outperform Pharma: Kimchi Bacteria Strain Reverses Sun Damage in Mice",
-      "summary": "Korean researchers identified Pediococcus inopinatus WiKim0108 from fermented kimchi as effective at reducing inflammatory skin damage—evidence that probiotic food science delivers therapeutic results ignored by dermatology's drug-focused model. Nutrition-based prevention systematically undersells disease management protocols.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/11/kimchi-bacteria-sun-damage.aspx",
-      "date": "2026-12-11",
-      "pillar": "vindicated",
-      "category": "Nutrition Science",
-      "topic": "Metabolic",
-      "suppression_score": 2,
-      "age": "5 days ago"
-    },
-    {
-      "title": "NYC's $88M CitiMed Lawsuit: Widespread Fraudulent Medical Billing Exposed",
-      "summary": "New York City sues medical provider group for systematic fraudulent billing on no-fault and workers' compensation claims—another entry in the pattern of pharma and medical billing fraud where providers bill insurers for services never rendered or medically unnecessary treatments. Demonstrates regulatory capture allowing systemic fraud.",
-      "source": "Insurance Journal",
-      "url": "https://www.insurancejournal.com/news/east/2026/12/14/895736.htm",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Healthcare System",
-      "suppression_score": 3,
-      "age": "2 days ago"
-    },
-    {
-      "title": "WHO Cannabis Assessment Admits Evidence Weak—Yet Claims Causation Anyway",
-      "summary": "WHO's cancer agency issues qualified warning that smoking cannabis 'probably' causes cancer while admitting evidence is limited from small number of studies. Classic regulatory overreach: insufficient data weaponized for policy, while cannabis's documented anti-tumor properties in peer-reviewed research remain suppressed from public health messaging.",
-      "source": "KESQ",
-      "url": "https://kesq.com/health/cnn-health/2026/12/10/smoking-cannabis-probably-causes-cancer-who-says/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "Oncology",
-      "suppression_score": 3,
-      "age": "6 days ago"
     }
   ]
 }
