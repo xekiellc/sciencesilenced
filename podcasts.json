@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-17T18:31:17.116Z",
+  "updated": "2026-12-19T00:31:12.122Z",
   "items": [
+    {
+      "show": "Chrome for Developers",
+      "title": "What's New: Chrome DevTools: October - December 2026",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=eMyPaU94KOM",
+      "date": "2026-12-18T18:47:40+00:00",
+      "age": "5 hrs ago"
+    },
     {
       "show": "Chrome for Developers",
       "title": "CSS Wrapped 2026: Out-of-order streaming",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/shorts/TvNnPreLcow",
       "date": "2026-10-26T16:30:09+00:00",
       "age": "5 hrs ago"
-    },
-    {
-      "show": "Peter Attia MD",
-      "title": "413 ‒ The neuroscience of emotion: challenging conventional theories of emotion and much more",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=0oNeFRTpvUE",
-      "date": "2026-10-26T04:00:06+00:00",
-      "age": "8 hrs ago"
     }
   ]
 }
