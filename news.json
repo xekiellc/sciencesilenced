@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-19T06:31:20.946Z",
+  "updated": "2026-12-19T12:31:21.185Z",
   "articles": [
+    {
+      "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages: Federal Records Allegedly Erased During COVID Probe",
+      "summary": "The Senate Homeland Security Committee released over 1,000 pages of communications from Fauci aide Patricia Conrad while investigating potential destruction of NIH records. No charges filed despite evidence suggesting systematic deletion of federal documents during the pandemic response.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
+      "date": "2026-12-18",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "Yesterday"
+    },
+    {
+      "title": "AI Audits Expose 10,000+ Fraudulent Peer-Reviewed Studies: Scientific Establishment's Fabrication Crisis Laid Bare",
+      "summary": "Machine learning algorithms have flagged over 10,000 published peer-reviewed papers containing fabricated, fraudulent, or AI-generated data. The scale of fraud in mainstream science journals exposes systemic failures in peer review and institutional gatekeeping.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-18-ai-now-exposing-shocking-level-fraud.html",
+      "date": "2026-12-18",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 5,
+      "age": "Yesterday"
+    },
+    {
+      "title": "NYC Doctor Ran Unauthorized Drug Trial on Pregnant Women Without Consent: Minorities, Non-English Speakers, Mentally Ill Targeted",
+      "summary": "A New York City physician treated dozens of pregnant women as 'guinea pigs' in undisclosed experimental drug studies, targeting vulnerable populations including minorities, non-English speakers, and those with mental illness—with no informed consent or risk disclosure for fetuses.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
+      "date": "2026-12-16",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Psychiatry",
+      "suppression_score": 5,
+      "age": "3 days ago"
+    },
+    {
+      "title": "UnitedHealth Escapes Medicare Fraud Charges Scot-Free While Kaiser Pays $556M, Aetna $118M: Pharma Elite Protected",
+      "summary": "A federal judge dismissed Medicare fraud charges against UnitedHealth without penalty while competing insurers faced massive settlements. The stark disparity reveals how regulatory capture protects Big Pharma and insurance giants from accountability.",
+      "source": "Zero Hedge / The Epoch Times",
+      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
+      "date": "2026-12-14",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Cardiovascular",
+      "suppression_score": 5,
+      "age": "5 days ago"
+    },
+    {
+      "title": "Fauci's Lost Trust: Science Credibility Spent Recklessly During Pandemic Response",
+      "summary": "An analysis of Fauci's downfall documents how institutional science squandered decades of public trust through contradictory guidance, suppressed dissent, and politicized health messaging. The damage to scientific legitimacy may take generations to repair.",
+      "source": "American Thinker",
+      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
+      "date": "2026-12-18",
+      "pillar": "vindicated",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "Yesterday"
+    },
+    {
+      "title": "Curcumin Outperforms Pharma Narrative: Meta-Analysis Shows Turmeric Compound Reverses Insulin Resistance Quietly Ignored by Statin Industry",
+      "summary": "A meta-analysis published in Nutrients demonstrates curcumin, green tea extract, and resveratrol effectively address insulin resistance—findings inconvenient to metabolic disease pharmaceutical monopolies that profit from treating preventable conditions.",
+      "source": "Mercola",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/17/curcumin-may-ease-insulin-resistance.aspx",
+      "date": "2026-12-17",
+      "pillar": "uncaged",
+      "category": "Nutrition Science",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "2 days ago"
+    },
+    {
+      "title": "DMSO: The Sulfur-Based Healer Big Pharma Buried as Unsafe—Complete Evidence Guide",
+      "summary": "Dimethyl sulfoxide (DMSO), a wood pulp derivative with proven penetration and therapeutic properties, remains marginalized from mainstream medicine despite decades of international research. Pharmaceutical interests have suppressed DMSO's clinical applications to protect patent-based treatments.",
+      "source": "Mercola",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/16/what-is-dmso.aspx",
+      "date": "2026-12-16",
+      "pillar": "uncaged",
+      "category": "Metabolic Research",
+      "topic": "Neurology",
+      "suppression_score": 4,
+      "age": "3 days ago"
+    },
+    {
+      "title": "$88M NYC Lawsuit: CitiMed Fraud Scheme Exposes Systematic Overbilling and Insurance Claim Fabrication",
+      "summary": "New York City filed an $88 million lawsuit against medical providers for fraudulent billing on no-fault insurance and workers' compensation claims. The case reveals endemic fraud within the insurance-medical-pharma complex designed to extract maximum reimbursement.",
+      "source": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/east/2026/12/14/895736.htm",
+      "date": "2026-12-14",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "5 days ago"
+    },
     {
       "title": "Senate Releases 1,000+ Pages of Fauci-Aide Messages as Federal Records Deletion Probe Deepens",
       "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while investigating possible destruction of NIH records under Fauci's watch. The document dump raises critical questions about institutional accountability and whether evidence was deliberately erased to obstruct oversight.",
@@ -264,102 +360,6 @@
       "topic": "Healthcare System",
       "suppression_score": 3,
       "age": "4 days ago"
-    },
-    {
-      "title": "Senior FDA Scientists Challenged CBER—And Paid the Price for Dissent",
-      "summary": "Career FDA scientists raised critical safety objections to vaccine authorization pathways within CBER but were marginalized and their concerns buried. This whistleblower story documents institutional retaliation against evidence-based scientific skepticism during the regulatory emergency.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/rwmalone/the-senior-fda-scientists-who-challenged-cber-58161139",
-      "date": null,
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": ""
-    },
-    {
-      "title": "Kennedy's Vaccine Injury Commission: Breaking the Pharma Stranglehold on Safety Oversight",
-      "summary": "RFK Jr. reshapes the vaccine injury commission with members who represent transparency and independent safety review—a direct challenge to decades of pharmaceutical capture of injury reporting systems. The new commission composition signals intention to investigate suppressed adverse event data.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/kennedy-reshapes-vaccine-injury-commission-meet-the-new-membersand-the-interests-they-represent-37ded709",
-      "date": null,
-      "pillar": "uncaged",
-      "category": "RFK Jr. HHS Actions",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Johnson Exposes Systemic Failure: How America's COVID-19 Safety System Was Compromised from the Inside",
-      "summary": "New investigation reveals pervasive institutional failures and managed information control within CDC, FDA, and HHS during the pandemic—demonstrating how career officials prioritized narrative control over transparent safety communication. Safety signals were systematically downplayed or hidden.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/searching-for-truth-in-a-sea-of-managed-information-johnson-exposes-sizable-cracks-in-americas-covid-19-safety-system-1f5fa4b3",
-      "date": null,
-      "pillar": "exposed",
-      "category": "CDC/FDA/HHS Corruption",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": ""
-    },
-    {
-      "title": "Guillain-Barré Syndrome and Post-Vaccination Adverse Events: The Research the Establishment Won't Acknowledge",
-      "summary": "Comprehensive analysis of Guillain-Barré Syndrome triggering factors and contributing associations—research linking vaccine-related inflammatory responses to this serious neurological condition. Findings systematically excluded from mainstream medical discourse despite strong mechanistic evidence.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/ronald_kostoff/guillain-barre-syndrome-gbs-contributing-factors-healing-factors-7a42a39a",
-      "date": null,
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events",
-      "topic": "Neurology",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "CDC's Measles Misdirection: Why Early Infant Dosing Protocol Faces Scientific Scrutiny While Adults Bear the Burden",
-      "summary": "CDC targets adult immunity amid measles resurgence while early infant dosing protocols raise unanswered scientific questions about antibody interference and durability. The agency's policy prioritizes schedule compliance over emerging immunological data.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/americas-measles-resurgence-cdc-targets-adult-immunity-as-early-infant-dosing-raises-scientific-questions-617d448f",
-      "date": null,
-      "pillar": "suppressed",
-      "category": "CDC Capture",
-      "topic": "Immunology",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Reject the 30-Day Mortality Shortcut: How CDC Manipulates Death Statistics to Inflate Disease Severity",
-      "summary": "CSTE recommends CDC adopt artificial 30-day mortality windows to inflate disease-associated death counts, abandoning scientific rigor for inflated case severity metrics. This statistical manipulation shapes policy and public perception without epidemiological justification.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/reject-the-30-day-mortality-shortcut/",
-      "date": null,
-      "pillar": "exposed",
-      "category": "CDC Corruption",
-      "topic": "Epidemiology",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Flumongering: How Media-Health Agency Collusion Manufactures Annual Influenza Panic Without Evidence",
-      "summary": "Every fall, the New York Times republishes CDC-synchronized fear narratives about influenza severity despite decades of stable epidemiology and questionable vaccine efficacy data. This coordinated messaging machine prioritizes pharmaceutical demand creation over public health transparency.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/flumongering-the-annual-ritual/",
-      "date": null,
-      "pillar": "exposed",
-      "category": "Media Capture",
-      "topic": "Infectious Disease",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "Fauci Files Expose Deleted Emails, Personal Messages: Sen. Paul Releases 1,000+ Pages of Suppressed Records",
-      "summary": "Sen. Rand Paul released over 1,000 pages of Fauci texts, emails, and personal records that reveal deleted communications and coordination gaps during COVID response. The documents expose what Paul characterizes as deliberate obstruction, with Fauci and aide Patricia Conrad invoking Fifth Amendment protections 111 times before Senate panel—classic behavior of guilty parties avoiding accountability.",
-      "source": "RT English / New York Post",
-      "url": "https://rt-english.com/news/649975-fauci-aide-files-covid-secrets/",
-      "date": "2026-12-10",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "7 days ago"
     }
   ]
 }
