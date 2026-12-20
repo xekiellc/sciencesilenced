@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-20T12:31:14.104Z",
+  "updated": "2026-12-20T18:31:23.711Z",
   "articles": [
+    {
+      "title": "Senate Releases 1,000+ Pages of Fauci-Aide Messages as Records Deletion Probe Deepens",
+      "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while investigating whether NIH records were deliberately erased. The probe into Fauci's inner circle raises hard questions about federal record-keeping and institutional accountability during COVID policy formation.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
+      "date": "2026-12-19",
+      "pillar": "exposed",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "Yesterday"
+    },
+    {
+      "title": "AI Audit Flags 10,000+ Peer-Reviewed Papers as Fraudulent—The Scientific Establishment's Reckoning Begins",
+      "summary": "Machine-learning audits have identified over 10,000 published peer-reviewed studies containing fabricated or AI-generated data, exposing systemic fraud at the core of modern scientific publishing. This demolishes claims of peer review as a safeguard and vindicates critics of institutional science capture.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-18-ai-now-exposing-shocking-level-of-fraud.html",
+      "date": "2026-12-18",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Neurology",
+      "suppression_score": 5,
+      "age": "2 days ago"
+    },
+    {
+      "title": "NYC Doctor Ran Unauthorized Drug Trials on Pregnant Women—Mostly Minorities and Non-English Speakers",
+      "summary": "A Manhattan physician allegedly treated dozens of pregnant women as 'guinea pigs' in an undisclosed study, targeting vulnerable populations—minorities, non-English speakers, and those with mental illness—without informed consent or risk disclosure. Medical ethics violations of the highest order went undetected.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
+      "date": "2026-12-16",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "Mental Health",
+      "suppression_score": 5,
+      "age": "4 days ago"
+    },
+    {
+      "title": "FDA Buried COVID Vaccine Safety Signals—Admits Agency Ignored Death Reports While Chief Downplayed Cardiac Risks",
+      "summary": "Senate interrogation of FDA vaccine chief Dr. Peter Marks exposed that the agency systematically failed to investigate reported post-vaccine deaths and suppressed internal warnings of heart attack signals 5+ times baseline. Institutional negligence and regulatory capture in plain sight.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
+      "date": "2026-12-19",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "Yesterday"
+    },
+    {
+      "title": "UnitedHealth Walks From Medicare Fraud Charge Scot-Free While Competitors Pay Hundreds of Millions",
+      "summary": "A federal judge dismissed Medicare fraud allegations against UnitedHealth without penalty, while Kaiser paid $556M and Aetna $118M for similar infractions. Selective enforcement and regulatory favoritism toward the largest insurers exposes a two-tiered justice system in healthcare.",
+      "source": "Zero Hedge",
+      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
+      "date": "2026-12-14",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "6 days ago"
+    },
+    {
+      "title": "Fauci's Lost Trust in Science—How the NIH Director Spent Institutional Credibility and Won't Get It Back",
+      "summary": "The fallout from Fauci's tenure has irreversibly damaged public confidence in scientific institutions themselves. Undisclosed conflicts, contradictory guidance, and suppressed dissent have shattered the legitimacy of federal health agencies for a generation.",
+      "source": "American Thinker",
+      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
+      "date": "2026-12-19",
+      "pillar": "vindicated",
+      "category": "Fauci",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "Yesterday"
+    },
+    {
+      "title": "Theranos Fraud Case Reopened—Elizabeth Holmes Demands Sentence Vacatur After Exposing Systemic Lab Testing Capture",
+      "summary": "Elizabeth Holmes filed for sentence reduction, reigniting scrutiny of how Silicon Valley blood-testing fraud evaded regulatory oversight for years. The case exemplifies how innovation theater and regulatory capture allow dangerous medical fraud to proliferate unchecked.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
+      "date": "2026-12-18",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Cardiovascular",
+      "suppression_score": 3,
+      "age": "2 days ago"
+    },
+    {
+      "title": "NYC Sues CitiMed for $88M in Fraudulent Medical Billing—No-Fault System Rife With False Claims",
+      "summary": "New York City alleges a medical provider network systematically defrauded no-fault and workers' compensation insurers, exposing how billing fraud and regulatory indifference drain healthcare resources from legitimate care. Part of a broader pattern of unchecked medical billing abuse.",
+      "source": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/east/2026/12/14/895736.htm",
+      "date": "2026-12-14",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Cardiovascular",
+      "suppression_score": 2,
+      "age": "6 days ago"
+    },
     {
       "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages—Investigators Probe Deleted Federal Records",
       "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while investigating potential destruction of NIH records. The investigation raises questions about whether Fauci's office systematically erased communications during the COVID era.",
@@ -264,102 +360,6 @@
       "topic": "Metabolic Disease",
       "suppression_score": 4,
       "age": "2 days ago"
-    },
-    {
-      "title": "DMSO: The FDA-Buried Miracle Solvent That Penetrates Tissue and Carries Healing Compounds",
-      "summary": "Dimethyl sulfoxide (DMSO), a naturally-derived compound with demonstrated therapeutic capacity to penetrate tissue barriers and transport bioactive molecules, remains marginalized by regulatory agencies despite decades of international research. Its suppression in the U.S. market protects patented pharmaceutical alternatives.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/16/what-is-dmso.aspx",
-      "date": "2026-12-16",
-      "pillar": "suppressed",
-      "category": "Metabolic Research",
-      "topic": "Alternative Therapeutics",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "The 'AI Existential Threat' Narrative: Same Psychological Operation Blueprint as COVID",
-      "summary": "The manufactured AI doomsday campaign mirrors the pandemic PSYOP playbook—centralized messaging, institutional coordination, manufactured consensus to justify regulatory consolidation. This coordinated fear-mongering serves the same power-centralizing function: global digital control under the guise of safety.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-16-ai-doom-campaign-same-playbook-pandemic-psyop.html",
-      "date": "2026-12-16",
-      "pillar": "uncaged",
-      "category": "Medical Censorship",
-      "topic": "Institutional Capture",
-      "suppression_score": 3,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages—Records Deletion Probe Deepens",
-      "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages as part of an investigation into possible NIH record deletion. The probe suggests systematic document destruction may have occurred at the highest levels of federal health bureaucracy during the pandemic.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "2 days ago"
-    },
-    {
-      "title": "Fauci's Scorched-Earth Legacy: How One Man Incinerated Public Trust in Science",
-      "summary": "Fauci's dominance over pandemic messaging and his subsequent exposure have obliterated institutional credibility in science. The damage to trust institutions will require decades to repair—if ever.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "2 days ago"
-    },
-    {
-      "title": "NYC Doctor Ran Unauthorized Drug Experiments on Pregnant Women—Vulnerable Minorities Kept in the Dark",
-      "summary": "A Manhattan physician conducted undisclosed pharmaceutical experiments on dozens of pregnant women, primarily targeting minorities, non-English speakers, and those with mental illness histories—none informed of fetal risks. Classic research fraud with captive populations.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Oncology",
-      "suppression_score": 5,
-      "age": "2 days ago"
-    },
-    {
-      "title": "UnitedHealth Escapes Medicare Fraud Accountability—While Kaiser, Aetna Pay Hundreds of Millions",
-      "summary": "A federal judge dismissed a Medicare fraud lawsuit against UnitedHealth with prejudice, allowing the insurer to walk free despite allegations identical to those costing Kaiser $556M and Aetna $118M. Selective enforcement of healthcare fraud statutes exposed.",
-      "source": "Zero Hedge",
-      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Healthcare Policy",
-      "suppression_score": 5,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Curcumin Reverses Insulin Resistance: Why Pharma-Funded Nutrition Science Ignores Metabolic Solutions",
-      "summary": "Meta-analysis confirms turmeric's curcumin, alongside green tea extract and resveratrol, meaningfully improves insulin resistance—a metabolic approach systematically downplayed by pharmaceutical research establishment focused on drug interventions. Natural compounds work; profits require patenting.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/17/curcumin-may-ease-insulin-resistance.aspx",
-      "date": "2026-12-17",
-      "pillar": "vindicated",
-      "category": "Nutrition Science",
-      "topic": "Cardiovascular",
-      "suppression_score": 4,
-      "age": "Yesterday"
-    },
-    {
-      "title": "Pediococcus inopinatus: Fermented Foods Outperform Pharma Sunscreen in Skin Damage Reversal",
-      "summary": "Korean researchers isolated a kimchi-derived lactic acid bacterium that suppressed inflammatory sun damage in mice—demonstrating fermented food's therapeutic power. This metabolic/microbiome approach contradicts dermatology's chemical sunscreen monopoly and supplement upsell.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/11/kimchi-bacteria-sun-damage.aspx",
-      "date": "2026-12-11",
-      "pillar": "vindicated",
-      "category": "Nutrition Science",
-      "topic": "Metabolic Research",
-      "suppression_score": 3,
-      "age": "7 days ago"
     }
   ]
 }
