@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-19T00:31:12.122Z",
+  "updated": "2026-12-21T12:31:15.447Z",
   "items": [
+    {
+      "show": "Peter Attia MD",
+      "title": "Magnesium: risks of deficiency, how to correct it, supplement options, & more (AMA #54 rebroadcast)",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/watch?v=VRNPv0WUcBg",
+      "date": "2026-12-21T05:00:36+00:00",
+      "age": "7 hrs ago"
+    },
     {
       "show": "Chrome for Developers",
       "title": "What's New: Chrome DevTools: October - December 2026",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/watch?v=_3V3cQf_1r4",
       "date": "2026-10-27T15:00:32+00:00",
       "age": "2 hrs ago"
-    },
-    {
-      "show": "Peter Attia MD",
-      "title": "Peter’s current thoughts on rapamycin",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/shorts/TvNnPreLcow",
-      "date": "2026-10-26T16:30:09+00:00",
-      "age": "5 hrs ago"
     }
   ]
 }
