@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-21T18:31:20.906Z",
+  "updated": "2026-12-22T00:31:10.639Z",
   "articles": [
+    {
+      "title": "FDA Rewrites Clinical Research Rules: Faster Trials, Fewer Disclosures, Scientific Integrity Crumbles",
+      "summary": "FDA systematically loosens clinical trial standards, accelerating approval timelines while reducing transparency requirements. The regulatory capture enables pharmaceutical manufacturers to bypass rigorous disclosure protocols, directly compromising the evidence base for drug safety and efficacy.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/fda-rewrites-the-rules-of-clinical-research-faster-trials-fewer-disclosures-and-the-battle-for-scientific-integrity-244d50af",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "FDA Capture",
+      "topic": "Clinical Trial Integrity",
+      "suppression_score": 5,
+      "age": "720 days ago"
+    },
+    {
+      "title": "Denmark's Vaccine-Injured Patients Denied Justice: 'Abuse of Institutional Power' Blocks Compensation",
+      "summary": "Danish authorities systematically suppress recognition of vaccine adverse events, dismissing documented injury cases through bureaucratic obstruction. Government institutions weaponize institutional power to prevent liability acknowledgment and block compensation for harmed patients.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/an-abuse-of-institutional-power-denmarks-vaccine-injured-patients-face-another-devastating-setback-fab4779d",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID-19 Vaccines",
+      "suppression_score": 5,
+      "age": "720 days ago"
+    },
+    {
+      "title": "My 2021 Unpublished Op-Ed: Ralph Baric's CV and the Hidden Infrastructure of State Censorship",
+      "summary": "Naomi Wolf documents systematic suppression of critical investigation into gain-of-function research pioneer Ralph Baric's work, revealing the state censorship apparatus deployed against dissenting scientific inquiry. The USAID files expose how institutional power silences challenges to official narratives.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/my-2021-unpublished-op-ed-about-dr-ralph-barics-cv/",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID-19 Origins",
+      "suppression_score": 5,
+      "age": "720 days ago"
+    },
+    {
+      "title": "How Dr. Peter Marks Justified Pandemic Vaccine Authorizations: FDA's Rubber-Stamp Approval Process Exposed",
+      "summary": "Peter Marks, FDA's vaccine czar throughout COVID-19, faces accountability for fast-tracked authorizations lacking adequate safety data. The post-hoc justifications reveal how regulatory capture prioritized speed over rigorous safety standards, leaving millions exposed to inadequately vetted interventions.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/how-dr-peter-marks-justifies-himself/",
+      "date": "2026-09-30",
+      "pillar": "exposed",
+      "category": "FDA Capture",
+      "topic": "COVID-19 Vaccines",
+      "suppression_score": 5,
+      "age": "83 days ago"
+    },
+    {
+      "title": "Johnson & Johnson's Baby Powder Cancer Cover-Up: UK Court Orders Expanded Disclosure of Buried Evidence",
+      "summary": "UK courts compel J&J to disclose concealed documents in asbestos litigation, exposing decades of suppressed safety data about talc contamination. The forced transparency contradicts corporate claims of safety and reveals how institutional capture enables pharma concealment of harm.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/johnson-johnson-faces-deeper-scrutiny-as-uk-court-orders-expanded-disclosure-in-baby-powder-cancer-litigation-8aad5aad",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "720 days ago"
+    },
+    {
+      "title": "COVID-19 Vaccine Efficacy Claims Revisited: What Have We Actually Learned as Variants Circulate?",
+      "summary": "Critical reassessment of COVID-19 vaccine effectiveness data as virus continues circulating despite mass vaccination campaigns. Evidence gaps around waning immunity and variant escape contradict original approval claims, exposing suppressed limitations of the vaccination strategy.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/caldous/covid-19-is-circulating-again-what-have-we-learnt-about-the-vaccines-5e085eb5",
+      "date": "2025-01-01",
+      "pillar": "vindicated",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID-19 Vaccines",
+      "suppression_score": 4,
+      "age": "720 days ago"
+    },
+    {
+      "title": "Big Tobacco Infiltrates MAHA: FDA's Vaping Reversal Exposes RFK Jr.'s Pharma-Capture Blindspot",
+      "summary": "Despite anti-pharma rhetoric, RFK Jr.'s MAHA framework enables tobacco industry capture of vaping policy through FDA reversal. The reversal reveals how institutional corruption persists across regulatory domains, with industry leverage intact regardless of populist reformism.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/big-tobacco-big-money-and-maha-who-really-won-the-fdas-vaping-reversal-a0a97005",
+      "date": "2025-01-01",
+      "pillar": "exposed",
+      "category": "FDA Capture",
+      "topic": "Regulatory Policy",
+      "suppression_score": 4,
+      "age": "720 days ago"
+    },
+    {
+      "title": "FDA Clears Chlorine Dioxide Cancer Trial: Regulatory Recklessness or Scientific Freedom Against Institutional Censorship?",
+      "summary": "FDA approval of controversial chlorine dioxide oncology trial signals potential shift in permitting alternative cancer protocols previously blacklisted. The clearance challenges the institutional monopoly on acceptable treatment modalities and may vindicate suppressed metabolic approaches to malignancy.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/fda-clears-controversial-chlorine-dioxide-cancer-trial-scientific-freedom-or-regulatory-recklessness-76a13811",
+      "date": "2025-01-01",
+      "pillar": "uncaged",
+      "category": "Alternative Medicine",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "720 days ago"
+    },
     {
       "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages—Records Deletion Investigation Intensifies",
       "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while probing possible deletion of federal records under Fauci's watch. The document dump signals serious congressional scrutiny of NIH record-keeping practices and potential obstruction.",
@@ -264,102 +360,6 @@
       "topic": "COVID",
       "suppression_score": 3,
       "age": "Yesterday"
-    },
-    {
-      "title": "Curcumin Meta-Analysis Shows Natural Compound Eases Insulin Resistance—Nutrition Science Vindicated Outside System",
-      "summary": "A peer-reviewed meta-analysis finds turmeric's curcumin, alongside green tea extract and resveratrol, effectively addresses insulin resistance before diabetic onset. Demonstrates metabolic disease prevention through natural compounds—research pathway systematically underfunded by pharma-captured NIH.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/17/curcumin-may-ease-insulin-resistance.aspx",
-      "date": "2026-12-17",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "3 days ago"
-    },
-    {
-      "title": "NYC's $88M Lawsuit Exposes CitiMed Fraudulent Insurance Billing—Pattern of Medical Provider Systemic Fraud",
-      "summary": "New York City sues medical providers for $88M in fraudulent no-fault and workers' compensation billing. Part of ongoing pattern revealing how medical establishment systematizes insurance fraud—systemic corruption enabling inflated treatment protocols and suppressed cost-benefit analysis.",
-      "source": "Insurance Journal",
-      "url": "https://www.insurancejournal.com/news/east/2026/12/14/895736.htm",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Neurology",
-      "suppression_score": 3,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages: Federal Records Allegedly Erased During COVID Probe",
-      "summary": "The Senate Homeland Security Committee released over 1,000 pages of communications from Fauci aide Patricia Conrad while investigating potential destruction of NIH records. No charges filed despite evidence suggesting systematic deletion of federal documents during the pandemic response.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
-      "date": "2026-12-18",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "Yesterday"
-    },
-    {
-      "title": "AI Audits Expose 10,000+ Fraudulent Peer-Reviewed Studies: Scientific Establishment's Fabrication Crisis Laid Bare",
-      "summary": "Machine learning algorithms have flagged over 10,000 published peer-reviewed papers containing fabricated, fraudulent, or AI-generated data. The scale of fraud in mainstream science journals exposes systemic failures in peer review and institutional gatekeeping.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-18-ai-now-exposing-shocking-level-fraud.html",
-      "date": "2026-12-18",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "Oncology",
-      "suppression_score": 5,
-      "age": "Yesterday"
-    },
-    {
-      "title": "NYC Doctor Ran Unauthorized Drug Trial on Pregnant Women Without Consent: Minorities, Non-English Speakers, Mentally Ill Targeted",
-      "summary": "A New York City physician treated dozens of pregnant women as 'guinea pigs' in undisclosed experimental drug studies, targeting vulnerable populations including minorities, non-English speakers, and those with mental illness—with no informed consent or risk disclosure for fetuses.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Psychiatry",
-      "suppression_score": 5,
-      "age": "3 days ago"
-    },
-    {
-      "title": "UnitedHealth Escapes Medicare Fraud Charges Scot-Free While Kaiser Pays $556M, Aetna $118M: Pharma Elite Protected",
-      "summary": "A federal judge dismissed Medicare fraud charges against UnitedHealth without penalty while competing insurers faced massive settlements. The stark disparity reveals how regulatory capture protects Big Pharma and insurance giants from accountability.",
-      "source": "Zero Hedge / The Epoch Times",
-      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Cardiovascular",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Fauci's Lost Trust: Science Credibility Spent Recklessly During Pandemic Response",
-      "summary": "An analysis of Fauci's downfall documents how institutional science squandered decades of public trust through contradictory guidance, suppressed dissent, and politicized health messaging. The damage to scientific legitimacy may take generations to repair.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
-      "date": "2026-12-18",
-      "pillar": "vindicated",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "Yesterday"
-    },
-    {
-      "title": "Curcumin Outperforms Pharma Narrative: Meta-Analysis Shows Turmeric Compound Reverses Insulin Resistance Quietly Ignored by Statin Industry",
-      "summary": "A meta-analysis published in Nutrients demonstrates curcumin, green tea extract, and resveratrol effectively address insulin resistance—findings inconvenient to metabolic disease pharmaceutical monopolies that profit from treating preventable conditions.",
-      "source": "Mercola",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/17/curcumin-may-ease-insulin-resistance.aspx",
-      "date": "2026-12-17",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Cardiovascular",
-      "suppression_score": 4,
-      "age": "2 days ago"
     }
   ]
 }
