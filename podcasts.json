@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-21T18:31:20.906Z",
+  "updated": "2026-12-22T18:31:18.415Z",
   "items": [
+    {
+      "show": "Chrome for Developers",
+      "title": "Chrome DevTools: Agent context comments",
+      "guest": "",
+      "type": "video",
+      "topic": "",
+      "url": "https://www.youtube.com/shorts/hbH2UNP5sVM",
+      "date": "2026-12-22T17:05:46+00:00",
+      "age": "1 hrs ago"
+    },
     {
       "show": "Chrome for Developers",
       "title": "CSS Wrapped 2026 : Responsively-sized iframes",
@@ -390,16 +400,6 @@
       "url": "https://www.youtube.com/watch?v=PNzrk8yZQEo",
       "date": "2026-10-27T19:01:04+00:00",
       "age": "2 hrs ago"
-    },
-    {
-      "show": "Chrome for Developers",
-      "title": "What is WebMCP?",
-      "guest": "",
-      "type": "video",
-      "topic": "",
-      "url": "https://www.youtube.com/watch?v=NERX01dOiEY",
-      "date": "2026-10-27T16:00:43+00:00",
-      "age": "1 hrs ago"
     }
   ]
 }
