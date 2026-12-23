@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-23T00:31:16.023Z",
+  "updated": "2026-12-23T06:31:15.570Z",
   "articles": [
+    {
+      "title": "My 2021 Unpublished Op Ed About Dr Ralph Baric's CV: Censored Investigation Into Gain-of-Function Research Architect",
+      "summary": "Naomi Wolf's suppressed op-ed examines Ralph Baric's background in coronavirus manipulation research and raises questions about institutional conflicts of interest. The piece was rejected from publication, exemplifying how critical examination of key COVID-era figures is systematically silenced by mainstream outlets.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/my-2021-unpublished-op-ed-about-dr-ralph-barics-cv/",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1087 days ago"
+    },
+    {
+      "title": "Yizkor the Vaccine Victims: Mainstream Medicine's Refusal to Acknowledge Vaccine Harm as Public Health Crisis",
+      "summary": "Steven Kritz documents the institutional erasure of vaccine adverse events from public discourse and institutional memory. The piece challenges the sanitized narrative surrounding COVID-19 vaccine safety and exposes how dissent from orthodoxy is treated as heresy rather than legitimate science.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/yizkor-the-vaccine-victims/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1087 days ago"
+    },
+    {
+      "title": "When Cardiology Guidelines Outrun the Evidence: Three Cases Exposing How Medical Dogma Diverges From Reality",
+      "summary": "TrialSiteNews reveals cases where cardiology treatment guidelines have advanced beyond supporting clinical evidence, demonstrating how institutional capture drives questionable medical recommendations. This exemplifies the replication and evidence crisis corrupting modern cardiology.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/when-cardiology-guidelines-outrun-the-evidence-three-cases-that-should-concern-every-doctor-and-patient-7b92bfe7",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "1087 days ago"
+    },
+    {
+      "title": "Norwegian Court Rules Vaccine Caused ME/CFS in Nurse: First Judicial Admission of mRNA Vaccine Injury",
+      "summary": "A Norwegian court ruled that COVID-19 vaccination caused myalgic encephalomyelitis/chronic fatigue syndrome in a healthcare worker—a vindication systematically dismissed by regulatory agencies and mainstream medicine. This landmark decision contradicts the official 'safe and effective' narrative.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/norwegian-court-rules-in-favor-of-nurse-who-developed-mecfs-following-covid-19-vaccination-11e0c568",
+      "date": "2024-01-01",
+      "pillar": "vindicated",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1087 days ago"
+    },
+    {
+      "title": "Is Vaccine-Produced Spike Biologically Inert? Hong Kong Research Challenges mRNA Safety Dogma Regulators Won't Examine",
+      "summary": "Hong Kong researchers question whether vaccine-produced spike protein is truly biologically inert, raising fundamental questions about mRNA vaccine mechanism that Western regulators refuse to investigate. This gap in safety science remains institutionally suppressed despite safety implications.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/is-vaccine-produced-spike-biologically-inert-hong-kong-research-highlights-important-questions-for-mrna-vaccine-science-f8c8aeed",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1087 days ago"
+    },
+    {
+      "title": "Kennedy Strengthens HHS Leadership with Six Key Health Officials: Breaking Pharma Capture at Federal Health Agencies",
+      "summary": "RFK Jr. successfully shepherds Senate confirmation of HHS officials aligned with reducing pharmaceutical industry influence in regulatory agencies. This represents the first systematic challenge to decades of institutional capture at NIH, FDA, and CDC.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/kennedy-strengthens-hhs-leadership-as-senate-confirms-six-key-health-officials-cc8e50d1",
+      "date": "2024-01-01",
+      "pillar": "uncaged",
+      "category": "RFK Jr. HHS Actions",
+      "topic": "Pharma Capture",
+      "suppression_score": 4,
+      "age": "1087 days ago"
+    },
+    {
+      "title": "What We Gained When So Much Was Lost: Hospital Physician Documents Medicine's Institutional Collapse During Pandemic",
+      "summary": "Critical care physician Joseph Varon testifies that institutional hostility, protocol rigidity, and suppression of clinical judgment corrupted medical practice during COVID-19. His account documents how government capture destroyed the traditional doctor-patient relationship.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1087 days ago"
+    },
+    {
+      "title": "The Uncomfortable Question Behind Record Flu Hospitalizations: Are Immune-Compromised Vaccines Creating Susceptibility?",
+      "summary": "Carl Heneghan raises suppressed epidemiological questions about whether prior vaccine campaigns altered natural immunity patterns, contributing to record flu hospitalizations. Mainstream medicine refuses to examine potential iatrogenic effects of mass vaccination strategies.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-uncomfortable-question-behind-record-numbers-of-hospital-patients-with-influenza/",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Natural Immunity Research",
+      "topic": "Immunology",
+      "suppression_score": 4,
+      "age": "1087 days ago"
+    },
     {
       "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages: Federal Records Destruction Investigation Widens",
       "summary": "Senate Homeland Security Committee published over 1,000 pages of Patricia Conrad's messages while probing potential erasure of NIH records under Fauci's watch. The investigation suggests systematic document destruction at the highest levels of the agency, with no criminal accountability to date.",
@@ -264,102 +360,6 @@
       "topic": "COVID",
       "suppression_score": 3,
       "age": "2 days ago"
-    },
-    {
-      "title": "NYC Sues CitiMed for $88M in Fraudulent Medical Billing—No-Fault Insurance Claims Scheme Exposed",
-      "summary": "New York City's $88 million lawsuit accuses medical providers of systematically defrauding no-fault and workers' compensation insurers through fraudulent billing. Another layer of institutional capture in which medical providers weaponize the claims system against taxpayers.",
-      "source": "Insurance Journal",
-      "url": "https://www.insurancejournal.com/news/east/2026/12/14/895736.htm",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "7 days ago"
-    },
-    {
-      "title": "NHS Grampian Scandal: Three More Preventable Deaths After Coverup Report Ignored—Institutional Rot Continues",
-      "summary": "Three additional patients died needlessly at a scandal-plagued NHS hospital after a suppressed internal report documenting 19 prior avoidable deaths was filed away. Institutional negligence and death-enabling coverups persist unchecked when accountability mechanisms fail.",
-      "source": "Daily Mail",
-      "url": "https://www.dailymail.com/news/article-16375195/Why-patients-allowed-die-Three-deaths-NHS-Grampian-report-handed-MSPs-told.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Medical censorship, doctor license revocation for dissent",
-      "topic": "Neurology",
-      "suppression_score": 4,
-      "age": "2 days ago"
-    },
-    {
-      "title": "Senate Releases 1,000+ Pages of Fauci-Aide Messages as Records Deletion Probe Deepens",
-      "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while investigating whether NIH records were deliberately erased. The probe into Fauci's inner circle raises hard questions about federal record-keeping and institutional accountability during COVID policy formation.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "Yesterday"
-    },
-    {
-      "title": "AI Audit Flags 10,000+ Peer-Reviewed Papers as Fraudulent—The Scientific Establishment's Reckoning Begins",
-      "summary": "Machine-learning audits have identified over 10,000 published peer-reviewed studies containing fabricated or AI-generated data, exposing systemic fraud at the core of modern scientific publishing. This demolishes claims of peer review as a safeguard and vindicates critics of institutional science capture.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-18-ai-now-exposing-shocking-level-of-fraud.html",
-      "date": "2026-12-18",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "Neurology",
-      "suppression_score": 5,
-      "age": "2 days ago"
-    },
-    {
-      "title": "NYC Doctor Ran Unauthorized Drug Trials on Pregnant Women—Mostly Minorities and Non-English Speakers",
-      "summary": "A Manhattan physician allegedly treated dozens of pregnant women as 'guinea pigs' in an undisclosed study, targeting vulnerable populations—minorities, non-English speakers, and those with mental illness—without informed consent or risk disclosure. Medical ethics violations of the highest order went undetected.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Whistleblower",
-      "topic": "Mental Health",
-      "suppression_score": 5,
-      "age": "4 days ago"
-    },
-    {
-      "title": "FDA Buried COVID Vaccine Safety Signals—Admits Agency Ignored Death Reports While Chief Downplayed Cardiac Risks",
-      "summary": "Senate interrogation of FDA vaccine chief Dr. Peter Marks exposed that the agency systematically failed to investigate reported post-vaccine deaths and suppressed internal warnings of heart attack signals 5+ times baseline. Institutional negligence and regulatory capture in plain sight.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "Yesterday"
-    },
-    {
-      "title": "UnitedHealth Walks From Medicare Fraud Charge Scot-Free While Competitors Pay Hundreds of Millions",
-      "summary": "A federal judge dismissed Medicare fraud allegations against UnitedHealth without penalty, while Kaiser paid $556M and Aetna $118M for similar infractions. Selective enforcement and regulatory favoritism toward the largest insurers exposes a two-tiered justice system in healthcare.",
-      "source": "Zero Hedge",
-      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Cardiovascular",
-      "suppression_score": 4,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Fauci's Lost Trust in Science—How the NIH Director Spent Institutional Credibility and Won't Get It Back",
-      "summary": "The fallout from Fauci's tenure has irreversibly damaged public confidence in scientific institutions themselves. Undisclosed conflicts, contradictory guidance, and suppressed dissent have shattered the legitimacy of federal health agencies for a generation.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "Yesterday"
     }
   ]
 }
