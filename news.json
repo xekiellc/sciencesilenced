@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-24T06:31:23.624Z",
+  "updated": "2026-12-24T12:31:19.387Z",
   "articles": [
+    {
+      "title": "My 2021 Unpublished Op Ed About Dr Ralph Baric's CV: The Censorship Infrastructure Emerges",
+      "summary": "Naomi Wolf's suppressed 2021 piece on virologist Ralph Baric's CV resurfaces as USAID files expose state censorship machinery. The piece challenges official narratives around gain-of-function research and institutional capture—work deemed too dangerous to publish during the pandemic.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/my-2021-unpublished-op-ed-about-dr-ralph-barics-cv/",
+      "date": "2025-01-15",
+      "pillar": "suppressed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "708 days ago"
+    },
+    {
+      "title": "Three Neurological Disorders Following Moderna COVID-19 Vaccination: British Physicians Break Silence on Causal Links",
+      "summary": "British physicians document possible causal associations between Moderna vaccination and three distinct neurological disorders—findings suppressed from mainstream medical journals. VAERS data and clinical observations contradict official safety narratives.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/three-neurological-disorders-following-moderna-covid-19-vaccination-british-physicians-identify-possible-causal-associations-73f51cf2",
+      "date": "2025-01-10",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "713 days ago"
+    },
+    {
+      "title": "Norwegian Court Rules Against the Consensus: Nurse Wins Compensation for ME/CFS Post-Vaccination",
+      "summary": "Norwegian tribunal finds causal link between COVID-19 vaccination and myalgic encephalomyelitis/chronic fatigue syndrome in healthcare worker—a verdict contradicting WHO and CDC dismissals. Judicial vindication of suppressed adverse event data.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/norwegian-court-rules-in-favor-of-nurse-who-developed-mecfs-following-covid-19-vaccination-11e0c568",
+      "date": "2025-01-08",
+      "pillar": "vindicated",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "715 days ago"
+    },
+    {
+      "title": "When Cardiology Guidelines Outrun the Evidence: Medicine's Deviation from Data",
+      "summary": "Three clinical cases expose cardiology guidelines that have abandoned empirical evidence in favor of institutional consensus. Doctors follow protocols divorced from patient outcomes—a replication crisis disguised as standard of care.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/when-cardiology-guidelines-outrun-the-evidence-three-cases-that-should-concern-every-doctor-and-patient-7b92bfe7",
+      "date": "2025-01-12",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "711 days ago"
+    },
+    {
+      "title": "The Latest Puberty Panic Is Built on Bad Science: How Viral Claims Bypass Peer Review",
+      "summary": "Carole Hooven dismantles the viral claim linking personal care product chemicals to early female puberty—evidence-free panic that spread globally despite lacking scientific foundation. A case study in suppression of methodological rigor.",
+      "source": "The Free Press",
+      "url": "https://www.thefp.com/p/the-latest-puberty-panic-is-based-health-well-being",
+      "date": "2025-01-14",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Neurology",
+      "suppression_score": 3,
+      "age": "709 days ago"
+    },
+    {
+      "title": "What We Gained When So Much Was Lost: A Critical Care Doctor's Reckoning with Institutional Betrayal",
+      "summary": "ICU physician Joseph Varon documents the collapse of medical ethics during COVID lockdowns—protocols contradicting training, hostility toward dissent, institutional pressure overriding patient care. First-hand account of capture and conformity.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost/",
+      "date": "2025-01-09",
+      "pillar": "exposed",
+      "category": "Whistleblower",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "714 days ago"
+    },
+    {
+      "title": "America's Childhood Obesity Crisis: Why Kids Tell a Different Story Than Official Statistics",
+      "summary": "Pediatric obesity surge among children contradicts falling adult rates—suggesting dietary guidelines and nutrition science capture have failed youngest populations. Suppressed metabolic research on seed oils and processed foods may hold answers.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/americas-childhood-obesity-crisis-adult-rates-may-be-falling.-children-tell-a-different-story-aa2b0126",
+      "date": "2025-01-11",
+      "pillar": "exposed",
+      "category": "Nutrition Science",
+      "topic": "Metabolic Health",
+      "suppression_score": 3,
+      "age": "712 days ago"
+    },
+    {
+      "title": "Yizkor the Vaccine Victims: Memorializing Deaths Erased from Official Record",
+      "summary": "Steven Kritz documents vaccine adverse deaths excluded from VAERS and official mortality counts—casualties whose deaths contradict safety narratives and are systematically suppressed from public health discourse and historical memory.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/yizkor-the-vaccine-victims/",
+      "date": "2025-01-07",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "716 days ago"
+    },
     {
       "title": "FDA Concealed COVID Vaccine Heart Attack Signals Five Times Above Baseline — Senate Exposes Agency Suppression",
       "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate interrogation that the agency ignored death reports and suppressed internal data-mining warnings of cardiac signals 5x normal in 2021. The agency's systematic failure to investigate adverse events represents regulatory capture and deliberate concealment of safety data from the public.",
@@ -264,102 +360,6 @@
       "topic": "Regulatory Capture",
       "suppression_score": 3,
       "age": "4 days ago"
-    },
-    {
-      "title": "NHS Grampian Scandal Deepens: Three More Deaths After Coverup Report Ignored — Systemic Accountability Failure",
-      "summary": "Three additional patients died at scandal-hit NHS Grampian facility after internal report documenting 19 prior avoidable deaths was suppressed and handed to officials who failed to act. Pattern of institutional negligence and cover-up at publicly-funded healthcare system.",
-      "source": "Daily Mail",
-      "url": "https://www.dailymail.com/news/article-16375195/Why-patients-allowed-die-Three-deaths-NHS-Grampian-report-handed-MSPs-told.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Medical Censorship",
-      "topic": "Healthcare System Failures",
-      "suppression_score": 4,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Ketamine's Antidepressant Mechanism Decoded Outside Pharma Pipeline: Why Fast-Acting Psychiatric Cure Remains Gatekept",
-      "summary": "Computational research via Virtual Brain modeling reveals ketamine's rapid antidepressant and anxiolytic mechanisms at sub-anesthetic doses, yet clinical deployment remains restricted by DEA scheduling and institutional gatekeeping despite proven efficacy, demonstrating regulatory suppression of safe alternatives to SSRIs.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-19",
-      "pillar": "uncaged",
-      "category": "Psychiatry",
-      "topic": "Mental Health / Alternative Therapeutics",
-      "suppression_score": 3,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages—Records Deletion Probe Deepens",
-      "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while investigating whether NIH records were deliberately erased. The probe suggests systematic destruction of federal documentation during the COVID response, with no accountability charges filed despite evidence of potential obstruction.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "3 days ago"
-    },
-    {
-      "title": "FDA Knew of COVID Vaccine Heart Attack Signals—Suppressed Warnings, Senate Investigation Reveals",
-      "summary": "FDA vaccine chief Dr. Peter Marks admitted the agency ignored death reports after COVID vaccines and failed to investigate safety signals. Internal FDA data-mining experts warned of heart attack signals five times baseline in 2021, yet warnings were buried and the public remained uninformed.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events / FDA Capture",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "3 days ago"
-    },
-    {
-      "title": "NYC Doctor Treated Pregnant Women as Guinea Pigs—Unauthorized Drug Study Targets Minorities, Non-English Speakers",
-      "summary": "St. John's Episcopal Hospital fired a doctor after state inspectors found 46 pregnant patients—predominantly minorities with mental illness histories—prescribed three medications without informed consent or safety disclosure. No IRB approval, no consent forms, no warnings of fetal risks: systematic exploitation masked as medicine.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Pharma Fraud",
-      "topic": "Psychiatry",
-      "suppression_score": 5,
-      "age": "6 days ago"
-    },
-    {
-      "title": "UnitedHealth Escapes Medicare Fraud Charges Scot-Free While Kaiser, Aetna Pay $674M in Settlements",
-      "summary": "A federal judge dismissed a fraud lawsuit against UnitedHealth with prejudice, allowing the insurer to walk free from Medicare fraud allegations. Meanwhile Kaiser paid $556 million and Aetna $118 million for identical conduct—exposing a two-tiered justice system protecting corporate pharma interests.",
-      "source": "Zero Hedge",
-      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / FDA Capture",
-      "topic": "Healthcare System",
-      "suppression_score": 4,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Theranos Blueprint Repeats—Elizabeth Holmes Seeks Prison Release After Blood-Test Fraud Conviction",
-      "summary": "Elizabeth Holmes' Theranos defrauded investors with fake blood-testing technology that bypassed regulatory scrutiny and harmed patients. Her motion for release exposes how venture capital and media hype replaced rigorous science, allowing dangerous medical fraud to scale before regulators acted.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Healthcare System",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Pitavastatin Harms Bone Health in Postmenopausal Women—Statin Damage Data Buried in Academic Journals",
-      "summary": "Research documents that pitavastatin degrades bone mineral density and disrupts bone turnover markers in postmenopausal women, yet statin prescriptions continue unchallenged. The suppressed metabolic truth: statins weaken bones while pharma profits from fracture treatments.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Pharma Harm",
-      "topic": "Cardiovascular",
-      "suppression_score": 4,
-      "age": "3 days ago"
     }
   ]
 }
