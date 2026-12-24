@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-24T00:31:10.228Z",
+  "updated": "2026-12-24T06:31:23.624Z",
   "articles": [
+    {
+      "title": "FDA Concealed COVID Vaccine Heart Attack Signals Five Times Above Baseline — Senate Exposes Agency Suppression",
+      "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate interrogation that the agency ignored death reports and suppressed internal data-mining warnings of cardiac signals 5x normal in 2021. The agency's systematic failure to investigate adverse events represents regulatory capture and deliberate concealment of safety data from the public.",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
+      "date": "2026-12-19",
+      "pillar": "exposed",
+      "category": "FDA Capture / Vaccine Safety",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "5 days ago"
+    },
+    {
+      "title": "St. John's Episcopal Hospital Fires Doctor After 46 Pregnant Women — Mostly Black Teenagers — Given Drugs Without Consent in Unauthorized Study",
+      "summary": "New York regulators investigated St. John's Episcopal Hospital for administering three medications (steroid, muscle relaxant, barbiturate) to 46 pregnant patients without informed consent or risk disclosure. 44 victims were Black and the youngest was 14 years old — a systematic violation of medical ethics targeting vulnerable populations.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
+      "date": "2026-12-16",
+      "pillar": "exposed",
+      "category": "Medical Ethics / Institutional Abuse",
+      "topic": "Obstetrics / Informed Consent",
+      "suppression_score": 5,
+      "age": "8 days ago"
+    },
+    {
+      "title": "ACCV Leadership Reconstituted — Palevsky Elevated as Vice Chair Signals Shift Away from Pharma-Captured Vaccine Panel",
+      "summary": "The Advisory Commission on Childhood Vaccines elected new leadership with Dr. Lawrence Palevsky, a known vaccine safety skeptic, as vice chair. This reconstitution raises critical questions about the compensation program's independence from industry and signals potential accountability for decades of suppressed adverse event data.",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
+      "date": "2026-12-22",
+      "pillar": "uncaged",
+      "category": "Vaccine Safety / Regulatory Reform",
+      "topic": "Vaccines",
+      "suppression_score": 4,
+      "age": "2 days ago"
+    },
+    {
+      "title": "Pitavastatin Linked to Bone Density Loss in Postmenopausal Women — Statin Harm Research Finally Published",
+      "summary": "New research documents that pitavastatin, a commonly prescribed statin, causes bone turnover disruption and reduced bone mineral density in postmenopausal women. This finding contradicts decades of suppressed evidence about statin-induced skeletal fragility, a known adverse effect buried by industry and regulatory silence.",
+      "source": "Plos.org",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Nutrition Science / Pharma Harm",
+      "topic": "Cardiovascular / Bone Health",
+      "suppression_score": 4,
+      "age": "23 days ago"
+    },
+    {
+      "title": "Ketamine's Real Mechanism of Action Decoded — Psychiatric Establishment's Black-Box Drug Loses Its Mystery",
+      "summary": "Computational modeling reveals ketamine's precise pharmacodynamics in brain networks, challenging psychiatric medicine's decades-long use of the drug without full mechanistic understanding. This research demonstrates how psychiatric medications are deployed and studied without adequate transparency, enabling overuse and adverse event concealment.",
+      "source": "Plos.org",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Psychiatry / Drug Mechanism",
+      "topic": "Mental Health",
+      "suppression_score": 3,
+      "age": "23 days ago"
+    },
+    {
+      "title": "Theranos Fraud Architect Elizabeth Holmes Files Prison Release Motion — Billion-Dollar Blood Test Deception Demands Accountability Reckoning",
+      "summary": "Elizabeth Holmes, convicted of defrauding investors with fraudulent blood-testing technology, is attempting to escape prison, exposing the systematic failures of medical device oversight and FDA approvals. Her case exemplifies how biotech fraud infiltrates mainstream medicine while regulators remain asleep.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
+      "date": "2026-12-18",
+      "pillar": "exposed",
+      "category": "Pharma Fraud / FDA Capture",
+      "topic": "Medical Devices",
+      "suppression_score": 3,
+      "age": "6 days ago"
+    },
+    {
+      "title": "ALDH18A1 Promotes Ewing Sarcoma Through Metabolic Pathways — Alternative Oncology Mechanism Breaks Pharma's Mutation-Only Dogma",
+      "summary": "Research identifies ALDH18A1-mediated metabolic signaling as a driver of Ewing sarcoma, suggesting cancer progression depends on metabolic dysfunction suppressed from mainstream oncology. This metabolic theory challenges the reductionist mutation-centered model and demands re-evaluation of dietary and metabolic interventions in cancer treatment.",
+      "source": "Plos.org",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364155",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Metabolic Research / Oncology",
+      "topic": "Oncology",
+      "suppression_score": 2,
+      "age": "23 days ago"
+    },
+    {
+      "title": "HIV-Infected Adults on Antiretroviral Therapy Show Accelerated Cardiometabolic Disease — Drug-Induced Metabolic Dysfunction Ignored by Guidelines",
+      "summary": "Research documents that antiretroviral therapy exposure drives cardiometabolic disease in HIV patients, yet standard treatment protocols suppress discussion of metabolic alternatives and lifestyle intervention efficacy. This represents regulatory silence on iatrogenic disease creation through pharmaceutical dependency.",
+      "source": "Plos.org",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364568",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Pharma Harm / Metabolic Research",
+      "topic": "Infectious Disease / Cardiovascular",
+      "suppression_score": 2,
+      "age": "23 days ago"
+    },
     {
       "title": "FDA Concealed COVID Vaccine Safety Signals While Public Remained Uninformed",
       "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate questioning that the agency failed to investigate every death reported post-vaccination and suppressed internal warnings of heart attack signals exceeding baseline by 5x in 2021. This deliberate non-investigation of safety data represents systematic institutional suppression affecting millions.",
@@ -264,102 +360,6 @@
       "topic": "Cardiovascular",
       "suppression_score": 4,
       "age": "3 days ago"
-    },
-    {
-      "title": "Fauci's Lost Credibility—The Scandal That Destroyed Trust in Science Itself",
-      "summary": "Beyond specific crimes, Fauci's tenure represents the systematic weaponization of science for political control. The accumulated evidence of messaging manipulation, record destruction, and narrative enforcement has exhausted institutional credibility and vindicated every dissenting scientist the establishment silenced.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
-      "date": "2026-12-19",
-      "pillar": "uncaged",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "NHS Grampian Cover-Up: Three More Deaths After Scandal Report Hidden—Institutional Corruption Kills Patients",
-      "summary": "A scandal-hit NHS hospital suppressed an internal report documenting 19 avoidable deaths, then allowed three more patients to die needlessly after the report was finally handed over. Institutional cover-up and regulatory capture enable systemic patient harm under the guise of public health.",
-      "source": "Daily Mail",
-      "url": "https://www.dailymail.com/news/article-16375195/Why-patients-allowed-die-Three-deaths-NHS-Grampian-report-handed-MSPs-told.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Medical Censorship",
-      "topic": "Healthcare System",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages—Records Deletion Investigation Intensifies",
-      "summary": "The Senate Homeland Security Committee released over 1,000 pages of Patricia Conrad's messages while probing possible deletion of federal records under Fauci's watch. The document dump signals serious congressional scrutiny of NIH record-keeping practices and potential obstruction.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": "2 days ago"
-    },
-    {
-      "title": "AI Audit Flags 10,000+ Peer-Reviewed Papers as Fraudulent—Scientific Establishment's Credibility Crisis Exposed",
-      "summary": "Machine-learning audits have identified over 10,000 published peer-reviewed papers containing fabricated, fraudulent, or AI-generated data. The scale of fraud in the published record reveals systemic failures in peer review and institutional oversight—the gatekeepers of 'approved science' have lost control.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-18-ai-now-exposing-shocking-level-of-fraud.html",
-      "date": "2026-12-18",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "Oncology",
-      "suppression_score": 5,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Senate Investigation: FDA Knew of COVID Vaccine Safety Signals—Agency Suppressed Warnings, Skipped Death Investigations",
-      "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate interrogation that the agency failed to investigate every death reported post-vaccination. Internal FDA data-mining experts flagged heart-attack signals five times baseline in 2021—warnings the agency buried rather than acted on.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Vaccine adverse events, VAERS, suppressed safety data",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "2 days ago"
-    },
-    {
-      "title": "NYC Doctor Ran Unauthorized Pharma Trials on Pregnant Women—Minorities, Non-English Speakers Treated as 'Guinea Pigs'",
-      "summary": "A Manhattan physician allegedly conducted undisclosed drug studies on dozens of pregnant patients—predominantly women of color, non-English speakers, and those with mental illness—without informed consent or safety disclosure for fetuses. Classic institutional exploitation masked by medical authority.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Medical censorship, doctor license revocation for dissent",
-      "topic": "Neurology",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "UnitedHealth Walks From Medicare Fraud Without Paying—While Kaiser Paid $556M, Aetna $118M",
-      "summary": "A federal judge dismissed a long-running Medicare fraud lawsuit against UnitedHealth with prejudice and zero penalty, while competitors Kaiser and Aetna paid hundreds of millions for similar violations. Selective enforcement reveals a two-tier system protecting corporate pharma interests.",
-      "source": "Zero Hedge",
-      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Cardiovascular",
-      "suppression_score": 4,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Fauci's Lost Trust in Science—The Real Scandal After Epic Fall From Power",
-      "summary": "As Fauci's dominance over the news cycle crumbles, the deeper damage emerges: institutional trust in science itself has been spent and weaponized. Rebuilding credibility will require reckoning with how captured institutions prioritized narrative control over truth.",
-      "source": "American Thinker",
-      "url": "https://www.americanthinker.com/blog/2026/12/forget-bellissima-s-feet-fauci-s-real-scandal-is-lost-trust-in-science/",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Fauci",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": "2 days ago"
     }
   ]
 }
