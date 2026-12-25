@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-25T12:31:21.869Z",
+  "updated": "2026-12-25T18:31:13.954Z",
   "articles": [
+    {
+      "title": "Galleri Blood Test: Manufacturing Disease Through Early Detection Hype",
+      "summary": "Alan Cassels exposes how multi-cancer screening tests like Galleri convert healthy people into cancer patients through aggressive marketing and overdiagnosis, driving unnecessary interventions and profits for GRAIL/Illumina while masking poor clinical utility.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2024-12-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "754 days ago"
+    },
+    {
+      "title": "Pregnancy and mRNA COVID-19 Vaccines: Six Years of Missing Safety Evidence Buried",
+      "summary": "Critical analysis reveals FDA and manufacturers withheld adequate pregnancy safety trials for mRNA vaccines, exposing pregnant women to inadequately studied drugs while regulatory agencies stonewalled transparency and adverse event correlation.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/pregnancy-and-mrna-covid-19-vaccines-six-years-later-who-answers-for-the-missing-safety-evidence-4169c127",
+      "date": "2024-12-01",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "754 days ago"
+    },
+    {
+      "title": "Three Neurological Disorders After Moderna: British Physicians Document Causal Pattern Regulators Ignore",
+      "summary": "British clinicians identify temporal clustering of neurological pathology—transverse myelitis, Guillain-Barré, and acute disseminated encephalomyelitis—following Moderna vaccination, while VAERS signals and medical literature remain systematically minimized by health authorities.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/three-neurological-disorders-following-moderna-covid-19-vaccination-british-physicians-identify-possible-causal-associations-73f51cf2",
+      "date": "2024-12-01",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "Neurology",
+      "suppression_score": 5,
+      "age": "754 days ago"
+    },
+    {
+      "title": "Angela Rasmussen Firing: Academic Censorship When Scientists Challenge Approved Narratives",
+      "summary": "The termination of virologist Angela Rasmussen exemplifies institutional retaliation against scientists who deviate from consensus positions, chilling independent inquiry and demonstrating how academic freedom dies behind HR departments and institutional fear.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/when-scientists-become-activists-the-firing-of-angela-rasmussen-and-the-battle-over-scientific-truth-bfac4e58",
+      "date": "2024-12-01",
+      "pillar": "uncaged",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "754 days ago"
+    },
+    {
+      "title": "RFK Jr. Advances Pesticide War Against Monsanto: Kennedy Weaponizes HHS Against Agrochemical Capture",
+      "summary": "Trump's appointment of RFK Jr. signals aggressive action against EPA/USDA regulatory capture by agricultural biotech, targeting glyphosate and neonicotinoid approvals suppressed by decades of pharma-model regulatory rot and corporate capture.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/trump-puts-big-agriculture-on-noticeor-does-he-kennedy-gains-ground-in-pesticide-policy-cb8d10b4",
+      "date": "2024-12-01",
+      "pillar": "uncaged",
+      "category": "RFK Jr. HHS Actions",
+      "topic": "Nutrition Science",
+      "suppression_score": 4,
+      "age": "754 days ago"
+    },
+    {
+      "title": "My 2021 Unpublished Op-Ed: Ralph Baric's CV and the USAID Censorship Infrastructure Exposed",
+      "summary": "Naomi Wolf documents systematic suppression of her investigative work on virologist Ralph Baric's gain-of-function research and institutional conflicts, revealing the USAID-coordinated state censorship apparatus that buried COVID origins inquiry and silenced dissent.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/my-2021-unpublished-op-ed-about-dr-ralph-barics-cv/",
+      "date": "2024-12-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "754 days ago"
+    },
+    {
+      "title": "What We Gained When So Much Was Lost: Hospital Doctor Exposes Pandemic Medicine's Institutional Betrayal",
+      "summary": "Critical care physician Joseph Varon documents how pandemic protocols destroyed medical autonomy and clinical judgment, forcing adherence to centralized mandates that contradicted bedside evidence while hostility from institutions and regulators neutered dissent.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost/",
+      "date": "2024-12-01",
+      "pillar": "exposed",
+      "category": "NIH Capture",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "754 days ago"
+    },
+    {
+      "title": "Childhood Obesity Explosion: Nutritional Guidelines Captured by Big Food While Population Sickens",
+      "summary": "Analysis reveals childhood obesity rates diverge sharply from adult trends, indicting decades of corn-syrup-saturated dietary guidelines captured by processed food industry and suppressed evidence on seed oil harm and metabolic disease causation.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/americas-childhood-obesity-crisis-adult-rates-may-be-falling.-children-tell-a-different-story-aa2b0126",
+      "date": "2024-12-01",
+      "pillar": "exposed",
+      "category": "Nutrition Science",
+      "topic": "Metabolic",
+      "suppression_score": 4,
+      "age": "754 days ago"
+    },
     {
       "title": "FDA Buried 25,000 Daily COVID Vaccine Injury Reports While Secretly Warning Against Child Vaccination",
       "summary": "Senate investigation exposes FDA knew of cardiac safety signals five times baseline in 2021 but suppressed warnings and failed to investigate thousands of reported deaths. Dr. Peter Marks admitted under nine hours of questioning the agency deliberately withheld data from public and healthcare providers.",
@@ -264,102 +360,6 @@
       "topic": "Medical Devices",
       "suppression_score": 3,
       "age": "6 days ago"
-    },
-    {
-      "title": "ALDH18A1 Promotes Ewing Sarcoma Through Metabolic Pathways — Alternative Oncology Mechanism Breaks Pharma's Mutation-Only Dogma",
-      "summary": "Research identifies ALDH18A1-mediated metabolic signaling as a driver of Ewing sarcoma, suggesting cancer progression depends on metabolic dysfunction suppressed from mainstream oncology. This metabolic theory challenges the reductionist mutation-centered model and demands re-evaluation of dietary and metabolic interventions in cancer treatment.",
-      "source": "Plos.org",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364155",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Metabolic Research / Oncology",
-      "topic": "Oncology",
-      "suppression_score": 2,
-      "age": "23 days ago"
-    },
-    {
-      "title": "HIV-Infected Adults on Antiretroviral Therapy Show Accelerated Cardiometabolic Disease — Drug-Induced Metabolic Dysfunction Ignored by Guidelines",
-      "summary": "Research documents that antiretroviral therapy exposure drives cardiometabolic disease in HIV patients, yet standard treatment protocols suppress discussion of metabolic alternatives and lifestyle intervention efficacy. This represents regulatory silence on iatrogenic disease creation through pharmaceutical dependency.",
-      "source": "Plos.org",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364568",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Pharma Harm / Metabolic Research",
-      "topic": "Infectious Disease / Cardiovascular",
-      "suppression_score": 2,
-      "age": "23 days ago"
-    },
-    {
-      "title": "FDA Concealed COVID Vaccine Safety Signals While Public Remained Uninformed",
-      "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate questioning that the agency failed to investigate every death reported post-vaccination and suppressed internal warnings of heart attack signals exceeding baseline by 5x in 2021. This deliberate non-investigation of safety data represents systematic institutional suppression affecting millions.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "FDA Capture",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Queens Hospital Weaponized Pregnant Women as Guinea Pigs: 46 Non-Consenting Patients, Predominantly Black Minorities",
-      "summary": "St. John's Episcopal Hospital administered steroids, muscle relaxants, and barbiturates to 46 pregnant patients without informed consent in an unauthorized study targeting low-income minorities and adolescents. The hospital fired the responsible doctor only after state investigators intervened, exposing systematic medical ethics violations.",
-      "source": "Associated Press / New York Post",
-      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Medical Ethics / Whistleblower",
-      "topic": "Psychiatric Medication Harm",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Theranos Fraud Exposed: Blood-Testing Lies That Duped Investors and Endangered Patients",
-      "summary": "Elizabeth Holmes' Theranos defrauded investors with fraudulent blood-testing technology claims, representing systemic failures in venture capital due diligence and regulatory oversight of medical innovation. Her motion to vacate conviction follows convictions on four counts of investor fraud with implications for how revolutionary medical claims are evaluated.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Medical Testing",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Reconstituted Federal Vaccine Panel Signals Shift: Palevsky Leadership Raises Questions on Compensation Program Integrity",
-      "summary": "The newly constituted Advisory Commission on Childhood Vaccines elected Dr. Lawrence Palevsky as vice chair, signaling potential scrutiny of the opaque vaccine compensation program. The election raises substantive questions about how injury claims have been adjudicated and what institutional changes may follow.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
-      "date": "2026-12-22",
-      "pillar": "uncaged",
-      "category": "Vaccine Adverse Events",
-      "topic": "Vaccine Safety",
-      "suppression_score": 3,
-      "age": "2 days ago"
-    },
-    {
-      "title": "Statin Effects on Bone: Pitavastatin Study Reveals Hidden Metabolic Tradeoffs in Postmenopausal Women",
-      "summary": "Research on pitavastatin's effects on bone markers and mineral density in postmenopausal women provides evidence of systemic metabolic tradeoffs from statin therapy that are rarely discussed in standard cardiovascular guidelines. This prospective study illuminates bone health consequences of cholesterol-lowering interventions routinely prescribed without full metabolic context.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Pharma Harm",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Ketamine's Antidepressant Mechanism Decoded: Computational Model Reveals Psychiatric Paradigm Shift Away from Conventional Pharmacology",
-      "summary": "Virtual Brain computational modeling demonstrates ketamine's rapid-acting antidepressant effects through dissociative mechanisms fundamentally distinct from approved psychiatric treatments, suggesting the conventional SSRi/antidepressant model may be incomplete. This research challenges the established neurotransmitter reductionism of psychiatric pharmacology.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Psychiatry",
-      "topic": "Mental Health",
-      "suppression_score": 2,
-      "age": "5 days ago"
     }
   ]
 }
