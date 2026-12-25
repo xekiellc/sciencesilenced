@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-25T06:31:30.579Z",
+  "updated": "2026-12-25T12:31:21.869Z",
   "articles": [
+    {
+      "title": "FDA Buried 25,000 Daily COVID Vaccine Injury Reports While Secretly Warning Against Child Vaccination",
+      "summary": "Senate investigation exposes FDA knew of cardiac safety signals five times baseline in 2021 but suppressed warnings and failed to investigate thousands of reported deaths. Dr. Peter Marks admitted under nine hours of questioning the agency deliberately withheld data from public and healthcare providers.",
+      "source": "Natural News / WND",
+      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
+      "date": "2026-12-19",
+      "pillar": "exposed",
+      "category": "FDA Capture",
+      "topic": "COVID-19 / Vaccine Safety",
+      "suppression_score": 5,
+      "age": "6 days ago"
+    },
+    {
+      "title": "NYC Hospital Conducted Unauthorized Drug Study on 46 Pregnant Patients—Mostly Black Women and Minors—Without Informed Consent",
+      "summary": "St. John's Episcopal Hospital administered steroids, muscle relaxants, and barbiturates to pregnant patients without consent as part of an unlicensed study. 44 of 46 patients were Black; youngest was 14. State launched criminal probe and hospital fired responsible physician.",
+      "source": "Associated Press / ABC News",
+      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
+      "date": "2026-12-21",
+      "pillar": "exposed",
+      "category": "Medical Ethics / FDA Oversight",
+      "topic": "Obstetrics / Informed Consent Violation",
+      "suppression_score": 4,
+      "age": "4 days ago"
+    },
+    {
+      "title": "Theranos Fraud: Blood-Testing Scam That Fooled Investors, Regulators, and Media Now Seeks Prison Release",
+      "summary": "Elizabeth Holmes' fraudulent blood-testing company Theranos defrauded investors with fake revolutionary technology, exposing systemic failures in FDA oversight, investor due diligence, and media scrutiny. Holmes now seeks sentence reduction five years post-conviction.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
+      "date": "2026-12-20",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Diagnostic / Regulatory Capture",
+      "suppression_score": 4,
+      "age": "5 days ago"
+    },
+    {
+      "title": "Reconstituted Federal Vaccine Advisory Commission Signals Major Shift: Independent Leadership Elected, Compensation Program Under Fire",
+      "summary": "ACCV elects independent leadership including vaccine-skeptical Dr. Lawrence Palevsky as vice chair, signaling institutional pushback against captured vaccine safety apparatus. Commission questions operations of federal compensation program that has historically minimized acknowledged injuries.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
+      "date": "2026-12-22",
+      "pillar": "uncaged",
+      "category": "Vaccine Safety / CDC Capture",
+      "topic": "COVID-19 / Institutional Reform",
+      "suppression_score": 4,
+      "age": "3 days ago"
+    },
+    {
+      "title": "Statins Linked to Bone Density Loss in Postmenopausal Women—Evidence Pharma Classes Downplay Metabolic Harms",
+      "summary": "Pitavastatin therapy shows adverse effects on bone mineral density and turnover markers in osteopenic/osteoporotic postmenopausal women, yet cardiovascular establishment continues promoting statins as metabolic panacea while suppressing research on skeletal consequences.",
+      "source": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
+      "date": "2026-12-15",
+      "pillar": "vindicated",
+      "category": "Nutrition Science / Pharma Harm",
+      "topic": "Cardiovascular / Metabolic",
+      "suppression_score": 3,
+      "age": "10 days ago"
+    },
+    {
+      "title": "Mitophagy Gene Networks Link Obesity and Hyperuricemia: Metabolic Alternative Theory Challenges Calorie-Counting Dogma",
+      "summary": "Integrative transcriptomic analysis reveals mitophagy dysfunction as common pathogenic pathway in obesity and hyperuricemia, supporting metabolic/mitochondrial theory of metabolic disease over conventional dietary guidelines that ignore cellular energy dynamics.",
+      "source": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
+      "date": "2026-12-10",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Obesity / Metabolic Syndrome",
+      "suppression_score": 2,
+      "age": "15 days ago"
+    },
+    {
+      "title": "Ketamine Pharmacodynamics Finally Decoded: Sub-Anesthetic Doses Show Rapid Antidepressant Effects Psychiatric Establishment Long Suppressed",
+      "summary": "Computational modeling reveals ketamine's rapid-acting antidepressant mechanisms at sub-anesthetic doses, validating alternative psychiatric paradigm psychiatry marginalized for decades in favor of SSRIs. Research suggests rethinking depression pathophysiology beyond monoamine hypothesis.",
+      "source": "PLOS Computational Biology",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
+      "date": "2026-12-18",
+      "pillar": "vindicated",
+      "category": "Psychiatry",
+      "topic": "Mental Health / Alternative Therapeutics",
+      "suppression_score": 3,
+      "age": "7 days ago"
+    },
+    {
+      "title": "Phage Therapy Saves Leg from Amputation When Pharma Antibiotics Fail—Suppressed Alternative Finally Breaks Through",
+      "summary": "Bacterial-killing virus therapy rescued infected knee replacement from amputation after antibiotic resistance rendered pharma standard-of-care useless. Phage therapy, long sidelined by Western medicine despite Eastern European success, demonstrates efficacy pharma industry has little incentive to develop.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
+      "date": "2026-12-23",
+      "pillar": "uncaged",
+      "category": "Suppressed Therapeutics",
+      "topic": "Infectious Disease / Alternative Medicine",
+      "suppression_score": 3,
+      "age": "2 days ago"
+    },
     {
       "title": "FDA Admits It Buried 25,000 Daily COVID Vaccine Injury Reports While Secretly Warning Against Child Vaccination",
       "summary": "Senate investigation exposes FDA vaccine chief Dr. Peter Marks confessing the agency ignored death reports post-COVID vaccination and suppressed internal data-mining warnings of heart attack signals five times baseline. Systematic concealment of adverse event signals from the public while selectively warning insiders represents regulatory capture at scale.",
@@ -264,102 +360,6 @@
       "topic": "Mental Health",
       "suppression_score": 2,
       "age": "5 days ago"
-    },
-    {
-      "title": "HIV Latency Research: Alternaria Metabolites Offer Alternative Pathway to Viral Eradication Outside Pharmaceutical Models",
-      "summary": "Network pharmacology and transcriptomic analysis identifies fungal metabolites as potential targets for reversing HIV latency—a natural approach bypassing conventional antiretroviral therapy limitations. This research suggests suppressed investigation into metabolic and natural compound approaches to persistent viral infection.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015034",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Virology",
-      "suppression_score": 2,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Biological Immortality: Negligible Senescence Organisms Challenge Aging-as-Inevitable Dogma",
-      "summary": "Research examining organisms exhibiting negligible senescence demonstrates that biological immortality, while not absolute, remains achievable under specific conditions—challenging the institutionalized narrative that aging is immutable. This work suggests longevity science funded outside conventional gerontology frameworks has identified mechanisms mainstream medicine dismisses.",
-      "source": "Life Sciences World",
-      "url": "https://www.lifesciencesworld.com/can-anything-live-forever/",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Longevity",
-      "topic": "Aging",
-      "suppression_score": 2,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Senate Releases 1,000+ Pages of Fauci Aide Messages: Federal Records Destruction Investigation Widens",
-      "summary": "Senate Homeland Security Committee published over 1,000 pages of Patricia Conrad's messages while probing potential erasure of NIH records under Fauci's watch. The investigation suggests systematic document destruction at the highest levels of the agency, with no criminal accountability to date.",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Fauci",
-      "topic": "NIH Capture / Record Destruction",
-      "suppression_score": 5,
-      "age": "4 days ago"
-    },
-    {
-      "title": "NYC Hospital Fires Doctor After Prescribing Unapproved Drugs to 46 Pregnant Patients Without Consent — Mostly Black Women and Minors",
-      "summary": "St. John's Episcopal Hospital terminated a physician who administered medications to pregnant patients—44 of 46 were Black, youngest was 14—without informed consent or risk disclosure. Victims were predominantly low-income, non-English speakers, and those with mental health histories, treated as guinea pigs in an unlicensed study.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Whistleblower",
-      "topic": "Obstetrics / Reproductive Rights",
-      "suppression_score": 5,
-      "age": "7 days ago"
-    },
-    {
-      "title": "FDA Buried COVID Vaccine Safety Signals: Cardiac Warnings Five Times Normal Ignored While Agency Skipped Death Investigations",
-      "summary": "Senate investigation reveals FDA vaccine chief Dr. Peter Marks admitted the agency failed to investigate deaths reported post-vaccination and suppressed internal data-mining warnings of heart attack signals 5x baseline from 2021 onward. Systematic safety signal suppression at the federal level.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events",
-      "topic": "COVID / Cardiology",
-      "suppression_score": 5,
-      "age": "4 days ago"
-    },
-    {
-      "title": "UnitedHealth Escapes Medicare Fraud Accountability While Kaiser, Aetna Pay Hundreds of Millions — Justice System Breaks Down",
-      "summary": "Kaiser settled for $556M, Aetna for $118M in Medicare fraud cases, yet UnitedHealth walked away without penalty on identical charges. Federal court dismissal exposes selective prosecution and pharmaceutical-insurance industry capture of enforcement mechanisms.",
-      "source": "Zero Hedge",
-      "url": "https://www.zerohedge.com/medical/kaiser-paid-556mn-aetna-118mn-unitedhealth-walks-medicare-fraud-charge-without-paying-dime",
-      "date": "2026-12-14",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Healthcare Fraud / Regulatory Capture",
-      "suppression_score": 4,
-      "age": "9 days ago"
-    },
-    {
-      "title": "Statins Linked to Bone Density Loss in Postmenopausal Women: Suppressed Adverse Effect Hidden in Clinical Data",
-      "summary": "PLOS study documents pitavastatin association with compromised bone mineral density and altered bone turnover markers in postmenopausal women, an iatrogenic harm pattern systematically downplayed in pharma-sponsored literature and clinical practice guidelines favoring statin ubiquity.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
-      "date": "2026-12-19",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Pharma Fraud",
-      "topic": "Cardiovascular / Orthopedics",
-      "suppression_score": 4,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Theranos Founder Elizabeth Holmes Demands Prison Release: Biotech Fraud Case Exposes FDA/NIH Approval Theater",
-      "summary": "Elizabeth Holmes filed motion to overturn fraud conviction for Theranos's fraudulent blood-testing technology. Case exemplifies how regulatory agencies failed pre-market oversight, and how venture capital and media hype can bypass scientific scrutiny—pattern replicated across pharma and biotech.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Regulatory Capture",
-      "suppression_score": 3,
-      "age": "4 days ago"
     }
   ]
 }
