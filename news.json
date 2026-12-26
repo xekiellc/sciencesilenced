@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-26T12:31:22.996Z",
+  "updated": "2026-12-26T18:31:22.683Z",
   "articles": [
+    {
+      "title": "FDA Admits It Never Investigated Most COVID Vaccine Deaths—25,000 Injury Reports Hidden Daily",
+      "summary": "FDA vaccine chief Dr. Peter Marks confessed under Senate questioning that the agency systematically failed to investigate death reports following COVID-19 vaccines. Internal FDA data-mining experts flagged heart attack signals five times baseline in 2021—warnings the agency suppressed rather than investigated.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
+      "date": "2026-12-19",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events / FDA Corruption",
+      "topic": "COVID-19 / Vaccine Safety",
+      "suppression_score": 5,
+      "age": "7 days ago"
+    },
+    {
+      "title": "Queens Hospital Fires Doctor After Administering Steroids, Muscle Relaxants, Barbiturates to 46 Pregnant Women Without Consent",
+      "summary": "St. John's Episcopal Hospital in Queens conducted an unauthorized drug regimen on 46 pregnant patients—44 of them Black, one only 14 years old—without informed consent or risk disclosure. State health inspectors launched a criminal investigation after the scheme was discovered; a physician was terminated.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
+      "date": "2026-12-21",
+      "pillar": "exposed",
+      "category": "Medical Censorship / Informed Consent Violation",
+      "topic": "Obstetrics / Ethics",
+      "suppression_score": 5,
+      "age": "5 days ago"
+    },
+    {
+      "title": "Reconstituted Federal Vaccine Panel Elects New Leadership—Questions Loom Over Compensation Program Transparency",
+      "summary": "The Advisory Commission on Childhood Vaccines (ACCV), newly reconstituted, elected Theresa Wrangham as chair and Dr. Lawrence Palevsky as vice chair. The session raised critical questions about how the government's vaccine injury compensation program actually operates and what data remains hidden.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
+      "date": "2026-12-22",
+      "pillar": "uncaged",
+      "category": "Vaccine Adverse Events / RFK Jr. HHS Actions",
+      "topic": "Vaccine Safety / Compensation",
+      "suppression_score": 4,
+      "age": "4 days ago"
+    },
+    {
+      "title": "Phage Therapy Saves Man's Leg After Antibiotics Fail—Experimental Treatment Proves Efficacy Against Resistant Infection",
+      "summary": "When conventional antibiotics failed to stop a life-threatening knee replacement infection, experimental bacteriophage therapy—using viruses to kill bacteria—rescued Dale Rieck's leg from amputation. The case exemplifies how alternative microbial approaches work when pharma's standard arsenal fails.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
+      "date": "2026-12-23",
+      "pillar": "vindicated",
+      "category": "Alternative / Metabolic Research",
+      "topic": "Infectious Disease / Treatment Innovation",
+      "suppression_score": 2,
+      "age": "3 days ago"
+    },
+    {
+      "title": "Computational Modeling Reveals Ketamine's Rapid Antidepressant Mechanism—Psychiatric Paradigm Shift Underway",
+      "summary": "Researchers using The Virtual Brain computational framework decoded how sub-anesthetic ketamine doses produce rapid-acting antidepressant and anxiolytic effects—validating mechanisms dismissed by conventional psychiatry and opening pathways beyond SSRIs the pharma cartel has pushed for decades.",
+      "source": "PLOS Computational Biology",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
+      "date": "2026-12-21",
+      "pillar": "vindicated",
+      "category": "Psychiatry / Replication Crisis",
+      "topic": "Mental Health / Psychopharmacology",
+      "suppression_score": 3,
+      "age": "5 days ago"
+    },
+    {
+      "title": "Mitophagy Genes Link Hyperuricemia and Obesity—Metabolic Disease Roots Lie in Cellular Dysfunction, Not Moral Failure",
+      "summary": "Integrative transcriptomic and proteomic analysis identifies mitophagy-related genes as central to both hyperuricemia and obesity, grounding these complex metabolic disorders in cellular biology rather than the calorie-counting dogma pharma and dietetics have weaponized to sell drugs and blame patients.",
+      "source": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
+      "date": "2026-12-21",
+      "pillar": "vindicated",
+      "category": "Metabolic Research / Nutrition Science",
+      "topic": "Metabolic Disorders / Obesity",
+      "suppression_score": 3,
+      "age": "5 days ago"
+    },
+    {
+      "title": "Galleri Blood Test: Medicalizing the Healthy—How Early Cancer Detection Becomes Profiteering Disease Expansion",
+      "summary": "Alan Cassels exposes how multi-cancer blood tests like Galleri weaponize fear and medical authority to convert asymptomatic people into cancer patients, driving unnecessary screening, biopsies, and interventions. The apparatus transforms risk into disease and profit.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2026-12-21",
+      "pillar": "exposed",
+      "category": "Pharma Fraud / Replication Crisis",
+      "topic": "Oncology / Overdiagnosis",
+      "suppression_score": 4,
+      "age": "5 days ago"
+    },
+    {
+      "title": "HIV Latency Research Reveals Fungal Metabolites May Reverse Viral Dormancy—Overlooked Natural Compounds Challenge Antiretroviral Monopoly",
+      "summary": "Network pharmacology and transcriptomic meta-analysis identify Alternaria alternata metabolites as candidates for reversing HIV latency—a pathway conventional virology has ignored, suggesting natural compounds could address viral reservoir persistence that current antiretroviral regimens cannot solve.",
+      "source": "PLOS Computational Biology",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015034",
+      "date": "2026-12-21",
+      "pillar": "suppressed",
+      "category": "Metabolic Research / Alternative Approaches",
+      "topic": "Virology / HIV",
+      "suppression_score": 4,
+      "age": "5 days ago"
+    },
     {
       "title": "FDA Buried COVID Vaccine Safety Signals — Internal Experts Warned of Heart Attack Spike 5X Normal, Agency Ignored",
       "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate questioning that the agency failed to investigate every death reported post-vaccination. Internal FDA data-mining experts flagged cardiac signals exceeding baseline by over 500% in 2021—warnings the agency suppressed rather than acted upon.",
@@ -264,102 +360,6 @@
       "topic": "Obesity / Metabolism",
       "suppression_score": 2,
       "age": "5 days ago"
-    },
-    {
-      "title": "Ketamine's Antidepressant Mechanism Decoded: Computational Neuroscience Vindicated as Superior Alternative to SSRIs Emerges",
-      "summary": "Virtual Brain computational modeling clarifies ketamine's rapid-acting anxiolytic and antidepressant pharmacodynamics at sub-anesthetic doses, validating alternative psychiatric mechanisms long dismissed by SSRI-dependent psychiatric establishment. Suggests decades of SSRI dominance obscured superior rapid-acting options.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-15",
-      "pillar": "vindicated",
-      "category": "Psychiatry / Alternative Treatment",
-      "topic": "Mental Health / Psychopharmacology",
-      "suppression_score": 3,
-      "age": "10 days ago"
-    },
-    {
-      "title": "Phage Therapy Saves Leg from Amputation After Pharma Antibiotics Fail: Nature's Solution Vindicated Against Institutional Resistance",
-      "summary": "Experimental bacteriophage therapy rescued patient Dale Rieck from amputation when pharmaceutical antibiotics proved worthless against resistant knee replacement infection. Demonstrates how alternative antimicrobial approaches remain marginalized despite clinical efficacy, reserved only for failed-last-resort cases.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
-      "date": "2026-12-23",
-      "pillar": "vindicated",
-      "category": "Uncaged / Alternative Medicine",
-      "topic": "Infectious Disease / Orthopedics",
-      "suppression_score": 2,
-      "age": "2 days ago"
-    },
-    {
-      "title": "FDA Concealed COVID Vaccine Heart Attack Signals Five Times Above Baseline — Senate Exposes Agency Suppression",
-      "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate interrogation that the agency ignored death reports and suppressed internal data-mining warnings of cardiac signals 5x normal in 2021. The agency's systematic failure to investigate adverse events represents regulatory capture and deliberate concealment of safety data from the public.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "FDA Capture / Vaccine Safety",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "St. John's Episcopal Hospital Fires Doctor After 46 Pregnant Women — Mostly Black Teenagers — Given Drugs Without Consent in Unauthorized Study",
-      "summary": "New York regulators investigated St. John's Episcopal Hospital for administering three medications (steroid, muscle relaxant, barbiturate) to 46 pregnant patients without informed consent or risk disclosure. 44 victims were Black and the youngest was 14 years old — a systematic violation of medical ethics targeting vulnerable populations.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
-      "date": "2026-12-16",
-      "pillar": "exposed",
-      "category": "Medical Ethics / Institutional Abuse",
-      "topic": "Obstetrics / Informed Consent",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "ACCV Leadership Reconstituted — Palevsky Elevated as Vice Chair Signals Shift Away from Pharma-Captured Vaccine Panel",
-      "summary": "The Advisory Commission on Childhood Vaccines elected new leadership with Dr. Lawrence Palevsky, a known vaccine safety skeptic, as vice chair. This reconstitution raises critical questions about the compensation program's independence from industry and signals potential accountability for decades of suppressed adverse event data.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
-      "date": "2026-12-22",
-      "pillar": "uncaged",
-      "category": "Vaccine Safety / Regulatory Reform",
-      "topic": "Vaccines",
-      "suppression_score": 4,
-      "age": "2 days ago"
-    },
-    {
-      "title": "Pitavastatin Linked to Bone Density Loss in Postmenopausal Women — Statin Harm Research Finally Published",
-      "summary": "New research documents that pitavastatin, a commonly prescribed statin, causes bone turnover disruption and reduced bone mineral density in postmenopausal women. This finding contradicts decades of suppressed evidence about statin-induced skeletal fragility, a known adverse effect buried by industry and regulatory silence.",
-      "source": "Plos.org",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Pharma Harm",
-      "topic": "Cardiovascular / Bone Health",
-      "suppression_score": 4,
-      "age": "23 days ago"
-    },
-    {
-      "title": "Ketamine's Real Mechanism of Action Decoded — Psychiatric Establishment's Black-Box Drug Loses Its Mystery",
-      "summary": "Computational modeling reveals ketamine's precise pharmacodynamics in brain networks, challenging psychiatric medicine's decades-long use of the drug without full mechanistic understanding. This research demonstrates how psychiatric medications are deployed and studied without adequate transparency, enabling overuse and adverse event concealment.",
-      "source": "Plos.org",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Psychiatry / Drug Mechanism",
-      "topic": "Mental Health",
-      "suppression_score": 3,
-      "age": "23 days ago"
-    },
-    {
-      "title": "Theranos Fraud Architect Elizabeth Holmes Files Prison Release Motion — Billion-Dollar Blood Test Deception Demands Accountability Reckoning",
-      "summary": "Elizabeth Holmes, convicted of defrauding investors with fraudulent blood-testing technology, is attempting to escape prison, exposing the systematic failures of medical device oversight and FDA approvals. Her case exemplifies how biotech fraud infiltrates mainstream medicine while regulators remain asleep.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
-      "date": "2026-12-18",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / FDA Capture",
-      "topic": "Medical Devices",
-      "suppression_score": 3,
-      "age": "6 days ago"
     }
   ]
 }
