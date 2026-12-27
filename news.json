@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-27T06:31:11.949Z",
+  "updated": "2026-12-27T12:31:15.695Z",
   "articles": [
+    {
+      "title": "\"Rare, Mild, and Transient\"? Journal Censors Evidence of Cardiac Injury After COVID Vaccination",
+      "summary": "Peer-reviewed journal Vaccine rejected a letter documenting heart injury cases post-vaccination, using the same dismissive language regulators deployed to suppress safety signals. The suppression of adverse event analysis prevents doctors and patients from accessing critical safety data buried in plain sight.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
+      "date": "2024",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Galleri Blood Test: How FDA-Approved Screening Turns Healthy People Into Cancer Patients",
+      "summary": "Multi-cancer detection test uses aggressive marketing and low positive predictive value to generate disease diagnoses in asymptomatic populations, expanding the \"disease\" category and enriching companies while subjecting patients to unnecessary interventions. Medical establishment suppresses discussion of overdiagnosis harms.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Wall Street Captures Clinical Trial Sites: Patient Safety Takes a Back Seat to Profit",
+      "summary": "Private equity and institutional investors are absorbing clinical research sites, creating systemic incentives to enroll and retain subjects over ensuring informed consent and monitoring adverse events. Regulators ignore the financial conflicts corrupting the data that approves drugs.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/wall-street-wants-your-clinical-trial-site.-but-whos-looking-after-the-patients-adc68d88",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Clinical Trials",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Diabetes Guidelines Contradict Evidence: How Pharma-Captured Guidelines Drive Unnecessary Drug Prescriptions",
+      "summary": "Three case studies show how clinical guideline committees adopt recommendations that exceed the evidence base, locking patients into expensive pharmaceutical regimens while natural metabolic interventions are downplayed. Financial conflicts of interest in guideline bodies go unexamined.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/when-diabetes-guidelines-outrun-the-evidence-three-cases-that-should-concern-every-doctor-and-patient-29b4a48d",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Metabolic Research",
+      "topic": "Endocrinology",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "43 RCTs Prove Exercise Rivals Drugs for Heart Failure—Yet Pharma Still Leads Treatment Protocols",
+      "summary": "Meta-analysis of randomized controlled trials demonstrates aerobic training produces equivalent or superior outcomes to pharmaceutical interventions in heart failure, yet exercise-first medicine remains marginalized by guidelines written by pharma-funded cardiologists.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/exercise-as-medicine-review-of-43-randomized-trials-finds-aerobic-training-improves-heart-failure-outcomes-062e02ac",
+      "date": "2024",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Cardiovascular",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Vitamin D Supplementation Benefits Systematically Downplayed While Pharma Solutions Dominate",
+      "summary": "Research documents substantial health gains from vitamin D supplementation across multiple disease categories, yet this low-cost, high-efficacy intervention remains marginalized in medical education and clinical practice dominated by patented pharmaceutical narratives.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/ronald_kostoff/benefits-of-vitamin-d-supplementation-582c307e",
+      "date": "2024",
+      "pillar": "vindicated",
+      "category": "Nutrition Science",
+      "topic": "Preventive Medicine",
+      "suppression_score": 3,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Dutch Study Links COVID Vaccination to Lower Excess Mortality in 3.8M Adults—But Media Silence Persists",
+      "summary": "Large population study from the Netherlands demonstrates inverse relationship between vaccination and excess mortality in elderly cohorts, contradicting early narrative claims and warranting serious epidemiological follow-up—yet mainstream outlets ignore findings that complicate the approved story.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/dutch-study-of-3.8-million-older-adults-links-covid-19-vaccination-to-lower-excess-mortalitybut-key-questions-remain-31f4e41e",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Medical Establishment Silence on Pandemic Coercion: One Doctor's Reckoning With Institutional Capture",
+      "summary": "Critical care physician documents how pandemic protocols fractured medical ethics and professional autonomy, with institutional hostility toward dissenting clinicians suppressing clinical judgment and evidence-based alternatives to mandated directives.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
     {
       "title": "New Blood Test Manufactured Diagnosis: How Galleri Turns Healthy People Into Cancer Patients",
       "summary": "Alan Cassels exposes the Galleri multi-cancer blood test as a screening industry cash grab that pathologizes asymptomatic individuals and drives unnecessary interventions. The test's clinical utility remains unproven while marketing hype drives mass medicalization and profits.",
@@ -264,102 +360,6 @@
       "topic": "Infectious Disease",
       "suppression_score": 3,
       "age": "3 days ago"
-    },
-    {
-      "title": "Mitophagy-Metabolic Gene Expression Uncovered in Hyperuricemia and Obesity — Mechanism-Driven Alternative to Pharma Treatment Paradigm",
-      "summary": "Transcriptomic analysis identifies mitophagy-related genes as central drivers of metabolic disease. Research pathway signals metabolic correction strategies opposed to symptom-suppression pharmacotherapy—mechanism-first science challenging lipid/calorie reductionist narratives.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
-      "date": "2026-12-21",
-      "pillar": "exposed",
-      "category": "Metabolic Research",
-      "topic": "Cardiovascular",
-      "suppression_score": 2,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Ketamine Psychopharmacology Decoded — Psychiatric Medicine Breaking Free From Reductionist Dogma via Computational Modeling",
-      "summary": "Virtual Brain computational modeling elucidates ketamine's rapid-acting antidepressant mechanism at sub-anesthetic doses, moving beyond black-box pharmacology. Research trajectory demonstrates how systems neuroscience challenges psychiatric medication overdiagnosis and reveals precision targets obscured by conventional psychiatry's diagnostic capture apparatus.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-18",
-      "pillar": "vindicated",
-      "category": "Psychiatry",
-      "topic": "Mental Health",
-      "suppression_score": 2,
-      "age": "8 days ago"
-    },
-    {
-      "title": "FDA Buried 25,000 Daily COVID Vaccine Injury Reports While Secretly Warning Against Child Vaccination",
-      "summary": "Senate investigation exposes FDA knew of cardiac safety signals five times baseline in 2021 but suppressed warnings and failed to investigate thousands of reported deaths. Dr. Peter Marks admitted under nine hours of questioning the agency deliberately withheld data from public and healthcare providers.",
-      "source": "Natural News / WND",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "FDA Capture",
-      "topic": "COVID-19 / Vaccine Safety",
-      "suppression_score": 5,
-      "age": "6 days ago"
-    },
-    {
-      "title": "NYC Hospital Conducted Unauthorized Drug Study on 46 Pregnant Patients—Mostly Black Women and Minors—Without Informed Consent",
-      "summary": "St. John's Episcopal Hospital administered steroids, muscle relaxants, and barbiturates to pregnant patients without consent as part of an unlicensed study. 44 of 46 patients were Black; youngest was 14. State launched criminal probe and hospital fired responsible physician.",
-      "source": "Associated Press / ABC News",
-      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
-      "date": "2026-12-21",
-      "pillar": "exposed",
-      "category": "Medical Ethics / FDA Oversight",
-      "topic": "Obstetrics / Informed Consent Violation",
-      "suppression_score": 4,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Theranos Fraud: Blood-Testing Scam That Fooled Investors, Regulators, and Media Now Seeks Prison Release",
-      "summary": "Elizabeth Holmes' fraudulent blood-testing company Theranos defrauded investors with fake revolutionary technology, exposing systemic failures in FDA oversight, investor due diligence, and media scrutiny. Holmes now seeks sentence reduction five years post-conviction.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
-      "date": "2026-12-20",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Diagnostic / Regulatory Capture",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Reconstituted Federal Vaccine Advisory Commission Signals Major Shift: Independent Leadership Elected, Compensation Program Under Fire",
-      "summary": "ACCV elects independent leadership including vaccine-skeptical Dr. Lawrence Palevsky as vice chair, signaling institutional pushback against captured vaccine safety apparatus. Commission questions operations of federal compensation program that has historically minimized acknowledged injuries.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
-      "date": "2026-12-22",
-      "pillar": "uncaged",
-      "category": "Vaccine Safety / CDC Capture",
-      "topic": "COVID-19 / Institutional Reform",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Statins Linked to Bone Density Loss in Postmenopausal Women—Evidence Pharma Classes Downplay Metabolic Harms",
-      "summary": "Pitavastatin therapy shows adverse effects on bone mineral density and turnover markers in osteopenic/osteoporotic postmenopausal women, yet cardiovascular establishment continues promoting statins as metabolic panacea while suppressing research on skeletal consequences.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
-      "date": "2026-12-15",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Pharma Harm",
-      "topic": "Cardiovascular / Metabolic",
-      "suppression_score": 3,
-      "age": "10 days ago"
-    },
-    {
-      "title": "Mitophagy Gene Networks Link Obesity and Hyperuricemia: Metabolic Alternative Theory Challenges Calorie-Counting Dogma",
-      "summary": "Integrative transcriptomic analysis reveals mitophagy dysfunction as common pathogenic pathway in obesity and hyperuricemia, supporting metabolic/mitochondrial theory of metabolic disease over conventional dietary guidelines that ignore cellular energy dynamics.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
-      "date": "2026-12-10",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Obesity / Metabolic Syndrome",
-      "suppression_score": 2,
-      "age": "15 days ago"
     }
   ]
 }
