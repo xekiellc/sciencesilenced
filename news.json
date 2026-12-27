@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-26T18:31:22.683Z",
+  "updated": "2026-12-27T00:31:07.726Z",
   "articles": [
+    {
+      "title": "Blood Test Bonanza: How Galleri Turns Healthy People Into Cancer Patients",
+      "summary": "Alan Cassels exposes how aggressive marketing of multi-cancer screening blood tests pathologizes healthy people, inflating cancer incidence through overdiagnosis without proven mortality benefit. The medical establishment profits from fear while patients face unnecessary biopsies and psychological harm.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Unpublished and Buried: Naomi Wolf's Censored Analysis of Dr. Ralph Baric's COVID Origins Work",
+      "summary": "Naomi Wolf's 2021 op-ed questioning Baric's CV and research trajectory—critical to COVID origins accountability—was systematically suppressed. The piece exposes state-level censorship infrastructure working to shield gain-of-function research architects from scrutiny.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/my-2021-unpublished-op-ed-about-dr-ralph-barics-cv/",
+      "date": "2024",
+      "pillar": "suppressed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "mRNA Vaccine Lipid Scandal: Vein-Destroying Compound Linked to Cardiac Injury—Safety Data Buried",
+      "summary": "Investigation into ionizable lipids in mRNA vaccines reveals a historically cardiotoxic compound raising red flags for myocarditis and thrombosis. Regulatory agencies downplayed safety signals while manufacturers withheld comparative toxicology data.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/an-mrna-vaccine-lipid-under-scrutiny-could-a-historically-used-vein-destroying-compound-help-explain-cardiac-injury-ab9fe873",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Broken Compensation System: COVID Vaccine Injury Claims Buried in Failed Legal Framework",
+      "summary": "Legal analysis reveals the vaccine injury compensation system is structurally designed to deny claims and protect manufacturers. Thousands of documented injuries remain uncompensated while Congress ignores calls for reform.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/covid-19-vaccine-injury-compensation-legal-paper-calls-on-congress-to-fix-a-failing-system-796b6769",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Angela Rasmussen Firing: When Scientists Become Activists—and Dissent Gets You Silenced",
+      "summary": "The termination of virologist Angela Rasmussen for public statements challenging consensus narratives demonstrates institutional censorship of independent scientific voices. Career destruction becomes the cost of questioning approved positions.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/when-scientists-become-activists-the-firing-of-angela-rasmussen-and-the-battle-over-scientific-truth-bfac4e58",
+      "date": "2024",
+      "pillar": "suppressed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Healthcare AI's Phantom Evidence Gap: Technology Deployed Without Clinical Proof",
+      "summary": "AI systems are racing into clinical practice with zero rigorous validation, mirroring pharma's playbook of approval-first-evidence-later. Regulatory capture allows vendors to bypass replication standards applied to traditional medicine.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/healthcare-ais-evidence-gap-the-technology-is-racing-ahead.-where-is-the-proof-f7875cb3",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Cardiology",
+      "suppression_score": 3,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Pandemic Medicine's Reckoning: How Hospitals Lost Their Healing Mission",
+      "summary": "Dr. Joseph Varon documents how institutional hostility, protocol coercion, and suppression of clinical judgment transformed hospitals during COVID. Physicians faced license threats for questioning central authority—the death of medical autonomy.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost/",
+      "date": "2024",
+      "pillar": "vindicated",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1091 days ago"
+    },
+    {
+      "title": "Vitamin D Deficiency Epidemic: Why Supplementation Benefits Are Systematically Downplayed",
+      "summary": "Research by Ronald Kostoff on vitamin D supplementation benefits remains marginalized in mainstream medicine despite robust mechanistic evidence. Nutrition science suppression keeps populations deficient and dependent on pharmaceutical interventions.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/ronald_kostoff/benefits-of-vitamin-d-supplementation-582c307e",
+      "date": "2024",
+      "pillar": "suppressed",
+      "category": "Nutrition Science",
+      "topic": "Metabolic Health",
+      "suppression_score": 3,
+      "age": "1091 days ago"
+    },
     {
       "title": "FDA Admits It Never Investigated Most COVID Vaccine Deaths—25,000 Injury Reports Hidden Daily",
       "summary": "FDA vaccine chief Dr. Peter Marks confessed under Senate questioning that the agency systematically failed to investigate death reports following COVID-19 vaccines. Internal FDA data-mining experts flagged heart attack signals five times baseline in 2021—warnings the agency suppressed rather than investigated.",
@@ -264,102 +360,6 @@
       "topic": "Obesity / Metabolic Syndrome",
       "suppression_score": 2,
       "age": "15 days ago"
-    },
-    {
-      "title": "Ketamine Pharmacodynamics Finally Decoded: Sub-Anesthetic Doses Show Rapid Antidepressant Effects Psychiatric Establishment Long Suppressed",
-      "summary": "Computational modeling reveals ketamine's rapid-acting antidepressant mechanisms at sub-anesthetic doses, validating alternative psychiatric paradigm psychiatry marginalized for decades in favor of SSRIs. Research suggests rethinking depression pathophysiology beyond monoamine hypothesis.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-18",
-      "pillar": "vindicated",
-      "category": "Psychiatry",
-      "topic": "Mental Health / Alternative Therapeutics",
-      "suppression_score": 3,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Phage Therapy Saves Leg from Amputation When Pharma Antibiotics Fail—Suppressed Alternative Finally Breaks Through",
-      "summary": "Bacterial-killing virus therapy rescued infected knee replacement from amputation after antibiotic resistance rendered pharma standard-of-care useless. Phage therapy, long sidelined by Western medicine despite Eastern European success, demonstrates efficacy pharma industry has little incentive to develop.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
-      "date": "2026-12-23",
-      "pillar": "uncaged",
-      "category": "Suppressed Therapeutics",
-      "topic": "Infectious Disease / Alternative Medicine",
-      "suppression_score": 3,
-      "age": "2 days ago"
-    },
-    {
-      "title": "FDA Admits It Buried 25,000 Daily COVID Vaccine Injury Reports While Secretly Warning Against Child Vaccination",
-      "summary": "Senate investigation exposes FDA vaccine chief Dr. Peter Marks confessing the agency ignored death reports post-COVID vaccination and suppressed internal data-mining warnings of heart attack signals five times baseline. Systematic concealment of adverse event signals from the public while selectively warning insiders represents regulatory capture at scale.",
-      "source": "Natural News / WND",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "FDA Capture",
-      "topic": "COVID Vaccine Safety",
-      "suppression_score": 5,
-      "age": "6 days ago"
-    },
-    {
-      "title": "NYC Hospital's Coercive Drug Experiment: 46 Pregnant Patients, Mostly Black Minors, Drugged Without Consent in Authorized Violation",
-      "summary": "St. John's Episcopal Hospital administered steroids, muscle relaxants, and barbiturates to 46 pregnant patients—44 Black, one age 14—without informed consent or risk disclosure in an unauthorized study. This institutional abuse exposes how regulatory capture allows medical exploitation of vulnerable populations to proceed unchecked.",
-      "source": "Associated Press / Medical Daily / ABC News",
-      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
-      "date": "2026-12-21",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Institutional Abuse",
-      "topic": "Obstetrics / Informed Consent Violation",
-      "suppression_score": 5,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Theranos Fraud: Blood-Testing Empire Built on Lies Collapses, Exposing Pharma-Adjacent Regulatory Failure",
-      "summary": "Elizabeth Holmes' Theranos defrauded investors with fraudulent blood-testing technology, exemplifying how regulatory agencies fail to validate extraordinary claims before market deployment. Her conviction underscores systemic inability to prevent biotech fraud through adequate pre-market scrutiny.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html",
-      "date": "2026-12-21",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Diagnostic Technology / Fraud",
-      "suppression_score": 4,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Reconstituted Federal Vaccine Panel Signals Shift: New Leadership Questions Safety Compensation Program Under Pressure",
-      "summary": "Advisory Commission on Childhood Vaccines (ACCV) elects new leadership including vaccine-critical figures, immediately raising operational questions about the compensation program. Structural rebalancing suggests growing institutional pressure to address long-suppressed safety signal concerns.",
-      "source": "Natural News / The Defender / Epoch Times",
-      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
-      "date": "2026-12-22",
-      "pillar": "uncaged",
-      "category": "Vaccine Adverse Events",
-      "topic": "Regulatory Reform / VAERS",
-      "suppression_score": 4,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Statin-Induced Bone Destruction: Pitavastatin Linked to Accelerated Bone Loss in Postmenopausal Women",
-      "summary": "Prospective study documents pitavastatin's adverse effects on bone mineral density and turnover markers in osteoporotic women, contradicting decades of statin marketing that ignored skeletal consequences. Demonstrates systematic suppression of metabolic side-effect research within cardiology literature.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364539",
-      "date": "2026-12-20",
-      "pillar": "vindicated",
-      "category": "Nutrition Science / Pharma Harm",
-      "topic": "Cardiovascular / Bone Health",
-      "suppression_score": 3,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Metabolic Dysfunction Unveiled: Mitophagy Dysfunction Links Hyperuricemia and Obesity Through Suppressed Cellular Mechanism",
-      "summary": "Integrative transcriptomic analysis reveals mitophagy-related gene dysregulation as mechanistic link between hyperuricemia and obesity—metabolic pathway research systematically excluded from mainstream dietary guidelines dominated by sugar and pharmaceutical interests. Restoration of cellular mechanism research challenges official nutritional dogma.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
-      "date": "2026-12-20",
-      "pillar": "vindicated",
-      "category": "Metabolic Research / Nutrition Science",
-      "topic": "Obesity / Metabolism",
-      "suppression_score": 2,
-      "age": "5 days ago"
     }
   ]
 }
