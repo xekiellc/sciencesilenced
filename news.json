@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-27T18:31:19.529Z",
+  "updated": "2026-12-28T00:31:16.112Z",
   "articles": [
+    {
+      "title": "Feds Buried 25,000 Daily COVID Vaccine Injury Reports While Secretly Blocking Some Children's Shots",
+      "summary": "Federal health agencies systematically concealed approximately 25,000 COVID vaccine adverse event reports per day, according to Senate findings. The suppression extended to covert warnings issued to select populations advising against pediatric vaccination—exposing a two-tiered safety communication system.",
+      "source": "WND",
+      "url": "https://www.wnd.com/2026/12/senator-stunner-feds-hid-25000-covid-vaccine-injury/",
+      "date": "2026-12-01",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events / Safety Data Suppression",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "27 days ago"
+    },
+    {
+      "title": "Queens Hospital Charged Criminally: 46 Pregnant Women—Including 14-Year-Old—Given Steroids, Muscle Relaxants, Barbiturates Without Consent",
+      "summary": "New York launched a criminal probe into St. John's Episcopal Hospital after investigators documented that 46 pregnant patients, disproportionately Black women and minors, received three powerful medications without informed consent as part of an undisclosed study. A physician was terminated.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
+      "date": "2026-12-01",
+      "pillar": "exposed",
+      "category": "Medical Ethics Violation / Informed Consent Abuse",
+      "topic": "Obstetrics",
+      "suppression_score": 5,
+      "age": "27 days ago"
+    },
+    {
+      "title": "Heart Injury After COVID Vaccination Dismissed as 'Rare, Mild, Transient'—Peer-Reviewed Evidence Tells Different Story",
+      "summary": "Peer-reviewed analysis contradicts the official narrative characterizing cardiac injury post-vaccination as negligible, revealing suppression of adverse event severity and duration. A critical letter to Vaccine journal was rejected within days, exemplifying editorial gatekeeping of safety signals.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Vaccine Adverse Events / Medical Censorship",
+      "topic": "Cardiology / COVID",
+      "suppression_score": 4,
+      "age": "27 days ago"
+    },
+    {
+      "title": "Reconstituted Federal Vaccine Panel Signals Shift: New Leadership Raises Accountability Questions on Injury Compensation Program Operations",
+      "summary": "The Advisory Commission on Childhood Vaccines, reconstituted with new leadership including Dr. Lawrence Palevsky as vice chair, is now scrutinizing operations of the federal vaccine injury compensation program—suggesting structural changes in oversight of a program long criticized for inadequate claimant compensation.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
+      "date": "2026-12-22",
+      "pillar": "uncaged",
+      "category": "Vaccine Adverse Events / RFK Jr. HHS Actions",
+      "topic": "Vaccine Safety / Regulatory Capture",
+      "suppression_score": 4,
+      "age": "6 days ago"
+    },
+    {
+      "title": "Galleri Blood Test: Medical Screening Turning Healthy People Into 'Cancer Patients' Through Overdiagnosis and Fear",
+      "summary": "Multi-cancer screening tests marketed as 'early detection' breakthroughs are reclassifying asymptomatic individuals as disease patients, driving unnecessary interventions and medicalization. This represents systematic expansion of the disease definition pipeline without evidence of mortality benefit.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2026-12-01",
+      "pillar": "exposed",
+      "category": "Overdiagnosis / Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 3,
+      "age": "27 days ago"
+    },
+    {
+      "title": "Metabolic Dysfunction Uncovered: Mitophagy Gene Analysis Links Obesity and Hyperuricemia Through Suppressed Cellular Repair Pathways",
+      "summary": "Transcriptomic analysis identifies mitophagy-related gene dysfunction as central to obesity and hyperuricemia, pointing to metabolic disease etiology deliberately obscured by pharmaceutical focus on symptom management rather than underlying mitochondrial dysfunction.",
+      "source": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Metabolic Research / Alternative Disease Theory",
+      "topic": "Metabolic Disorder",
+      "suppression_score": 3,
+      "age": "27 days ago"
+    },
+    {
+      "title": "Phage Therapy Succeeds Where Pharma Failed: 'Germ-on-Germ' Approach Saves Leg from Amputation After Antibiotics Collapse",
+      "summary": "Experimental bacteriophage therapy rescued a patient from antibiotic-resistant infection and amputation—demonstrating efficacy of non-pharmaceutical microbial intervention that remains marginalized outside experimental protocols despite documented success, exposing pharma-driven suppression of alternative treatment pathways.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
+      "date": "2026-12-23",
+      "pillar": "vindicated",
+      "category": "Alternative Treatment / Uncaged Innovation",
+      "topic": "Infectious Disease",
+      "suppression_score": 2,
+      "age": "5 days ago"
+    },
+    {
+      "title": "Sub-Anesthetic Ketamine's Antidepressant Mechanism Decoded—Why Psychiatric Establishment Resisted This Evidence for Decades",
+      "summary": "Computational modeling reveals ketamine's rapid-acting antidepressant mechanisms at sub-anesthetic doses, validating what dissidents claimed for years while establishment psychiatry suppressed off-label research to protect SSRI monopoly and denial of psychiatric drug efficacy limitations.",
+      "source": "PLOS Computational Biology",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
+      "date": "2026-12-01",
+      "pillar": "vindicated",
+      "category": "Psychiatry / Drug Efficacy / Alternative Mechanisms",
+      "topic": "Mental Health",
+      "suppression_score": 3,
+      "age": "27 days ago"
+    },
     {
       "title": "Federal Health Agencies Concealed 25,000 Daily COVID Vaccine Injury Reports While Secretly Advising Against Child Vaccination",
       "summary": "Federal agencies systematically hid approximately 25,000 COVID-vaccine injury reports daily from public scrutiny while simultaneously issuing secret warnings to certain populations against vaccinating their children. This two-tier safety communication reveals deliberate suppression of adverse event data and contradicts official narratives of vaccine safety transparency.",
@@ -264,102 +360,6 @@
       "topic": "Metabolic Disorders / Obesity",
       "suppression_score": 3,
       "age": "5 days ago"
-    },
-    {
-      "title": "Galleri Blood Test: Medicalizing the Healthy—How Early Cancer Detection Becomes Profiteering Disease Expansion",
-      "summary": "Alan Cassels exposes how multi-cancer blood tests like Galleri weaponize fear and medical authority to convert asymptomatic people into cancer patients, driving unnecessary screening, biopsies, and interventions. The apparatus transforms risk into disease and profit.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
-      "date": "2026-12-21",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Replication Crisis",
-      "topic": "Oncology / Overdiagnosis",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "HIV Latency Research Reveals Fungal Metabolites May Reverse Viral Dormancy—Overlooked Natural Compounds Challenge Antiretroviral Monopoly",
-      "summary": "Network pharmacology and transcriptomic meta-analysis identify Alternaria alternata metabolites as candidates for reversing HIV latency—a pathway conventional virology has ignored, suggesting natural compounds could address viral reservoir persistence that current antiretroviral regimens cannot solve.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015034",
-      "date": "2026-12-21",
-      "pillar": "suppressed",
-      "category": "Metabolic Research / Alternative Approaches",
-      "topic": "Virology / HIV",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "FDA Buried COVID Vaccine Safety Signals — Internal Experts Warned of Heart Attack Spike 5X Normal, Agency Ignored",
-      "summary": "FDA vaccine chief Dr. Peter Marks admitted under Senate questioning that the agency failed to investigate every death reported post-vaccination. Internal FDA data-mining experts flagged cardiac signals exceeding baseline by over 500% in 2021—warnings the agency suppressed rather than acted upon.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "FDA Capture",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Feds Systematically Hid 25,000 COVID Vaccine Injuries Daily — Senate Probe Reveals Suppression of Adverse Event Data",
-      "summary": "Senate investigation exposes federal health agencies concealing approximately 25,000 COVID vaccine injury reports every single day. Documents show authorities secretly advised certain populations against vaccinating children while publicly maintaining universal safety narrative.",
-      "source": "WND",
-      "url": "https://www.wnd.com/2026-12/senator-stunner-feds-hid-25000-covid-vaccine-injury/",
-      "date": "2026-12-21",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "NYC Hospital Administered Steroids, Muscle Relaxants, Barbiturates to 46 Pregnant Women Without Consent — Racial Targeting, Minors Included",
-      "summary": "St. John's Episcopal Hospital ran unauthorized drug regimen on pregnant patients without informed consent; 44 of 46 victims were Black, youngest was 14. Hospital fired responsible physician after state probe. Echoes systemic medical abuse and experimentation on vulnerable populations.",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
-      "date": "2026-12-18",
-      "pillar": "exposed",
-      "category": "Medical Censorship",
-      "topic": "Obstetrics",
-      "suppression_score": 5,
-      "age": "8 days ago"
-    },
-    {
-      "title": "ACCV Reconstituted With Pro-Safety Leadership — New Vaccine Panel Chair Signals Shift Away From Pharma-Captured Compensation Operations",
-      "summary": "Advisory Commission on Childhood Vaccines elected Theresa Wrangham as chair and Dr. Lawrence Palevsky—a known vaccine safety skeptic—as vice chair. Move indicates potential dismantling of captured vaccine injury compensation apparatus and shift toward transparency on adverse events previously buried.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
-      "date": "2026-12-22",
-      "pillar": "uncaged",
-      "category": "RFK Jr. HHS Actions",
-      "topic": "Vaccine Adverse Events",
-      "suppression_score": 4,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Galleri Blood Test: Mass Medicalization Scheme Turning Healthy People Into Cancer Patients",
-      "summary": "Multi-cancer early detection blood test aggressively marketed to asymptomatic populations despite unproven clinical benefit. Brownstone investigation exposes manufactured disease epidemic designed to expand diagnostic capture, unnecessary interventions, and pharma profit—a replication of screening overdiagnosis playbook.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
-      "date": "2026-12-20",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Oncology",
-      "suppression_score": 4,
-      "age": "6 days ago"
-    },
-    {
-      "title": "Phage Therapy Saves Leg When Antibiotics Fail — Germ-on-Germ Warfare Vindicated as Alternative Medicine Outperforms Pharma Arsenal",
-      "summary": "Experimental bacteriophage therapy rescued patient from amputation when conventional antibiotic regimens collapsed. Case demonstrates efficacy of non-pharmaceutical biological interventions systematically marginalized by mainstream medicine in favor of patented drug monopolies.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
-      "date": "2026-12-23",
-      "pillar": "vindicated",
-      "category": "Alternative/Metabolic",
-      "topic": "Infectious Disease",
-      "suppression_score": 3,
-      "age": "3 days ago"
     }
   ]
 }
