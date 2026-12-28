@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-28T00:31:16.112Z",
+  "updated": "2026-12-28T06:31:15.004Z",
   "articles": [
+    {
+      "title": "\"Rare, Mild, and Transient\"? Journal Rejects Letter Exposing Cardiac Injury After COVID Vaccination",
+      "summary": "Researcher's peer-reviewed letter documenting myocardial injury post-vaccination was rejected by Vaccine journal in three days—classic suppression of safety signal data. The dismissal mirrors institutional censorship of adverse event evidence contradicting official narratives on vaccine cardiotoxicity.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
+      "date": "2024",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "Cardiology / COVID",
+      "suppression_score": 5,
+      "age": "1092 days ago"
+    },
+    {
+      "title": "Cancer Screening Overreach: Galleri Blood Test Medicalizes Millions of Healthy People",
+      "summary": "New multi-cancer blood test aggressively marketed to asymptomatic populations—a classic example of disease mongering and pharmaceutical expansion of medical territory. Critics document how low-specificity screening creates cancer diagnoses from normal variation, feeding unnecessary treatment pipelines.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1092 days ago"
+    },
+    {
+      "title": "Wall Street Exploits Clinical Trial Sites—Patient Safety Becomes Secondary When Private Equity Calls",
+      "summary": "Financial takeover of clinical research infrastructure compromises patient oversight and data integrity. When venture capital prioritizes ROI over protocol fidelity, adverse event reporting weakens and trial subjects become extractable assets rather than research participants.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/wall-street-wants-your-clinical-trial-site.-but-whos-looking-after-the-patients-adc68d88",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Clinical Trials",
+      "suppression_score": 4,
+      "age": "1092 days ago"
+    },
+    {
+      "title": "Diabetes Guidelines Unmoored From Evidence: Physician Capture and Protocol Drift Harm Patients",
+      "summary": "Three case studies reveal how official diabetes management guidelines diverge from published trial data, suggesting guideline capture by pharmaceutical and device manufacturers. Clinical evidence contradicts recommended protocols—a textbook case of regulatory failure.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/when-diabetes-guidelines-outrun-the-evidence-three-cases-that-should-concern-every-doctor-and-patient-29b4a48d",
+      "date": "2024",
+      "pillar": "vindicated",
+      "category": "Nutrition Science",
+      "topic": "Metabolic / Endocrinology",
+      "suppression_score": 4,
+      "age": "1092 days ago"
+    },
+    {
+      "title": "Exercise as Medicine Vindicated: 43-Trial Meta-Analysis Proves Aerobic Training Outperforms Pharma for Heart Failure",
+      "summary": "Systematic review demonstrates aerobic exercise produces superior heart failure outcomes compared to pharmaceutical interventions—yet lifestyle medicine remains underfunded and undersold. This evidence systematically buried by pharma-dependent medical institutions.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/exercise-as-medicine-review-of-43-randomized-trials-finds-aerobic-training-improves-heart-failure-outcomes-062e02ac",
+      "date": "2024",
+      "pillar": "vindicated",
+      "category": "Metabolic Research",
+      "topic": "Cardiology",
+      "suppression_score": 3,
+      "age": "1092 days ago"
+    },
+    {
+      "title": "Dutch Study Links COVID Vaccination to Lower Excess Mortality in 3.8M Patients—But Contradictory Signals Demand Transparency",
+      "summary": "Large observational study shows vaccination correlation with reduced excess mortality, yet methodological concerns and confounding variables remain unanswered. The selective amplification of this finding while suppressing VAERS safety signals and adverse event investigations represents asymmetric evidence reporting.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/dutch-study-of-3.8-million-older-adults-links-covid-19-vaccination-to-lower-excess-mortalitybut-key-questions-remain-31f4e41e",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "1092 days ago"
+    },
+    {
+      "title": "Vitamin D Supplementation Benefits Systematically Undersold While Statins Dominate Guidelines",
+      "summary": "Evidence supporting broad vitamin D supplementation for disease prevention remains marginalized in official health guidance despite accumulating trial data. Nutritional interventions lack pharma funding mechanisms—a structural barrier to evidence adoption.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/ronald_kostoff/benefits-of-vitamin-d-supplementation-582c307e",
+      "date": "2024",
+      "pillar": "uncaged",
+      "category": "Nutrition Science",
+      "topic": "Metabolic / Preventive Medicine",
+      "suppression_score": 3,
+      "age": "1092 days ago"
+    },
+    {
+      "title": "Medical Profession Turned Hostile Against Itself: Doctors Silenced for Questioning Pandemic Protocols",
+      "summary": "Physician account documents institutional collapse of professional autonomy during COVID response—career-ending retaliation against colleagues questioning official guidelines. The medical community's internal censorship destroyed diagnostic judgment and clinical courage.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost/",
+      "date": "2024",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1092 days ago"
+    },
     {
       "title": "Feds Buried 25,000 Daily COVID Vaccine Injury Reports While Secretly Blocking Some Children's Shots",
       "summary": "Federal health agencies systematically concealed approximately 25,000 COVID vaccine adverse event reports per day, according to Senate findings. The suppression extended to covert warnings issued to select populations advising against pediatric vaccination—exposing a two-tiered safety communication system.",
@@ -264,102 +360,6 @@
       "topic": "Cardiovascular",
       "suppression_score": 3,
       "age": ""
-    },
-    {
-      "title": "Vitamin D Evidence Buried: Why the Nutrient That Prevents Disease Remains Dismissed by Institutions",
-      "summary": "Accumulating evidence on vitamin D's protective mechanisms and clinical benefits has been systematically downplayed by mainstream institutions tied to pharmaceutical paradigms. A cheap, unpatentable intervention that threatens dependent care models.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/ronald_kostoff/benefits-of-vitamin-d-supplementation-582c307e",
-      "date": null,
-      "pillar": "exposed",
-      "category": "Nutrition Science",
-      "topic": "Preventive Health",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Dutch Vaccine Mortality Data Surfaces: 3.8 Million Adults Show Lower Excess Deaths—But Questions About What Was Hidden Remain",
-      "summary": "Large Dutch cohort study links COVID vaccination to reduced excess mortality in elderly populations, yet methodological gaps and unanswered questions suggest prior safety data may have been withheld. The complexity regulators refused to acknowledge.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/dutch-study-of-3.8-million-older-adults-links-covid-19-vaccination-to-lower-excess-mortalitybut-key-questions-remain-31f4e41e",
-      "date": null,
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events",
-      "topic": "COVID",
-      "suppression_score": 3,
-      "age": ""
-    },
-    {
-      "title": "FDA Admits It Never Investigated Most COVID Vaccine Deaths—25,000 Injury Reports Hidden Daily",
-      "summary": "FDA vaccine chief Dr. Peter Marks confessed under Senate questioning that the agency systematically failed to investigate death reports following COVID-19 vaccines. Internal FDA data-mining experts flagged heart attack signals five times baseline in 2021—warnings the agency suppressed rather than investigated.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-19-fda-knew-of-covid-vaccine-safety-signals.html",
-      "date": "2026-12-19",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events / FDA Corruption",
-      "topic": "COVID-19 / Vaccine Safety",
-      "suppression_score": 5,
-      "age": "7 days ago"
-    },
-    {
-      "title": "Queens Hospital Fires Doctor After Administering Steroids, Muscle Relaxants, Barbiturates to 46 Pregnant Women Without Consent",
-      "summary": "St. John's Episcopal Hospital in Queens conducted an unauthorized drug regimen on 46 pregnant patients—44 of them Black, one only 14 years old—without informed consent or risk disclosure. State health inspectors launched a criminal investigation after the scheme was discovered; a physician was terminated.",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
-      "date": "2026-12-21",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Informed Consent Violation",
-      "topic": "Obstetrics / Ethics",
-      "suppression_score": 5,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Reconstituted Federal Vaccine Panel Elects New Leadership—Questions Loom Over Compensation Program Transparency",
-      "summary": "The Advisory Commission on Childhood Vaccines (ACCV), newly reconstituted, elected Theresa Wrangham as chair and Dr. Lawrence Palevsky as vice chair. The session raised critical questions about how the government's vaccine injury compensation program actually operates and what data remains hidden.",
-      "source": "Natural News",
-      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
-      "date": "2026-12-22",
-      "pillar": "uncaged",
-      "category": "Vaccine Adverse Events / RFK Jr. HHS Actions",
-      "topic": "Vaccine Safety / Compensation",
-      "suppression_score": 4,
-      "age": "4 days ago"
-    },
-    {
-      "title": "Phage Therapy Saves Man's Leg After Antibiotics Fail—Experimental Treatment Proves Efficacy Against Resistant Infection",
-      "summary": "When conventional antibiotics failed to stop a life-threatening knee replacement infection, experimental bacteriophage therapy—using viruses to kill bacteria—rescued Dale Rieck's leg from amputation. The case exemplifies how alternative microbial approaches work when pharma's standard arsenal fails.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
-      "date": "2026-12-23",
-      "pillar": "vindicated",
-      "category": "Alternative / Metabolic Research",
-      "topic": "Infectious Disease / Treatment Innovation",
-      "suppression_score": 2,
-      "age": "3 days ago"
-    },
-    {
-      "title": "Computational Modeling Reveals Ketamine's Rapid Antidepressant Mechanism—Psychiatric Paradigm Shift Underway",
-      "summary": "Researchers using The Virtual Brain computational framework decoded how sub-anesthetic ketamine doses produce rapid-acting antidepressant and anxiolytic effects—validating mechanisms dismissed by conventional psychiatry and opening pathways beyond SSRIs the pharma cartel has pushed for decades.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-21",
-      "pillar": "vindicated",
-      "category": "Psychiatry / Replication Crisis",
-      "topic": "Mental Health / Psychopharmacology",
-      "suppression_score": 3,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Mitophagy Genes Link Hyperuricemia and Obesity—Metabolic Disease Roots Lie in Cellular Dysfunction, Not Moral Failure",
-      "summary": "Integrative transcriptomic and proteomic analysis identifies mitophagy-related genes as central to both hyperuricemia and obesity, grounding these complex metabolic disorders in cellular biology rather than the calorie-counting dogma pharma and dietetics have weaponized to sell drugs and blame patients.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
-      "date": "2026-12-21",
-      "pillar": "vindicated",
-      "category": "Metabolic Research / Nutrition Science",
-      "topic": "Metabolic Disorders / Obesity",
-      "suppression_score": 3,
-      "age": "5 days ago"
     }
   ]
 }
