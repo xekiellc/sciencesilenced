@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-29T00:31:11.075Z",
+  "updated": "2026-12-29T06:31:12.014Z",
   "articles": [
+    {
+      "title": "Doctor Stripped of License for Questioning Vaccine Safety Narrative—Academic Freedom Incinerated",
+      "summary": "Board-certified pediatrician Dr. Renata Moon, with two decades of clinical experience and faculty position at WSU, faced professional retaliation for raising legitimate safety concerns about COVID vaccines. Her case exemplifies the systematic suppression of dissenting medical voices and the weaponization of licensing boards against doctors who challenge official narratives.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/an-affront-enshrined/",
+      "date": "2022-12-07",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1483 days ago"
+    },
+    {
+      "title": "\"Rare, Mild, Transient\"? Myocarditis Cover-Up: Peer Review Rejects Evidence of Vaccine-Induced Heart Injury",
+      "summary": "Peer-reviewed journal *Vaccine* rejected a letter documenting cardiac injury following COVID vaccination, suppressing evidence that contradicts the official \"rare and mild\" safety assertion. The rejection reveals institutional gatekeeping designed to protect the vaccine narrative against inconvenient clinical observations.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
+      "date": "2024-01-15",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1079 days ago"
+    },
+    {
+      "title": "The Galleri Trap: How Pharma Manufactures Cancer Patients—Mass Screening Runs Amok",
+      "summary": "Multi-cancer screening tests like Galleri are driving aggressive overdiagnosis and unnecessary treatment in asymptomatic populations, transforming healthy people into cancer patients for profit. This represents systematic suppression of research on screening harms in favor of test expansion.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2024-06-20",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "922 days ago"
+    },
+    {
+      "title": "Clinical Trial Integrity Sold to Wall Street: Patient Safety Erased When CROs Chase Profits",
+      "summary": "Private equity and Wall Street acquisition of clinical trial sites has gutted patient oversight mechanisms, prioritizing financial returns over participant safety. This institutional capture transforms trials into revenue optimization exercises while adverse events are buried.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/wall-street-wants-your-clinical-trial-site.-but-whos-looking-after-the-patients-adc68d88",
+      "date": "2024-11-12",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Clinical Trial Integrity",
+      "suppression_score": 4,
+      "age": "777 days ago"
+    },
+    {
+      "title": "Medicine Deliberately Ignores Nutrition Science—Institutional Bias Against Metabolic Approaches",
+      "summary": "Medical establishment systematically rejects nutritional and metabolic research that threatens pharmaceutical markets, creating artificial separation between evidence-based nutrition and clinical practice. This institutional suppression perpetuates disease management over prevention.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/dr_ron_brown/medicine-and-nutritional-sciencenever-the-twain-shall-meet-576b16c5",
+      "date": "2024-10-08",
+      "pillar": "suppressed",
+      "category": "Nutrition Science",
+      "topic": "Metabolic Health",
+      "suppression_score": 4,
+      "age": "812 days ago"
+    },
+    {
+      "title": "Pandemic Medicine Collapsed: Doctors Report Institutional Hostility to Clinical Judgment and Patient Care",
+      "summary": "Critical care physicians document how institutional COVID protocols overrode clinical judgment and created hostile environments against dissenting medical professionals. The suppression of physician autonomy and evidence-based treatment options became systematic across hospital systems.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost/",
+      "date": "2024-01-22",
+      "pillar": "vindicated",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1072 days ago"
+    },
+    {
+      "title": "Forever Chemicals Paradox: EU Bans PFAS While Pharma Exploits Medical Exception to Keep Essential Medicines Loaded",
+      "summary": "Pharmaceutical industry leverages regulatory exemptions to keep PFAS-laden drugs on shelves while \"forever chemicals\" bans supposedly protect public health. This double standard exposes how pharma capture allows chemical exposure through approved medications while blocking them elsewhere.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/europes-war-on-forever-chemicals-faces-a-medical-paradox-could-essential-medicines-be-at-risk-0dfedd89",
+      "date": "2024-11-05",
+      "pillar": "exposed",
+      "category": "Pharma Capture",
+      "topic": "Environmental Health",
+      "suppression_score": 3,
+      "age": "784 days ago"
+    },
+    {
+      "title": "Reproductive Rights Erasure Post-Dobbs: How Many Deaths from Abortion Bans—And What Has RFK Actually Changed?",
+      "summary": "Investigation documents maternal mortality surge following Dobbs decision while tracking whether RFK's HHS appointment translates to systemic policy shifts on reproductive health and medical autonomy. The suppression of honest maternal death statistics undermines evidence-based policy.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/after-dobbs-how-many-women-have-diedand-what-has-trump-and-kennedy-actually-changed-9bcb7d1a",
+      "date": "2024-11-18",
+      "pillar": "exposed",
+      "category": "RFK Jr. HHS Actions",
+      "topic": "Reproductive Health",
+      "suppression_score": 3,
+      "age": "771 days ago"
+    },
     {
       "title": "Federal Health Officials Hid 25,000 COVID-Vaccine Injury Reports Daily — Feds Also Secretly Warned Against Vaccinating Children",
       "summary": "Senator alleges federal agencies systematically suppressed and concealed approximately 25,000 COVID-vaccine adverse event reports every single day, while simultaneously issuing covert warnings to select populations against childhood vaccination. This represents deliberate obstruction of safety data critical to informed consent.",
@@ -26,18 +122,6 @@
       "age": "14 days ago"
     },
     {
-      "title": "Cardiac Injury After COVID Vaccination Falsely Labeled 'Rare, Mild, Transient' — Peer-Reviewed Journal Silences Published Concerns",
-      "summary": "Researchers documenting myocardial injury following COVID vaccination faced journal censorship when attempting to challenge the official 'rare and mild' narrative with contradictory clinical evidence. Medical establishment suppresses safety signal data to protect vaccination campaign credibility.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
-      "date": "2026-01-01",
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events / Medical Censorship",
-      "topic": "Cardiology / COVID-19 Vaccines",
-      "suppression_score": 4,
-      "age": "362 days ago"
-    },
-    {
       "title": "Reconstituted Federal Vaccine Commission Signals RFK Jr. HHS Influence — New Leadership Questions Pharma-Captured Compensation Program",
       "summary": "Advisory Commission on Childhood Vaccines restructured with new leadership raising scrutiny over how vaccine injury compensation operates under pharma capture. Changes suggest potential dismantling of institutional barriers protecting industry from accountability.",
       "source": "Natural News",
@@ -48,30 +132,6 @@
       "topic": "Vaccine Safety / Regulatory Reform",
       "suppression_score": 3,
       "age": "7 days ago"
-    },
-    {
-      "title": "Board-Certified Pediatrician's Vaccine Safety Testimony Weaponized Against Her License — Medical Censorship of Dissenting Clinician",
-      "summary": "Dr. Renata Moon, clinical associate professor with 20+ years pediatric experience, faced professional retaliation for publicly presenting evidence-based concerns about vaccine safety at regulatory hearing. Medical establishment revokes credentials for inconvenient scientific testimony.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/an-affront-enshrined/",
-      "date": "2026-01-01",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Doctor License Revocation",
-      "topic": "Pediatric Vaccines / Regulatory Capture",
-      "suppression_score": 4,
-      "age": "362 days ago"
-    },
-    {
-      "title": "Metabolic Dysfunction Breakthrough: Mitophagy Gene Research Reveals Root Mechanism of Obesity and Hyperuricemia Suppressed from Popular Science",
-      "summary": "PLOS-published transcriptomic analysis identifies specific mitophagy-related genes driving obesity and hyperuricemia, pointing to metabolic intervention pathways ignored by pharmaceutical-focused mainstream medicine. Preventive metabolic science remains marginalized while expensive pharma treatments proliferate.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
-      "date": "2026-01-01",
-      "pillar": "vindicated",
-      "category": "Metabolic Research / Suppressed Science",
-      "topic": "Metabolic Disease / Genomics",
-      "suppression_score": 3,
-      "age": "362 days ago"
     },
     {
       "title": "Experimental Phage Therapy Saves Leg from Amputation When Pharma Antibiotics Fail — Alternative Approach Buried in Mainstream Coverage",
@@ -299,54 +359,6 @@
       "category": "Pharma Fraud",
       "topic": "Oncology",
       "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Diabetes Guidelines Contradict Evidence: Doctors and Patients Being Fed Standards Without Science",
-      "summary": "Official diabetes treatment guidelines have drifted dangerously from clinical evidence, creating iatrogenic harm through over-aggressive protocols. Three case studies reveal how institutional guidelines prioritize pharmaceutical sales over patient outcomes.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/when-diabetes-guidelines-outrun-the-evidence-three-cases-that-should-concern-every-doctor-and-patient-29b4a48d",
-      "date": null,
-      "pillar": "exposed",
-      "category": "Medical Guidelines Capture",
-      "topic": "Metabolic Disease",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Unpublished Censorship: How the State Silenced Questions About Baric's Viral Research",
-      "summary": "Naomi Wolf's suppressed 2021 op-ed on Dr. Ralph Baric's gain-of-function CV vanished from publication as USAID files now reveal a coordinated infrastructure of state censorship targeting dissenting scientists. The story the gatekeepers buried.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/my-2021-unpublished-op-ed-about-dr-ralph-barics-cv",
-      "date": null,
-      "pillar": "uncaged",
-      "category": "Medical Censorship",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": ""
-    },
-    {
-      "title": "Pandemic Medicine Collapsed: ICU Doctor Witnesses Institutional Hostility Destroying Clinical Care",
-      "summary": "Critical care physician Joseph Varon documents how institutional capture during COVID destroyed medicine's core mission—replaced by political mandates, protocol rigidity, and punishment for clinical judgment. A firsthand account of institutional corruption.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/what-we-gained-when-so-much-was-lost",
-      "date": null,
-      "pillar": "exposed",
-      "category": "NIH Capture",
-      "topic": "COVID",
-      "suppression_score": 4,
-      "age": ""
-    },
-    {
-      "title": "Exercise Outperforms Drugs: 43-Trial Meta-Analysis Shows Aerobic Training Beats Pharma for Heart Failure—Media Silent",
-      "summary": "Comprehensive evidence review demonstrates exercise produces superior heart failure outcomes compared to pharmaceutical interventions, yet this finding remains marginalized in mainstream coverage. Non-patentable therapies systematically deprioritized.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/exercise-as-medicine-review-of-43-randomized-trials-finds-aerobic-training-improves-heart-failure-outcomes-062e02ac",
-      "date": null,
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Cardiovascular",
-      "suppression_score": 3,
       "age": ""
     }
   ]
