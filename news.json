@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-30T00:31:15.484Z",
+  "updated": "2026-12-30T06:31:17.409Z",
   "articles": [
+    {
+      "title": "Feds Hid 25,000 COVID-Vaccine Injury Reports Daily — Senator Exposes Systematic Suppression",
+      "summary": "Federal agencies deliberately concealed approximately 25,000 COVID-vaccine adverse event reports every single day while secretly warning select populations against vaccinating their children. This systematic suppression of VAERS data represents criminal obstruction of informed consent and public health decision-making at scale.",
+      "source": "WND",
+      "url": "https://www.wnd.com/2026/12/senator-stunner-feds-hid-25000-covid-vaccine-injury/",
+      "date": "2026-12-27",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events / VAERS Suppression",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "3 days ago"
+    },
+    {
+      "title": "JAMA's Vitamin K Cover-Up: 47% Increased Bleeding Risk in Newborns Buried by Medical Establishment",
+      "summary": "A major JAMA study analyzing five million infant records found a 47% higher bleeding risk linked to routine newborn vitamin K injections—data the medical establishment has worked to obscure rather than investigate. This represents suppressed pediatric safety data contradicting standard of care protocols.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
+      "date": "2026-12-29",
+      "pillar": "suppressed",
+      "category": "Pediatric Safety / Medical Censorship",
+      "topic": "Pediatric Medicine",
+      "suppression_score": 4,
+      "age": "Yesterday"
+    },
+    {
+      "title": "\"Rare, Mild, Transient\" — How Journals Buried Myocarditis Data After COVID Vaccination",
+      "summary": "Peer-reviewed journals systematically rejected and suppressed detailed evidence of cardiac injury following COVID vaccination, mischaracterizing serious myocarditis cases as rare and mild. The Vaccine journal's rejection of legitimate safety letters exemplifies institutional censorship of adverse event data.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
+      "date": "2026-12-29",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events / Medical Censorship",
+      "topic": "Cardiology",
+      "suppression_score": 5,
+      "age": "Yesterday"
+    },
+    {
+      "title": "NYC Hospital Criminally Investigated: 46 Pregnant Women Given Drugs Without Informed Consent",
+      "summary": "A Queens hospital faces criminal prosecution after investigators discovered 46 pregnant patients—including minors—were prescribed medications without being informed of risks or obtaining genuine consent. This represents systemic violation of medical ethics and suppression of patient safety protocols.",
+      "source": "Fox News / ABC News",
+      "url": "https://www.foxnews.com/us/nyc-hospital-criminally-probed-over-pregnancy-drug-consent-allegations",
+      "date": "2026-12-27",
+      "pillar": "exposed",
+      "category": "Pharma Fraud / Medical Ethics Violation",
+      "topic": "Obstetrics",
+      "suppression_score": 4,
+      "age": "3 days ago"
+    },
+    {
+      "title": "AI Is Dismantling Science Journal Fraud — The Establishment Can't Stop the Reckoning",
+      "summary": "Artificial intelligence has begun systematically identifying and exposing fraudulent data, manipulated studies, and fabricated peer review across major scientific journals at unprecedented scale. The scientific establishment faces retroactive accountability as AI tools make career-long deception impossible to hide.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-29-ai-is-dismantling-science-journal-fraud.html",
+      "date": "2026-12-29",
+      "pillar": "vindicated",
+      "category": "Replication Crisis / Journal Fraud",
+      "topic": "Scientific Integrity",
+      "suppression_score": 4,
+      "age": "Yesterday"
+    },
+    {
+      "title": "DOJ Launches Nationwide Probe Into Pediatric Gender-Treatment Billing Fraud — HHS Report Alleges 'Wolves in White Coats'",
+      "summary": "The Department of Justice issued 20+ subpoenas investigating alleged healthcare fraud in pediatric gender-transition procedures, with HHS releasing an explosive report titled 'Wolves in White Coats' detailing systematic billing manipulation. This represents institutional capture of pediatric medicine for profit.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-29-doj-probe-pediatric-gender-treatment-billing-practices.html",
+      "date": "2026-12-29",
+      "pillar": "exposed",
+      "category": "Pharma Fraud / Pediatric Medicine",
+      "topic": "Mental Health",
+      "suppression_score": 4,
+      "age": "Yesterday"
+    },
+    {
+      "title": "Metabolic Research Vindicated: Four Evidence-Based Methods to Control Ghrelin Hunger Hormone",
+      "summary": "Published research now confirms dietary and lifestyle interventions effectively regulate ghrelin, the hormone controlling hunger—validating alternative metabolic approaches dismissed by conventional nutrition science. This vindication challenges suppressed nutritional science and pharmaceutical appetite-suppressant dependency.",
+      "source": "Natural News",
+      "url": "https://www.naturalnews.com/2026-12-27-four-methods-regulate-ghrelin-hormone-controls-hunger.html",
+      "date": "2026-12-27",
+      "pillar": "vindicated",
+      "category": "Nutrition Science / Metabolic Research",
+      "topic": "Metabolism",
+      "suppression_score": 2,
+      "age": "3 days ago"
+    },
+    {
+      "title": "Phage Therapy Saves Leg from Amputation When Pharma Antibiotics Fail — Suppressed Alternative Finally Breaks Through",
+      "summary": "Experimental bacteriophage therapy successfully rescued a patient's infected knee replacement from amputation after conventional antibiotic protocols failed—demonstrating the clinical viability of suppressed alternative treatments the pharmaceutical industry has marginalized for decades.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
+      "date": "2026-12-23",
+      "pillar": "uncaged",
+      "category": "Alternative Medicine / Suppressed Treatments",
+      "topic": "Infectious Disease",
+      "suppression_score": 3,
+      "age": "7 days ago"
+    },
     {
       "title": "Federal Cover-Up Exposed: 25,000 COVID Vaccine Injury Reports Hidden Daily While Officials Secretly Warned Against Child Vaccination",
       "summary": "Senator reveals feds systematically suppressed 25,000 daily COVID-vaccine adverse event reports while covertly advising against vaccinating children. The deliberate concealment of safety data from the public represents criminal fraud at scale—exactly the kind of regulatory capture that destroys institutional credibility.",
@@ -264,102 +360,6 @@
       "topic": "COVID-19",
       "suppression_score": 5,
       "age": "26 days ago"
-    },
-    {
-      "title": "NYC Hospital Fires Doctor After Criminal Probe Reveals 46 Pregnant Patients—Mostly Black, Some Minors—Given Steroids and Barbiturates Without Consent",
-      "summary": "St. John's Episcopal Hospital in Queens administered medications including steroids, muscle relaxants, and barbiturates to 46 pregnant patients without informed consent as part of an unauthorized study. Forty-four victims were Black and the youngest was 14 years old, exposing racial targeting and violation of fundamental medical ethics in a low-income community.",
-      "source": "Associated Press / ABC News / Medical Daily",
-      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Informed Consent Violation",
-      "topic": "Obstetrics / Ethics",
-      "suppression_score": 5,
-      "age": "26 days ago"
-    },
-    {
-      "title": "\"Rare, Mild, Transient\"? Peer-Reviewed Analysis Exposes Cardiac Injury Underreporting After COVID Vaccination",
-      "summary": "Brownstone Institute's investigation into myocardial injury following COVID vaccination reveals systematic mischaracterization of heart damage severity and prevalence in medical literature. A submission to the journal *Vaccine* highlighting this discrepancy was rejected within three days, demonstrating editorial capture preventing dissent from official safety narratives.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events / Journal Censorship",
-      "topic": "Cardiology / COVID-19",
-      "suppression_score": 5,
-      "age": "26 days ago"
-    },
-    {
-      "title": "Reconstituted Federal Vaccine Advisory Commission Signals Shift: RFK Jr.-Aligned Leadership Raises Questions on Compensation Program Transparency",
-      "summary": "The Advisory Commission on Childhood Vaccines elected new leadership with Dr. Lawrence Palevsky—a known vaccine skeptic—as vice chair, signaling potential institutional review of the federal compensation program's operations. This marks rare leadership change questioning systemic vaccine injury accountability previously shielded from scrutiny.",
-      "source": "Natural News / The Defender",
-      "url": "https://www.naturalnews.com/2026-12-22-reconstituted-accv-elects-leadership-questions-compensation-program.html",
-      "date": "2026-12-22",
-      "pillar": "uncaged",
-      "category": "RFK Jr. HHS Actions / Vaccine Policy",
-      "topic": "COVID-19 / Vaccine Safety",
-      "suppression_score": 4,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Heart Damage After mRNA Vaccination: Peer-Reviewed Research Challenges \"Benign\" Official Characterization of Myocarditis Risk",
-      "summary": "Brownstone Institute's peer-reviewed analysis directly challenges mainstream medicine's characterization of post-vaccination cardiac injury as rare and self-limiting. The research exposes gap between clinical reality and regulatory messaging, with journal rejection demonstrating active suppression of safety critique in medical literature.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Vaccine Adverse Events / Replication Crisis",
-      "topic": "Cardiology",
-      "suppression_score": 4,
-      "age": "26 days ago"
-    },
-    {
-      "title": "Metabolic Dysfunction Uncovered: Mitophagy Gene Analysis Reveals Mechanistic Links Between Obesity, Hyperuricemia—Challenges Conventional Treatment Paradigm",
-      "summary": "PLOS ONE research identifying mitophagy-related genes in hyperuricemia and obesity provides mechanistic evidence for metabolic disease pathophysiology obscured by pharmaceutical-focused treatment guidelines. This integrative genomic analysis reveals therapeutic targets suppressed by dietary and pharmaceutical industry capture of metabolic disease management.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Metabolic Research / Nutrition Science",
-      "topic": "Metabolic Syndrome",
-      "suppression_score": 3,
-      "age": "26 days ago"
-    },
-    {
-      "title": "Ketamine's Mechanism of Rapid Antidepressant Action Modeled: Research Challenges Pharmaceutical Industry Monopoly on Depression Treatment",
-      "summary": "Computational research published in PLOS Computational Biology advances understanding of ketamine's pharmacodynamics at sub-anesthetic doses for treatment-resistant depression and anxiety. This research pathway—independent of traditional antidepressant pharmaceutical models—represents suppressed alternative mechanisms that threaten SSRI market dominance.",
-      "source": "PLOS Computational Biology",
-      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-      "date": "2026-12-01",
-      "pillar": "vindicated",
-      "category": "Psychiatry / Alternative Therapeutics",
-      "topic": "Mental Health",
-      "suppression_score": 3,
-      "age": "26 days ago"
-    },
-    {
-      "title": "Experimental Phage Therapy Saves Leg from Amputation When Pharma Antibiotics Failed—Evidence of Suppressed Bacterial-Killing Virus Innovation",
-      "summary": "Bacteriophage therapy successfully treated a resistant knee infection when conventional antibiotic regimens failed, preventing amputation. This validated alternative to pharma-dependent antibiotic protocols represents a therapeutic pathway systematically underfunded and suppressed relative to profitable pharmaceutical intervention models.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
-      "date": "2026-12-23",
-      "pillar": "vindicated",
-      "category": "Alternative Therapeutics / Pharma Suppression",
-      "topic": "Infectious Disease",
-      "suppression_score": 3,
-      "age": "4 days ago"
-    },
-    {
-      "title": "New Blood Test Manufactured Diagnosis: How Galleri Turns Healthy People Into Cancer Patients",
-      "summary": "Alan Cassels exposes the Galleri multi-cancer blood test as a screening industry cash grab that pathologizes asymptomatic individuals and drives unnecessary interventions. The test's clinical utility remains unproven while marketing hype drives mass medicalization and profits.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
-      "date": null,
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Oncology",
-      "suppression_score": 4,
-      "age": ""
     }
   ]
 }
