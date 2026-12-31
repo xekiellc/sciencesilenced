@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-31T12:31:18.124Z",
+  "updated": "2026-12-31T18:31:21.116Z",
   "articles": [
+    {
+      "title": "Cardiac Injury After COVID Vaccination: Medical Journals Reject Evidence, Call Rare Findings 'Mild and Transient'",
+      "summary": "Peer-reviewed letter documenting heart injury post-vaccination was rejected by Vaccine journal in three days without scientific review. The suppression of adverse event data mirrors the pattern of downplaying myocarditis signals across medical literature, keeping safety signals out of physician awareness.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1095 days ago"
+    },
+    {
+      "title": "Pediatrician Silenced for COVID Vaccine Safety Concerns: License Threat for Speaking Truth",
+      "summary": "Dr. Renata Moon, board-certified pediatrician and clinical professor, faced institutional retaliation for raising vaccine safety questions in 2022. The case exemplifies how medical boards weaponize licensing to enforce narrative compliance and punish dissenting physicians.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/an-affront-enshrined/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1095 days ago"
+    },
+    {
+      "title": "JAMA's Vitamin K Study Buried: How Mainstream Medicine Suppresses Inconvenient Pediatric Safety Data",
+      "summary": "JAMA published research showing 47% higher bleeding risk linked to routine newborn vitamin K injections, yet findings remain buried in footnotes of institutional discourse. The suppression reflects how journals avoid challenging established pediatric protocols despite emerging adverse signal data.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Replication Crisis",
+      "topic": "Pediatrics",
+      "suppression_score": 4,
+      "age": "1095 days ago"
+    },
+    {
+      "title": "Pfizer's mRNA Flu Vaccine: Missing Safety Reports Classified as 'No Side Effects'—Regulatory Fraud",
+      "summary": "Pfizer's regulatory submissions for mRNA flu vaccine counted absent safety data as evidence of safety. This bait-and-switch tactic—treating missing reports as negative results—reveals systematic FDA-pharma collusion in burying adverse event signals before public rollout.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/pfizers-mrna-flu-vaccine-under-the-microscope-when-missing-safety-reports-count-as-no-side-effects-1eb649ac",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Vaccines",
+      "suppression_score": 5,
+      "age": "1095 days ago"
+    },
+    {
+      "title": "Galleri Cancer Blood Test: Turning Healthy People Into Patients—Medical Overdiagnosis for Profit",
+      "summary": "The Galleri multi-cancer screening test aggressively markets to asymptomatic patients, creating disease diagnosis in healthy individuals with low cancer risk. The business model profits from medicalization and overtreatment, exploiting FOMO while suppressing data on false positives and psychological harm.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1095 days ago"
+    },
+    {
+      "title": "Cancer Drug Paradox: Immunosuppression as Feature, Not Bug—Pharma Profits While Patient Immunity Collapses",
+      "summary": "Cancer treatment protocols systematically damage immune function—a known but underreported consequence. The pharmaceutical industry benefits from downstream disease dependent on chemo-induced immunodeficiency, creating profit-driven cycles of dependency obscured by oncology's institutional silence.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/the-cancer-treatment-paradox-when-the-drugs-that-save-lives-also-damage-immunityand-the-system-profits-ec197f07",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1095 days ago"
+    },
+    {
+      "title": "Zinc for COVID-19: Cheap, Effective, Buried—Why Pharma-Captured Medicine Ignored Mineral Immunity Science",
+      "summary": "Research on zinc's role in controlling COVID-19 infection and accelerating recovery remains marginalized in mainstream medical guidance. Inexpensive minerals threaten vaccine-centric and antiviral-dependent treatment models, so evidence of their efficacy gets institutional cold-shoulder treatment.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/zinc-and-covid-19-could-an-inexpensive-mineral-help-the-body-control-infection-and-recover-faster-77048d1b",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Nutrition Science",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1095 days ago"
+    },
+    {
+      "title": "NIH Long COVID Trial: Testing Naltrexone—Repurposed Drug Challenge to Pharma's Monopoly Play",
+      "summary": "NIH's naltrexone trial for Long COVID represents rare institutional willingness to test affordable repurposed drugs outside pharma's new-molecule pipeline. The study threatens biotech's blockbuster model, explaining why similar efficacy-based research typically stays underfunded within the NIH hierarchy.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/nih-launches-landmark-long-covid-trial-in-youth-testing-affordable-repurposed-drug-naltrexone-7cb4a01d",
+      "date": "2024-01-01",
+      "pillar": "vindicated",
+      "category": "Whistleblower",
+      "topic": "COVID",
+      "suppression_score": 3,
+      "age": "1095 days ago"
+    },
     {
       "title": "AI Is Dismantling Science Journal Fraud — The Establishment's House of Cards Collapses",
       "summary": "Artificial intelligence has breached the gatekeepers' last fortress: peer review and journal integrity. The scientific establishment built on 'trust the science' is watching its credibility evaporate as AI exposes systematic fraud, fake data, and corrupted research at scale no human auditor could match. The pharma-captured journals can no longer hide.",
@@ -60,18 +156,6 @@
       "topic": "Cardiology / COVID",
       "suppression_score": 5,
       "age": "46 days ago"
-    },
-    {
-      "title": "Galleri Blood Test: How a Pharma-Backed Cancer Screening Turns Healthy People Into Patients",
-      "summary": "Alan Cassels dissects the Galleri multi-cancer early detection test as a case study in medicalization: a marketing juggernaut disguised as innovation that converts asymptomatic individuals into disease-diagnosed patients, driving unnecessary treatment and profit. The suppressed question: who benefits?",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
-      "date": "2026-10-20",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Oncology / Overdiagnosis",
-      "suppression_score": 4,
-      "age": "72 days ago"
     },
     {
       "title": "Phage Therapy Saves Amputation When Pharma Antibiotics Failed — The Uncensored Alternative Works",
@@ -276,90 +360,6 @@
       "topic": "Infectious Disease",
       "suppression_score": 3,
       "age": "7 days ago"
-    },
-    {
-      "title": "Federal Cover-Up Exposed: 25,000 COVID Vaccine Injury Reports Hidden Daily While Officials Secretly Warned Against Child Vaccination",
-      "summary": "Senator reveals feds systematically suppressed 25,000 daily COVID-vaccine adverse event reports while covertly advising against vaccinating children. The deliberate concealment of safety data from the public represents criminal fraud at scale—exactly the kind of regulatory capture that destroys institutional credibility.",
-      "source": "WND",
-      "url": "https://www.wnd.com/2026/12/senator-stunner-feds-hid-25000-covid-vaccine-injury/",
-      "date": "2026-12-01",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events / FDA-CDC Corruption",
-      "topic": "COVID",
-      "suppression_score": 5,
-      "age": "29 days ago"
-    },
-    {
-      "title": "Queens Hospital Criminal Probe: 46 Pregnant Women Drugged Without Consent—Systemic Medical Coercion Uncovered",
-      "summary": "New York AG launches criminal investigation after inspectors found dozens of pregnant patients, including minors, prescribed medications with undisclosed risks and no informed consent. This isn't negligence—it's deliberate informed-consent violation targeting vulnerable populations.",
-      "source": "Fox News / ABC News / HuffPost",
-      "url": "https://www.foxnews.com/us/nyc-hospital-criminally-probed-over-pregnancy-drug-consent-allegations",
-      "date": "2026-12-15",
-      "pillar": "exposed",
-      "category": "Medical Censorship / Informed Consent Violation",
-      "topic": "Obstetrics / Reproductive Health",
-      "suppression_score": 5,
-      "age": "15 days ago"
-    },
-    {
-      "title": "Cardiac Carnage Hidden: How 'Rare, Mild, Transient' Became Medical Spin for Post-Vaccine Heart Injury",
-      "summary": "Peer-reviewed analysis exposes systematic minimization of myocarditis and cardiac injury following COVID vaccination. When prestigious journals like Vaccine reject legitimate safety correspondence in 72 hours, the fix is in—regulatory agencies know the injury rates and are lying about them.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
-      "date": "2026-12-20",
-      "pillar": "exposed",
-      "category": "Vaccine Adverse Events / Replication Crisis",
-      "topic": "Cardiology / COVID",
-      "suppression_score": 5,
-      "age": "10 days ago"
-    },
-    {
-      "title": "JAMA's Vitamin K Deception: 47% Higher Bleeding Risk in Newborns Buried While Routine Injections Pushed",
-      "summary": "New JAMA study analyzing 5+ million infants documents 47% elevated bleeding risk from routine newborn vitamin K injections—data that contradicts decades of unquestioned protocol. The nutrition science establishment suppresses findings that challenge pharmaceutical intervention orthodoxy.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
-      "date": "2026-12-18",
-      "pillar": "vindicated",
-      "category": "Nutrition Science Suppression / Replication Crisis",
-      "topic": "Pediatrics / Neonatology",
-      "suppression_score": 4,
-      "age": "12 days ago"
-    },
-    {
-      "title": "Cancer Screening Trap: How Galleri Blood Test Manufactures Patients and Drives Unnecessary Biopsies",
-      "summary": "Investigation reveals multi-cancer early detection blood test systematized overdiagnosis—converting healthy people into cancer patients through aggressive marketing and dubious risk stratification. This is regulatory capture dressed as innovation.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
-      "date": "2026-12-15",
-      "pillar": "exposed",
-      "category": "Pharma Fraud / Overdiagnosis",
-      "topic": "Oncology",
-      "suppression_score": 4,
-      "age": "15 days ago"
-    },
-    {
-      "title": "Metabolic Mechanism Unlocked: Mitophagy Gene Research Links Obesity and Hyperuricemia to Cellular Dysfunction Ignored by Conventional Medicine",
-      "summary": "Peer-reviewed transcriptomic and proteomic analysis identifies mitophagy-related gene dysfunction in metabolic disorders—cutting-edge research that challenges pharmaceutical-only treatment paradigms and points toward metabolic correction rather than symptom management.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364291",
-      "date": "2026-12-15",
-      "pillar": "uncaged",
-      "category": "Metabolic Research / Alternative Theories",
-      "topic": "Metabolic Disorders / Obesity",
-      "suppression_score": 3,
-      "age": "15 days ago"
-    },
-    {
-      "title": "Ghrelin Regulation Without Pills: Four Evidence-Based Methods Big Pharma Doesn't Want You Knowing",
-      "summary": "Published research identifies dietary and lifestyle interventions that suppress ghrelin—the hunger hormone—using zero pharmaceuticals. The nutrition science establishment buries metabolic solutions that compete with appetite-suppressing drug markets.",
-      "source": "Natural News / mindbodygreen",
-      "url": "https://www.naturalnews.com/2026-12-27-four-methods-regulate-ghrelin-hormone-controls-hunger.html",
-      "date": "2026-12-27",
-      "pillar": "uncaged",
-      "category": "Nutrition Science Suppression",
-      "topic": "Metabolic Health / Obesity",
-      "suppression_score": 2,
-      "age": "3 days ago"
     }
   ]
 }
