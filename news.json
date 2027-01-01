@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31T18:31:21.116Z",
+  "updated": "2027-01-01T00:31:08.129Z",
   "articles": [
     {
-      "title": "Cardiac Injury After COVID Vaccination: Medical Journals Reject Evidence, Call Rare Findings 'Mild and Transient'",
-      "summary": "Peer-reviewed letter documenting heart injury post-vaccination was rejected by Vaccine journal in three days without scientific review. The suppression of adverse event data mirrors the pattern of downplaying myocarditis signals across medical literature, keeping safety signals out of physician awareness.",
+      "title": "Heart Injury After COVID Vaccination Censored: Journal Rejects Safety Data as 'Rare, Mild, and Transient'",
+      "summary": "Peer-reviewed vaccine journal Vaccine rejected a letter documenting cardiac injury after COVID vaccination within three days, suppressing safety signals that contradict official narratives. The paper exposes how inconvenient adverse event data is systematically excluded from the scientific record.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
       "date": "2024-01-01",
@@ -11,11 +11,23 @@
       "category": "Vaccine Adverse Events",
       "topic": "COVID",
       "suppression_score": 5,
-      "age": "1095 days ago"
+      "age": "1096 days ago"
     },
     {
-      "title": "Pediatrician Silenced for COVID Vaccine Safety Concerns: License Threat for Speaking Truth",
-      "summary": "Dr. Renata Moon, board-certified pediatrician and clinical professor, faced institutional retaliation for raising vaccine safety questions in 2022. The case exemplifies how medical boards weaponize licensing to enforce narrative compliance and punish dissenting physicians.",
+      "title": "JAMA Vitamin K Study Buried: How Suppressed Research Threatens Newborn Safety",
+      "summary": "A major JAMA study documenting 47% higher bleeding risk from routine newborn vitamin K injections was suppressed from mainstream medical discourse, allowing a potentially harmful protocol to continue unchallenged. The replication crisis meets institutional indifference.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Pediatrics",
+      "suppression_score": 4,
+      "age": "1096 days ago"
+    },
+    {
+      "title": "Pediatrician Silenced for Dissent: Dr. Renata Moon's License Under Fire for Questioning Approved Narratives",
+      "summary": "Board-certified pediatrician and WSU clinical professor Dr. Renata Moon faced professional retaliation for public dissent on medical mandates, exemplifying systemic censorship of credentialed physicians who challenge institutional dogma. Academic freedom died in 2022.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/an-affront-enshrined/",
       "date": "2024-01-01",
@@ -23,23 +35,11 @@
       "category": "Medical Censorship",
       "topic": "COVID",
       "suppression_score": 5,
-      "age": "1095 days ago"
+      "age": "1096 days ago"
     },
     {
-      "title": "JAMA's Vitamin K Study Buried: How Mainstream Medicine Suppresses Inconvenient Pediatric Safety Data",
-      "summary": "JAMA published research showing 47% higher bleeding risk linked to routine newborn vitamin K injections, yet findings remain buried in footnotes of institutional discourse. The suppression reflects how journals avoid challenging established pediatric protocols despite emerging adverse signal data.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
-      "date": "2024-01-01",
-      "pillar": "suppressed",
-      "category": "Replication Crisis",
-      "topic": "Pediatrics",
-      "suppression_score": 4,
-      "age": "1095 days ago"
-    },
-    {
-      "title": "Pfizer's mRNA Flu Vaccine: Missing Safety Reports Classified as 'No Side Effects'—Regulatory Fraud",
-      "summary": "Pfizer's regulatory submissions for mRNA flu vaccine counted absent safety data as evidence of safety. This bait-and-switch tactic—treating missing reports as negative results—reveals systematic FDA-pharma collusion in burying adverse event signals before public rollout.",
+      "title": "Pfizer's mRNA Flu Vaccine: Missing Safety Reports Reclassified as 'No Adverse Events'",
+      "summary": "Pfizer's experimental mRNA flu vaccine approved with glaring gaps in safety reporting—data simply never submitted to regulators yet classified as safe. The FDA's rubber-stamp approval reveals how pharmaceutical companies exploit regulatory capture to bypass genuine safety scrutiny.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/pfizers-mrna-flu-vaccine-under-the-microscope-when-missing-safety-reports-count-as-no-side-effects-1eb649ac",
       "date": "2024-01-01",
@@ -47,35 +47,35 @@
       "category": "Pharma Fraud",
       "topic": "Vaccines",
       "suppression_score": 5,
-      "age": "1095 days ago"
+      "age": "1096 days ago"
     },
     {
-      "title": "Galleri Cancer Blood Test: Turning Healthy People Into Patients—Medical Overdiagnosis for Profit",
-      "summary": "The Galleri multi-cancer screening test aggressively markets to asymptomatic patients, creating disease diagnosis in healthy individuals with low cancer risk. The business model profits from medicalization and overtreatment, exploiting FOMO while suppressing data on false positives and psychological harm.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "title": "Cancer Drug Profits from Immunosuppression: When Treatment-Induced Damage Fuels the System",
+      "summary": "Blockbuster cancer therapies intentionally damage patient immunity—a side effect that drives long-term pharmaceutical dependency and repeat interventions. The system profits from iatrogenic harm while framing it as inevitable.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/the-cancer-treatment-paradox-when-the-drugs-that-save-lives-also-damage-immunityand-the-system-profits-ec197f07",
       "date": "2024-01-01",
       "pillar": "exposed",
       "category": "Pharma Fraud",
       "topic": "Oncology",
       "suppression_score": 4,
-      "age": "1095 days ago"
+      "age": "1096 days ago"
     },
     {
-      "title": "Cancer Drug Paradox: Immunosuppression as Feature, Not Bug—Pharma Profits While Patient Immunity Collapses",
-      "summary": "Cancer treatment protocols systematically damage immune function—a known but underreported consequence. The pharmaceutical industry benefits from downstream disease dependent on chemo-induced immunodeficiency, creating profit-driven cycles of dependency obscured by oncology's institutional silence.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/the-cancer-treatment-paradox-when-the-drugs-that-save-lives-also-damage-immunityand-the-system-profits-ec197f07",
+      "title": "Galleri Blood Test: Medicalizing the Healthy—How Screening Inflation Creates Cancer Patients Out of Well People",
+      "summary": "Multi-cancer screening tests like Galleri generate false positives at scale, converting asymptomatic individuals into 'cancer patients' requiring invasive follow-up and unnecessary treatment. Marketing medicine as early detection masks aggressive disease mongering.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
       "date": "2024-01-01",
       "pillar": "exposed",
       "category": "Replication Crisis",
       "topic": "Oncology",
       "suppression_score": 4,
-      "age": "1095 days ago"
+      "age": "1096 days ago"
     },
     {
-      "title": "Zinc for COVID-19: Cheap, Effective, Buried—Why Pharma-Captured Medicine Ignored Mineral Immunity Science",
-      "summary": "Research on zinc's role in controlling COVID-19 infection and accelerating recovery remains marginalized in mainstream medical guidance. Inexpensive minerals threaten vaccine-centric and antiviral-dependent treatment models, so evidence of their efficacy gets institutional cold-shoulder treatment.",
+      "title": "Zinc for COVID-19: Inexpensive Mineral Therapy Sidelined While Pharma Profits from Patentable Drugs",
+      "summary": "Research demonstrating zinc's role in controlling COVID-19 infection and accelerating recovery remains marginalized in official guidelines, allowing pharmaceutical companies to monopolize treatment protocols with expensive alternatives that can't compete on cost or safety.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/zinc-and-covid-19-could-an-inexpensive-mineral-help-the-body-control-infection-and-recover-faster-77048d1b",
       "date": "2024-01-01",
@@ -83,19 +83,19 @@
       "category": "Nutrition Science",
       "topic": "COVID",
       "suppression_score": 4,
-      "age": "1095 days ago"
+      "age": "1096 days ago"
     },
     {
-      "title": "NIH Long COVID Trial: Testing Naltrexone—Repurposed Drug Challenge to Pharma's Monopoly Play",
-      "summary": "NIH's naltrexone trial for Long COVID represents rare institutional willingness to test affordable repurposed drugs outside pharma's new-molecule pipeline. The study threatens biotech's blockbuster model, explaining why similar efficacy-based research typically stays underfunded within the NIH hierarchy.",
+      "title": "NIH Long COVID Trial Uses Naltrexone: Rare Instance of Affordable Repurposed Drug Getting Mainstream Research Attention",
+      "summary": "The NIH's landmark long COVID trial testing low-dose naltrexone—a cheap, off-patent medication—represents a rare institutional pivot toward cost-effective interventions, signaling potential cracks in pharma capture or recognition that profitable drugs have failed patients.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/nih-launches-landmark-long-covid-trial-in-youth-testing-affordable-repurposed-drug-naltrexone-7cb4a01d",
       "date": "2024-01-01",
       "pillar": "vindicated",
-      "category": "Whistleblower",
+      "category": "Metabolic Research",
       "topic": "COVID",
-      "suppression_score": 3,
-      "age": "1095 days ago"
+      "suppression_score": 2,
+      "age": "1096 days ago"
     },
     {
       "title": "AI Is Dismantling Science Journal Fraud — The Establishment's House of Cards Collapses",
