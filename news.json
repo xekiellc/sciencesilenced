@@ -1,6 +1,102 @@
 {
-  "updated": "2027-01-01T18:31:21.967Z",
+  "updated": "2027-01-02T00:31:09.509Z",
   "articles": [
+    {
+      "title": "Heart Injury After COVID Vaccination Systematically Downplayed as 'Rare, Mild, and Transient'",
+      "summary": "Peer-reviewed letter to Vaccine journal documenting cardiac injury post-vaccination was rejected in three days, exposing editorial capture and suppression of safety signal documentation. Authorities deliberately minimized myocarditis prevalence while journals enforced narrative compliance.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "Dutch Court Orders Government to Stop Hiding COVID Vaccine Safety Records",
+      "summary": "Netherlands court ruling forces disclosure of withheld vaccine safety data—the exact suppression mechanism that enabled regulatory capture. Government attempted to maintain secrecy on adverse event records while populations remained uninformed.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/dutch-court-challenges-covid-19-vaccine-secrecy-government-ordered-to-reconsider-withholding-safety-records-7281c2ae",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "JAMA's Vitamin K Study Buried Bleeding Risk Signal—Journal Continues Pattern of Nutrition Science Suppression",
+      "summary": "New JAMA analysis of 5+ million infants shows 47% higher bleeding risk with routine vitamin K injections, yet institutional orthodoxy remains unchallenged. Demonstrates how mainstream journals bury protocol-questioning research on pediatric interventions.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
+      "date": "2024-01-01",
+      "pillar": "vindicated",
+      "category": "Nutrition Science",
+      "topic": "Pediatrics",
+      "suppression_score": 4,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "Galleri Cancer Blood Test: Medicalized Healthy People Into Patients—The Profit Model Behind Preventive Overdiagnosis",
+      "summary": "Multi-cancer screening test transforms asymptomatic individuals into disease patients without addressing whether early detection improves outcomes. Exposes how pharma-backed diagnostics create disease markets and suppress cost-benefit interrogation.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Replication Crisis",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "Janssen's $1 Billion COVID Vaccine Contract Embedded Liability Shields and Secrecy Clauses—Taxpayers Never Saw the Terms",
+      "summary": "Contractual analysis reveals three troubling mechanisms: liability immunity for pharma, classified data protection, and profit guarantees regardless of efficacy. Government refused public disclosure, burying the terms that enabled corporate capture of pandemic response.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/janssens-1-billion-covid-19-vaccine-deal-three-troubling-terms-every-patient-should-understand-b48383ad",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Pharma Fraud",
+      "topic": "COVID",
+      "suppression_score": 5,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "Children Weaponized as Policy Shields: How Public Health Agencies Silenced Dissent Through Pediatric Risk Narratives",
+      "summary": "Bhattacharya documents systematic use of child safety rhetoric to justify lockdown policies while suppressing independent pediatric risk-benefit analysis. Agency messaging preempted scientific debate by framing dissent as anti-child, neutering institutional resistance.",
+      "source": "Brownstone Institute",
+      "url": "https://brownstone.org/articles/children-were-used-as-a-shield/",
+      "date": "2024-01-01",
+      "pillar": "exposed",
+      "category": "Medical Censorship",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "Zinc Therapy for COVID-19: Why an Inexpensive Mineral Threat Was Systematically Deprioritized",
+      "summary": "Evidence that zinc supplementation accelerates immune control and recovery from COVID-19 was marginalized despite low cost and safety profile. Demonstrates suppression of non-patentable treatments that threatened vaccine monopoly economics.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/zinc-and-covid-19-could-an-inexpensive-mineral-help-the-body-control-infection-and-recover-faster-77048d1b",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Nutrition Science",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "HPV Vaccine at Twenty Years: Safety Questions Patients Deserve Answered—Behind the Marketing Success Story",
+      "summary": "Two-decade retrospective interrogates HPV vaccination safety signals and efficacy claims buried under coordinated messaging. Reveals how regulatory capture and journal gatekeeping prevented legitimate long-term adverse event analysis in vaccinated cohorts.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/twenty-years-of-hpv-vaccination-behind-the-success-story-questions-patients-deserve-answered-fae94668",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1097 days ago"
+    },
     {
       "title": "Fauci's 2026 Downfall: Explosive Diary Entries, Deleted Emails, and Wuhan Cover-Up Exposed",
       "summary": "Senator Rand Paul releases damning documents from Anthony Fauci's personal diary revealing contradictions, deleted communications, and alleged cover-ups of COVID-19 origins tied to Wuhan. The cache exposes previously hidden decision-making that shaped global vaccination policy while Fauci's role in suppressing gain-of-function research remains vindicated through his own words.",
@@ -264,102 +360,6 @@
       "topic": "Infectious Disease",
       "suppression_score": 3,
       "age": "8 days ago"
-    },
-    {
-      "title": "Four Evidence-Based Methods to Regulate Ghrelin Ignored by Big Pharma Diet Industry",
-      "summary": "Registered dietitian Molly Knudsen's dietary and lifestyle research on suppressing ghrelin—the hunger hormone—reveals what pharma doesn't want you to know: metabolic health can be regulated through evidence-based nutrition without drugs. The suppression is commercial, not scientific.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-27-four-methods-regulate-ghrelin-hormone-controls-hunger.html",
-      "date": "2026-12-27",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Metabolic Health",
-      "suppression_score": 2,
-      "age": "4 days ago"
-    },
-    {
-      "title": "AI Dismantling Science Journal Fraud as Establishment Empires Crumble",
-      "summary": "Artificial intelligence has crossed a threshold exposing systematic fraud in peer-reviewed literature at unprecedented scale. The scientific establishment built on 'trust the science' narratives now faces retroactive truth-telling it cannot control or suppress.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-29-ai-is-dismantling-science-journal-fraud.html",
-      "date": "2026-12-29",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "Scientific Integrity",
-      "suppression_score": 5,
-      "age": "2 days ago"
-    },
-    {
-      "title": "DOJ Launches Criminal Probe into Pediatric Gender Treatment Billing Fraud at Major Hospitals",
-      "summary": "Department of Justice issued subpoenas to hospitals and clinics investigating alleged healthcare fraud in pediatric gender-transition procedures. HHS report 'Wolves in White Coats' alleges systematic billing fraud and predatory practices on vulnerable minors.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-29-doj-probe-pediatric-gender-treatment-billing-practices.html",
-      "date": "2026-12-29",
-      "pillar": "exposed",
-      "category": "Pharma Fraud",
-      "topic": "Pediatric Medicine",
-      "suppression_score": 4,
-      "age": "2 days ago"
-    },
-    {
-      "title": "JAMA Vitamin K Study Buried Critical Safety Signal: 47% Higher Bleeding Risk in Newborns",
-      "summary": "Maryanne Demasi exposes methodological failures in JAMA's promotion of routine newborn vitamin K injections despite data showing 47% elevated bleeding risk across five million infant records. Standard-of-care recommendation contradicted by suppressed evidence.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
-      "date": "2026-12-15",
-      "pillar": "vindicated",
-      "category": "Nutrition Science",
-      "topic": "Pediatric Medicine",
-      "suppression_score": 4,
-      "age": "16 days ago"
-    },
-    {
-      "title": "COVID Vaccine Cardiac Injury Downplayed as 'Rare, Mild, Transient' Despite Peer-Reviewed Evidence",
-      "summary": "Yaakov Ophir documents how influential vaccine journals rejected peer-reviewed letters revealing serious myocardial injury data was systematically minimized in official communications. Cardiotoxicity signals buried through editorial suppression.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
-      "date": "2026-12-18",
-      "pillar": "vindicated",
-      "category": "Vaccine Adverse Events",
-      "topic": "Cardiology",
-      "suppression_score": 5,
-      "age": "13 days ago"
-    },
-    {
-      "title": "Experimental Phage Therapy Succeeds Where Big Pharma Antibiotics Failed—Media Calls It Experimental",
-      "summary": "Phage therapy using bacteria-killing viruses saved Dale Rieck's leg from amputation when pharmaceutical antibiotics proved worthless. Demonstrates efficacy of non-traditional antimicrobial approaches censored from mainstream medical establishment.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
-      "date": "2026-12-23",
-      "pillar": "uncaged",
-      "category": "Alternative Medical Approaches",
-      "topic": "Infectious Disease",
-      "suppression_score": 3,
-      "age": "8 days ago"
-    },
-    {
-      "title": "Sleep Deprivation and Dementia: Why This Preventable Risk Factor Was Buried for Decades",
-      "summary": "November 2026 narrative review confirms sleep quality as modifiable dementia risk factor beginning decades before symptoms manifest. Essential prevention science systematized only after decades of pharma-focused cognitive decline narratives dominated research funding.",
-      "source": "Mercola.com",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/26/poor-sleep-dementia-risk.aspx",
-      "date": "2026-12-26",
-      "pillar": "vindicated",
-      "category": "Metabolic Research",
-      "topic": "Neurology",
-      "suppression_score": 3,
-      "age": "5 days ago"
-    },
-    {
-      "title": "Four Evidence-Based Ghrelin-Suppression Methods Ignored by FDA-Approved Weight Loss Industry",
-      "summary": "July 2026 research by registered dietitian Molly Knudsen identifies four dietary and lifestyle interventions demonstrably suppressing hunger hormone ghrelin. Non-patentable metabolic science systematically excluded from weight loss narrative dominated by expensive pharmaceutical interventions.",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-27-four-methods-regulate-ghrelin-hormone-controls-hunger.html",
-      "date": "2026-12-27",
-      "pillar": "uncaged",
-      "category": "Nutrition Science",
-      "topic": "Metabolic Health",
-      "suppression_score": 3,
-      "age": "4 days ago"
     }
   ]
 }
