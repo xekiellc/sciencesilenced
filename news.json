@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-02T00:31:09.509Z",
+  "updated": "2027-01-02T06:31:17.207Z",
   "articles": [
     {
-      "title": "Heart Injury After COVID Vaccination Systematically Downplayed as 'Rare, Mild, and Transient'",
-      "summary": "Peer-reviewed letter to Vaccine journal documenting cardiac injury post-vaccination was rejected in three days, exposing editorial capture and suppression of safety signal documentation. Authorities deliberately minimized myocarditis prevalence while journals enforced narrative compliance.",
+      "title": "Heart Injury After COVID Vaccination Systematically Downplayed as 'Rare, Mild, Transient'",
+      "summary": "Peer-reviewed letter documenting cardiac injury cases post-vaccination was rejected in three days by Vaccine journal—one of the field's most influential publications—signaling coordinated suppression of adverse event data. The evidence contradicts official minimization narratives that have shaped public health messaging and individual medical decisions.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/rare-mild-and-transient-a-closer-look-at-heart-injury-after-covid-vaccination/",
       "date": "2024-01-01",
@@ -14,8 +14,8 @@
       "age": "1097 days ago"
     },
     {
-      "title": "Dutch Court Orders Government to Stop Hiding COVID Vaccine Safety Records",
-      "summary": "Netherlands court ruling forces disclosure of withheld vaccine safety data—the exact suppression mechanism that enabled regulatory capture. Government attempted to maintain secrecy on adverse event records while populations remained uninformed.",
+      "title": "Dutch Court Orders Government to Stop Hiding COVID Vaccine Safety Records—What They're Concealing",
+      "summary": "A Dutch court has ruled that the government must reconsider withholding COVID-19 vaccine safety data from public scrutiny. The forced secrecy exposes institutional resistance to transparency and raises questions about what safety signals authorities have buried.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/dutch-court-challenges-covid-19-vaccine-secrecy-government-ordered-to-reconsider-withholding-safety-records-7281c2ae",
       "date": "2024-01-01",
@@ -26,32 +26,20 @@
       "age": "1097 days ago"
     },
     {
-      "title": "JAMA's Vitamin K Study Buried Bleeding Risk Signal—Journal Continues Pattern of Nutrition Science Suppression",
-      "summary": "New JAMA analysis of 5+ million infants shows 47% higher bleeding risk with routine vitamin K injections, yet institutional orthodoxy remains unchallenged. Demonstrates how mainstream journals bury protocol-questioning research on pediatric interventions.",
+      "title": "JAMA's Vitamin K Study Buried the Lead: Newborn Protocol Linked to Bleeding Risk Spike",
+      "summary": "A major JAMA study analyzing 5+ million infant records found 47% higher bleeding risk associated with routine newborn vitamin K injections, yet the finding challenges entrenched pediatric protocols and faces institutional resistance to re-examination. Standard-of-care interventions rarely face this scrutiny when safety signals emerge.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/the-problem-with-jamas-new-vitamin-k-study/",
       "date": "2024-01-01",
       "pillar": "vindicated",
-      "category": "Nutrition Science",
+      "category": "Replication Crisis",
       "topic": "Pediatrics",
       "suppression_score": 4,
       "age": "1097 days ago"
     },
     {
-      "title": "Galleri Cancer Blood Test: Medicalized Healthy People Into Patients—The Profit Model Behind Preventive Overdiagnosis",
-      "summary": "Multi-cancer screening test transforms asymptomatic individuals into disease patients without addressing whether early detection improves outcomes. Exposes how pharma-backed diagnostics create disease markets and suppress cost-benefit interrogation.",
-      "source": "Brownstone Institute",
-      "url": "https://brownstone.org/articles/galleri-blood-test-cancer-patient/",
-      "date": "2024-01-01",
-      "pillar": "exposed",
-      "category": "Replication Crisis",
-      "topic": "Oncology",
-      "suppression_score": 4,
-      "age": "1097 days ago"
-    },
-    {
-      "title": "Janssen's $1 Billion COVID Vaccine Contract Embedded Liability Shields and Secrecy Clauses—Taxpayers Never Saw the Terms",
-      "summary": "Contractual analysis reveals three troubling mechanisms: liability immunity for pharma, classified data protection, and profit guarantees regardless of efficacy. Government refused public disclosure, burying the terms that enabled corporate capture of pandemic response.",
+      "title": "Janssen's $1 Billion COVID Vaccine Contract Loaded with Terms That Hide Liability and Limit Accountability",
+      "summary": "Buried in a major pharma contract are three structural provisions that shield manufacturers from transparency and liability—standard practice in pharma-government deals that prioritize corporate protection over patient safety disclosure. These terms explain why adverse events remain opaque.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/janssens-1-billion-covid-19-vaccine-deal-three-troubling-terms-every-patient-should-understand-b48383ad",
       "date": "2024-01-01",
@@ -62,8 +50,32 @@
       "age": "1097 days ago"
     },
     {
-      "title": "Children Weaponized as Policy Shields: How Public Health Agencies Silenced Dissent Through Pediatric Risk Narratives",
-      "summary": "Bhattacharya documents systematic use of child safety rhetoric to justify lockdown policies while suppressing independent pediatric risk-benefit analysis. Agency messaging preempted scientific debate by framing dissent as anti-child, neutering institutional resistance.",
+      "title": "HPV Vaccination Twenty Years Later: Behind the Marketing, Unanswered Safety Questions Persist",
+      "summary": "Two decades of HPV vaccine promotion have obscured critical questions about long-term safety profiles and the narrowing of genuine informed consent. Patient concerns are systematized away as anti-vax sentiment rather than addressed as legitimate scientific inquiry.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/twenty-years-of-hpv-vaccination-behind-the-success-story-questions-patients-deserve-answered-fae94668",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "Oncology",
+      "suppression_score": 4,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "Nanoparticles in Modern Vaccines Outpacing Safety Research—A Dangerous Gap Between Innovation and Monitoring",
+      "summary": "Cutting-edge vaccine platforms deploy novel nanoparticle technology with minimal long-term safety infrastructure, yet regulators and journals suppress questions about systemic distribution, tissue accumulation, and delayed immune responses. Industry speed trumps caution.",
+      "source": "TrialSiteNews",
+      "url": "https://trialsitenews.com/p/trialsitenews/nanoparticles-are-rewriting-the-science-of-vaccinesbut-is-safety-research-keeping-pace-6e81cfb7",
+      "date": "2024-01-01",
+      "pillar": "suppressed",
+      "category": "Vaccine Adverse Events",
+      "topic": "COVID",
+      "suppression_score": 4,
+      "age": "1097 days ago"
+    },
+    {
+      "title": "Children Weaponized as Policy Shields: How Public Health Silenced Dissent on COVID Measures",
+      "summary": "Jayanta Bhattacharya documents how agencies used child welfare rhetoric to immunize lockdown and vaccination policies from scientific scrutiny, while dismissing alternative research and silencing pediatricians who raised safety concerns. Institutional groupthink prioritized narrative over evidence.",
       "source": "Brownstone Institute",
       "url": "https://brownstone.org/articles/children-were-used-as-a-shield/",
       "date": "2024-01-01",
@@ -74,27 +86,15 @@
       "age": "1097 days ago"
     },
     {
-      "title": "Zinc Therapy for COVID-19: Why an Inexpensive Mineral Threat Was Systematically Deprioritized",
-      "summary": "Evidence that zinc supplementation accelerates immune control and recovery from COVID-19 was marginalized despite low cost and safety profile. Demonstrates suppression of non-patentable treatments that threatened vaccine monopoly economics.",
+      "title": "Zinc and COVID-19: Why Inexpensive, Effective Metabolic Treatment Remains Sidelined by Pharmaceutical Priorities",
+      "summary": "Emerging evidence suggests zinc supplementation could improve COVID outcomes and reduce severity, yet this low-cost, non-proprietary intervention remains systematically deprioritized in favor of expensive pharmaceutical interventions. Prevention via metabolic optimization threatens profit models.",
       "source": "TrialSiteNews",
       "url": "https://trialsitenews.com/p/trialsitenews/zinc-and-covid-19-could-an-inexpensive-mineral-help-the-body-control-infection-and-recover-faster-77048d1b",
       "date": "2024-01-01",
       "pillar": "suppressed",
       "category": "Nutrition Science",
       "topic": "COVID",
-      "suppression_score": 4,
-      "age": "1097 days ago"
-    },
-    {
-      "title": "HPV Vaccine at Twenty Years: Safety Questions Patients Deserve Answered—Behind the Marketing Success Story",
-      "summary": "Two-decade retrospective interrogates HPV vaccination safety signals and efficacy claims buried under coordinated messaging. Reveals how regulatory capture and journal gatekeeping prevented legitimate long-term adverse event analysis in vaccinated cohorts.",
-      "source": "TrialSiteNews",
-      "url": "https://trialsitenews.com/p/trialsitenews/twenty-years-of-hpv-vaccination-behind-the-success-story-questions-patients-deserve-answered-fae94668",
-      "date": "2024-01-01",
-      "pillar": "suppressed",
-      "category": "Vaccine Adverse Events",
-      "topic": "Oncology",
-      "suppression_score": 4,
+      "suppression_score": 3,
       "age": "1097 days ago"
     },
     {
